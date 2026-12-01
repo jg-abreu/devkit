@@ -79,7 +79,7 @@ Não comece nenhuma candidatura antes de a pessoa dizer quais aprova.
 
 Para cada vaga aprovada, uma de cada vez:
 
-1. **Currículo:** ofereça a versão adaptada para a vaga (`vitrine.md`, "Currículo adaptado para cada vaga"). Se a pessoa aceitar, gere, salve ao lado do plano e peça que ela exporte em PDF (ou use o PDF que ela indicar).
+1. **Currículo:** use o PDF de `~/.mentor-carreira/curriculos/atual/` no idioma da vaga (o campo "Currículo base" do plano diz qual é). Ofereça também a versão adaptada para a vaga (`vitrine.md`, "Currículo adaptado para cada vaga"); se a pessoa aceitar, salve em `curriculos/adaptados/` e use essa. Se a pasta não existir, peça o currículo e ofereça guardá-lo lá.
 2. **Abra a página de candidatura.**
    - **LinkedIn:** não preencha nem envie candidaturas dentro do LinkedIn — os termos de uso proíbem automação, e uma conta bloqueada custa caro. Entregue o link e os textos prontos (respostas às perguntas, mensagem para o recrutador); a pessoa se candidata.
    - **Gupy e sites de empresas:** se a pessoa não estiver logada, peça que ela faça o login na própria janela e avise quando terminar. Nunca digite senhas e nunca crie contas por ela.
@@ -87,7 +87,7 @@ Para cada vaga aprovada, uma de cada vez:
    - Nome, e-mail, telefone, cidade, links (LinkedIn, GitHub, portfólio): do plano ou do currículo que a pessoa enviou.
    - Formação, período, previsão de formatura, experiências e projetos: do plano e do currículo.
    - Perguntas abertas da vaga ("por que você quer trabalhar aqui?", "conte sobre um projeto"): escreva respostas curtas a partir dos dados reais da pessoa e do banco de histórias, no tom dela.
-   - Upload do currículo: se a ferramenta permitir enviar arquivo, use o PDF indicado pela pessoa; se não, peça que ela anexe.
+   - Upload do currículo: se a ferramenta permitir enviar arquivo, use o PDF escolhido no passo 1; se não, peça que ela anexe. Algumas ferramentas só enviam arquivos de pastas liberadas para a sessão: se o envio for recusado, copie o PDF para uma pasta permitida (como a pasta temporária da sessão) ou peça para a pessoa anexar.
 4. **Não preencha — pare e peça para a pessoa:**
    - CPF, RG, número de documentos, dados bancários, senhas.
    - CAPTCHA ou qualquer verificação "não sou um robô".

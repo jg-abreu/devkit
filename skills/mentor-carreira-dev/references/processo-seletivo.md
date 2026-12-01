@@ -128,7 +128,7 @@ Quando a pessoa avançar para uma entrevista (ou uma etapa importante) numa empr
 8. **Perguntas para o entrevistador:** 2 ou 3 específicas dessa empresa.
 9. **Simulação:** ofereça uma simulação (seção 6) usando as perguntas prováveis.
 
-Entregue o roteiro como um checklist curto. Se der para salvar arquivos, salve ao lado do plano (ex.: `preparacao/<empresa>.md`).
+Entregue o roteiro como um checklist curto. Se der para salvar arquivos, salve em `~/.mentor-carreira/preparacao/<empresa>.md`.
 
 ## 8. Lidando com recusas
 

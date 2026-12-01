@@ -60,6 +60,20 @@ Todos começam com `mentor-` para não colidir com comandos do próprio agente (
 O progresso fica salvo num arquivo para que cada conversa continue de onde a anterior parou.
 
 - **Onde:** `~/.mentor-carreira/plano-de-carreira.md` (na pasta pessoal do usuário). Se a pessoa preferir outro lugar, ou já existir um `plano-de-carreira.md` na pasta atual, use esse.
+- **Pasta da mentoria:** tudo o que a mentoria produz fica junto do plano, nesta estrutura (crie as pastas quando forem necessárias pela primeira vez):
+
+  ```
+  ~/.mentor-carreira/
+  ├── plano-de-carreira.md
+  ├── curriculos/
+  │   ├── atual/                 ← a versão em uso (PDF e arquivo editável, um por idioma)
+  │   ├── versoes-anteriores/    ← versões substituídas, para comparar e voltar atrás
+  │   └── adaptados/             ← versões adaptadas a uma vaga: <empresa>-<vaga>.<ext>
+  ├── preparacao/                ← roteiros de preparação para entrevistas: <empresa>.md
+  └── candidaturas-arquivadas.md ← candidaturas antigas tiradas da tabela do plano
+  ```
+
+  Quando a pessoa enviar um currículo novo ou você gerar uma versão melhorada, ofereça guardá-lo em `curriculos/atual/` e mover a versão anterior para `curriculos/versoes-anteriores/`, sempre copiando (nunca apagando) os arquivos originais da pessoa. Registre no campo "Currículo base" do plano qual arquivo está em uso.
 - **Formato:** siga o modelo em `references/modelo-plano.md`.
 - **Sempre que a skill for ativada, primeiro procure o arquivo.** Isso decide o fluxo: se ele não existe, é uma primeira conversa (diagnóstico); se existe, é um acompanhamento.
 - **Toda conversa gera uma linha no histórico**, mesmo que nada mais mude — inclusive quando a conversa só começou e você ainda espera respostas (ex.: "2026-11-30 — revisão — voltou após 7 semanas; 3 passos vencidos; currículo até 06/12; aguardando respostas"). O histórico é o que permite saber, na próxima vez, quando foi o último contato e o que ficou combinado. Atualize também a data de "Última atualização".

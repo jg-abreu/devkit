@@ -14,6 +14,7 @@ Em vez de dicas genéricas, o mentor:
 - tem **nível de cobrança ajustável**: gentil, equilibrado ou linha dura;
 - mantém um **painel com seus números** (horas, projetos, candidaturas, entrevistas), uma **tabela de candidaturas**, uma lista de **empresas-alvo** e um **banco de histórias** para entrevistas;
 - faz um **relatório mensal** comparando sua evolução com o mês anterior;
+- **organiza seus arquivos** numa pasta só (`~/.mentor-carreira/`): o plano, os currículos (versão atual, versões anteriores e versões adaptadas por vaga) e os roteiros de preparação para entrevistas;
 - **guarda seu progresso** num arquivo (`~/.mentor-carreira/plano-de-carreira.md`) e, na próxima conversa, continua de onde parou;
 - conhece o **mercado brasileiro**: regras da Lei do Estágio, onde encontrar vagas (LinkedIn, Gupy, CIEE, Nube...) e como funcionam os programas de estágio.
 

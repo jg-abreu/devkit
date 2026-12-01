@@ -32,7 +32,7 @@ _Última atualização: AAAA-MM-DD · Último relatório mensal: AAAA-MM-DD_
 - **Stack principal:** <linguagem e framework>
 - **Conhecimentos:** <o que já domina> | **Lacunas:** <o que falta>
 - **Links:** GitHub <url> · LinkedIn <url>
-- **Currículo base:** <caminho do PDF que a pessoa usa nas candidaturas, se ela quiser informar — usado para anexar e adaptar>
+- **Currículo base:** <arquivo em uso em `~/.mentor-carreira/curriculos/atual/` — um por idioma, se houver; usado para anexar e adaptar>
 - **Contato para formulários:** <e-mail, telefone e cidade, se a pessoa quiser deixar salvo aqui para o preenchimento de candidaturas; nunca CPF, RG ou dados bancários>
 - **Estilo de mentoria:** gentil | equilibrado | linha dura
 
@@ -98,7 +98,7 @@ Status possíveis: enviada · teste · entrevista · proposta · recusada · sem
 ## Regras de manutenção
 
 - **Painel:** atualize os números ao fim de cada conversa em que algo mudou. "Este mês" zera no primeiro relatório de cada mês (o valor anterior fica registrado no relatório).
-- **Candidaturas:** quando a tabela passar de umas 30 linhas, mova as linhas encerradas (recusada, sem resposta, desisti) com mais de 2 meses para um arquivo `candidaturas-arquivadas.md` na mesma pasta, para o plano continuar legível. Os totais do painel continuam contando tudo.
+- **Candidaturas:** quando a tabela passar de umas 30 linhas, mova as linhas encerradas (recusada, sem resposta, desisti) com mais de 2 meses para o arquivo `candidaturas-arquivadas.md` na pasta da mentoria (veja a estrutura no `SKILL.md`), para o plano continuar legível. Os totais do painel continuam contando tudo.
 - **Empresas-alvo:** as datas de abertura de programas mudam de ano para ano. Registre como "costuma abrir em..." e, perto da data, sugira à pessoa confirmar no site da empresa.
 - **Banco de histórias:** 3 a 5 histórias bem preparadas bastam. Prefira melhorar as existentes a acumular muitas.
 - **Relatórios mensais:** mantenha os 6 mais recentes no plano; os mais antigos podem ser resumidos em uma linha cada.

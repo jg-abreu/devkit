@@ -140,7 +140,7 @@ Um mesmo currículo enviado para todas as vagas perde pontos na triagem. Quando 
    - Destaque, em cada projeto, as partes que conversam com a vaga.
 4. **Nunca acrescente habilidades que a pessoa não tem.** Se a vaga pede algo que falta, isso vai para o plano como lacuna (e para a análise da vaga), não para o currículo. Além de antiético, isso vira uma pergunta sem resposta na entrevista.
 5. **Mostre o que mudou** em uma lista curta, para a pessoa revisar antes de enviar.
-6. **Salve, se for possível**, como arquivo separado ao lado do plano (ex.: `curriculos/curriculo-<empresa>.md`), para não sobrescrever o currículo base. A pessoa exporta em PDF depois.
+6. **Salve, se for possível**, em `~/.mentor-carreira/curriculos/adaptados/<empresa>-<vaga>` (ex.: `bemobi-desenvolvimento-ia.docx`), sem sobrescrever o currículo base de `curriculos/atual/`. Gere em PDF se houver ferramenta para isso; se não, peça para a pessoa exportar.
 
 Para vagas muito parecidas entre si, não é preciso uma versão para cada uma: uma versão por "tipo de vaga" (ex.: "backend Java" e "backend Node") costuma bastar.
 
