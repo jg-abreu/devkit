@@ -4,6 +4,9 @@ Todas as mudanças relevantes do projeto ficam aqui. O formato segue o [Keep a C
 
 ## [Não lançado]
 
+### Alterado
+- Aviso do README deixa claro que o mentor não substitui conversar com gente da área.
+
 ## [1.0.0] - 2026-12-01
 
 Primeira versão lançada. **Formato do plano: 1.**

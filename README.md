@@ -97,7 +97,7 @@ Os detalhes estão em [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Aviso
 
-Este mentor dá orientação geral de carreira. Ele não garante vagas, e as informações sobre leis e plataformas podem mudar — confirme detalhes importantes nas fontes oficiais ou na sua instituição de ensino.
+Este mentor dá orientação geral de carreira. Ele não tem todas as respostas e não substitui conversar com gente da área, mas serve de base para você saber por onde ir. Ele também não garante vagas, e as informações sobre leis e plataformas podem mudar — confirme detalhes importantes nas fontes oficiais ou na sua instituição de ensino.
 
 ## Licença
 
