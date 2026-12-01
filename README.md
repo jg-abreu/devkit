@@ -58,6 +58,7 @@ No Claude Code, digite `/mentor` para ver todos na lista de comandos.
 | `/mentor-proposta` | Avalia, compara e negocia propostas |
 | `/mentor-historias` | Prepara histórias STAR para entrevistas |
 | `/mentor-github` / `/mentor-curriculo` / `/mentor-linkedin` | Revisa sua vitrine |
+| `/mentor-revisar-repo` | Revisa cada repositório por dentro (README, código, testes, segurança), com nota por projeto |
 | `/mentor-relatorio` | Relatório mensal |
 | `/mentor-cobranca` | Muda o nível de cobrança |
 | `/mentor-ajuda` | Lista os atalhos |
@@ -80,6 +81,7 @@ skills/
 │       ├── mensagens.md             # modelos de mensagens
 │       ├── propostas.md             # avaliar, comparar e negociar propostas
 │       ├── busca-e-candidatura.md   # buscar vagas e candidatura assistida
+│       ├── revisao-repositorios.md  # revisão de cada repositório
 │       ├── mercado-brasil.md        # Lei do Estágio, onde e quando procurar
 │       └── modelo-plano.md          # formato do arquivo de progresso
 └── mentor-<atalho>/SKILL.md         # um atalho por pasta (/mentor-checkin, /mentor-vaga...)

@@ -43,6 +43,11 @@ _Última atualização: AAAA-MM-DD · Último relatório mensal: AAAA-MM-DD_
 - [ ] <passo concreto> — _por quê:_ <motivo em uma frase> — _até:_ <data>
 - [ ] ...
 
+## Repositórios
+| Repositório | Nota | Revisado em | Principal pendência |
+|---|---|---|---|
+| <nome> | <0–10> | AAAA-MM-DD | <ex.: falta .env.example> |
+
 ## Rotina semanal (<N> horas/semana)
 | Dia | Horário | Atividade |
 |---|---|---|

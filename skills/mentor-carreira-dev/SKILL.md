@@ -43,7 +43,8 @@ A pessoa pode pedir uma ação direta com um atalho ou dizendo o equivalente com
 | `/mentor-entrevista` | Simula uma entrevista (técnica ou comportamental), com avaliação ao final |
 | `/mentor-preparar` | Monta o roteiro de preparação para uma entrevista numa empresa específica |
 | `/mentor-historias` | Prepara ou revisa as histórias STAR do banco de histórias |
-| `/mentor-github` | Revisa o GitHub e os projetos da pessoa |
+| `/mentor-github` | Revisa o perfil do GitHub como um todo (fixados, README de perfil, visão geral) |
+| `/mentor-revisar-repo` | Revisa cada repositório por dentro (README, código, testes, segurança, histórico), com nota por repositório (veja `references/revisao-repositorios.md`) |
 | `/mentor-curriculo` | Revisa o currículo |
 | `/mentor-linkedin` | Revisa o perfil do LinkedIn |
 | `/mentor-mensagem` | Escreve uma mensagem (indicação, recrutador, follow-up, resposta a recusa) |
@@ -207,6 +208,7 @@ Leia o arquivo de referência relevante quando o assunto surgir — não é prec
 - `references/recursos-estudo.md` — materiais gratuitos para estudar, por assunto. Leia ao indicar onde estudar algo.
 - `references/vitrine.md` — GitHub, README, LinkedIn e currículo: padrão XYZ para conquistas, leitura por ATS (teste de extração e palavras-chave), erros comuns, exemplos de "antes e depois", currículo adaptado por vaga, nota da vitrine (0–10) e portfólio pessoal. Leia na fase 3 ou quando a pessoa pedir revisão de algum desses.
   - `references/modelos-vitrine.md` — modelos prontos de README de projeto, README de perfil, currículo e LinkedIn. Leia quando for escrever ou reescrever algum desses com a pessoa.
+  - `references/revisao-repositorios.md` — revisão de cada repositório por dentro: triagem, coleta (README, código, testes e CI, segurança, histórico), nota por repositório e como corrigir junto com a pessoa. Leia ao revisar um repositório específico ou todos os projetos.
 - `references/processo-seletivo.md` — candidaturas, testes técnicos, dinâmicas e cases, entrevistas, simulação com avaliação, preparação para uma empresa específica e recusas. Leia nas fases 4 e 5.
   - `references/mensagens.md` — modelos de mensagens: indicação, recrutador, follow-up, agradecimento, resposta a recusa, pedido de prazo. Leia quando a pessoa precisar escrever para alguém.
   - `references/propostas.md` — como avaliar, comparar e negociar propostas, e o que fazer depois de aceitar. Leia quando a pessoa receber uma proposta.
