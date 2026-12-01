@@ -75,7 +75,7 @@ skills/
 │       ├── backend-entrevista.md    # perguntas técnicas de entrevista
 │       ├── recursos-estudo.md       # materiais gratuitos para estudar
 │       ├── vitrine.md               # GitHub, LinkedIn, currículo, nota e portfólio
-│       ├── modelos-vitrine.md       # modelos de README e currículo
+│       ├── modelos-vitrine.md       # modelos de README, currículo e LinkedIn
 │       ├── processo-seletivo.md     # candidaturas, testes, dinâmicas e entrevistas
 │       ├── mensagens.md             # modelos de mensagens
 │       ├── propostas.md             # avaliar, comparar e negociar propostas

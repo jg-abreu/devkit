@@ -4,23 +4,55 @@ A "vitrine" é tudo o que um recrutador vê antes de falar com a pessoa. Para qu
 
 Um recrutador costuma gastar poucos segundos na primeira olhada. Por isso, o mais importante é **clareza**: deixar óbvio o que a pessoa sabe fazer e onde estão as provas disso.
 
-Arquivo complementar: `modelos-vitrine.md` — modelos prontos de README de projeto, README de perfil e currículo, para preencher com os dados da pessoa.
+Arquivo complementar: `modelos-vitrine.md` — modelos prontos de README de projeto, README de perfil, currículo e LinkedIn, para preencher com os dados da pessoa.
 
 ## Índice
-1. GitHub
-2. LinkedIn
-3. Currículo
-4. Antes e depois: reescrevendo frases fracas
-5. Currículo adaptado para cada vaga
-6. Nota da vitrine
-7. Portfólio pessoal (site próprio)
+1. Padrão XYZ: como escrever conquistas
+2. GitHub
+3. LinkedIn
+4. Currículo
+5. Leitura por ATS
+6. Antes e depois: reescrevendo frases fracas
+7. Currículo adaptado para cada vaga
+8. Nota da vitrine
+9. Portfólio pessoal (site próprio)
+
+## Padrão XYZ: como escrever conquistas
+
+A fórmula X-Y-Z (popularizada por recrutadores do Google) é o padrão para escrever **conquistas** em toda a vitrine — currículo, LinkedIn e GitHub:
+
+> **Realizei [X], conforme medido por [Y], ao fazer [Z].**
+
+- **X — o que foi conquistado:** o resultado, começando por um verbo de ação (desenvolvi, reduzi, garanti, automatizei).
+- **Y — como se mede:** um número ou uma evidência verificável (182 testes, 20 endpoints, tempo de resposta, sistema no ar, usuários reais).
+- **Z — como foi feito:** as tecnologias e a abordagem.
+
+A ordem das partes pode variar para a frase soar natural em português; o que importa é que as três estejam lá.
+
+| Sem XYZ | Com XYZ |
+|---|---|
+| "Fiz testes na API." | "Garanti a estabilidade da API **[X]** com 182 testes automatizados rodando a cada push **[Y]**, usando JUnit 5, Mockito e MockMvc no GitHub Actions **[Z]**." |
+| "Fiz o deploy do projeto." | "Coloquei o sistema no ar com zero downtime nos deploys **[X/Y]**, rodando 2 instâncias com failover atrás do nginx e deploy automático via GitHub Actions **[Z]**." |
+| "Implementei lista de espera." | "Eliminei lacunas na fila de espera **[X]**, sem nenhuma vaga perdida entre cancelamentos **[Y]**, ao promover o próximo da lista numa única transação no PostgreSQL **[Z]**." |
+| "Atendente de loja." | "Mantive o caixa sem divergências **[X]** em cerca de 50 atendimentos por dia **[Y]**, sendo o responsável pelo fechamento diário **[Z]**." |
+
+**Onde aplicar:**
+- **Currículo:** todos os tópicos de projetos e experiências.
+- **LinkedIn:** a descrição da experiência e dos projetos em destaque; no "Sobre", uma ou duas conquistas no padrão XYZ valem mais que adjetivos.
+- **GitHub:** na seção "Destaques" do README de cada projeto (veja `modelos-vitrine.md`) e, de forma curta, no README de perfil.
+
+**Regras do XYZ para quem está começando:**
+- **Nunca invente o Y.** Se não houver métrica, use uma evidência verificável: "no ar em tutoring.exemplo.dev", "com 3 perfis de acesso", "182 testes". Pergunte à pessoa pelos números reais ("quantos testes?", "quantos endpoints?", "quantas pessoas usam?").
+- **Nem todo tópico precisa de número.** Forçar métricas vazias ("melhorei o código em 50%") prejudica a credibilidade. Melhor uma evidência concreta que um número inventado.
+- **Uma ideia por tópico.** Se a frase ficar longa demais, divida em dois tópicos.
+- **Projetos pessoais também têm Y:** testes, cobertura, desempenho medido, deploy, integrações, usuários de teste.
 
 ## GitHub
 
 **O que fazer**
 - **Fixar (pin) os 2 a 4 melhores projetos** no perfil. O resto pode existir, mas não deve competir com os melhores.
 - **README de perfil** (repositório com o mesmo nome do usuário): uma apresentação curta — quem é, o que estuda, área de interesse, tecnologias, como contatar. Sem exageros de badges e animações.
-- **README em cada projeto fixado**, com: o que o projeto faz e por quê; tecnologias; como rodar localmente; principais endpoints ou funcionalidades (prints ou GIF ajudam); o que a pessoa aprendeu ou faria diferente.
+- **README em cada projeto fixado**, com: o que o projeto faz e por quê; uma seção de **destaques no padrão XYZ** (2 a 4 conquistas); tecnologias; como rodar localmente; principais endpoints ou funcionalidades (prints ou GIF ajudam); o que a pessoa aprendeu ou faria diferente.
 - **Link do projeto no ar**, se houver deploy.
 
 **Erros comuns**
@@ -35,8 +67,8 @@ O "quadradinho verde" de contribuições não precisa estar cheio. Não incentiv
 
 - **Título (headline)**: diga o que a pessoa é e o que busca. Ex.: "Estudante de Ciência da Computação | Desenvolvedor Backend (Java, Spring Boot) | Em busca de estágio".
 - **Foto e banner** simples e profissionais.
-- **Sobre**: 3 a 5 frases — o que estuda, o que já construiu, o que busca.
-- **Projetos** na seção de projetos (ou em destaque), com link do GitHub.
+- **Sobre**: 3 a 5 frases — o que estuda, o que já construiu (com uma ou duas conquistas no padrão XYZ), o que busca.
+- **Experiência e projetos** com 2 a 3 tópicos no padrão XYZ cada, e link do GitHub ou do projeto no ar.
 - **Formação** com previsão de conclusão — recrutadores de estágio filtram por isso.
 - **Ativar "Open to Work"** (pode ser visível só para recrutadores).
 - **Localização correta**, porque muitas buscas filtram por cidade.
@@ -47,7 +79,7 @@ Publicar conteúdo sobre o que está aprendendo e conectar-se com pessoas da ár
 
 - **Uma página.** Para estágio, não existe motivo para mais.
 - **Ordem sugerida**: contato (e-mail, telefone, cidade, LinkedIn, GitHub) → resumo de 2 linhas → formação → projetos → habilidades técnicas → experiências (se houver, inclusive fora de TI) → idiomas.
-- **Projetos são a experiência de quem não tem experiência.** Para cada um: nome, tecnologias e 1 a 2 linhas sobre o que faz e qual desafio resolveu.
+- **Projetos são a experiência de quem não tem experiência.** Para cada um: nome, tecnologias, link e 2 a 4 tópicos no padrão XYZ.
 - **Seja honesto nos níveis de conhecimento.** Listar 15 tecnologias que a pessoa viu uma vez gera perguntas que ela não sabe responder na entrevista.
 - **Formato simples** (sem colunas complicadas, ícones ou gráficos de habilidade em "barrinhas"), porque muitos sistemas de triagem (ATS), como os da Gupy, leem mal layouts elaborados. Exporte em PDF.
 - **Adapte as palavras-chave para cada vaga**: se a vaga diz "APIs REST" e "PostgreSQL" e a pessoa sabe isso, essas palavras precisam aparecer.
@@ -55,9 +87,30 @@ Publicar conteúdo sobre o que está aprendendo e conectar-se com pessoas da ár
 
 Experiências fora de TI (atendimento, monitoria, trabalho voluntário, projetos da faculdade) contam: mostram responsabilidade e habilidades interpessoais.
 
+## Leitura por ATS
+
+Os sistemas de triagem (ATS), como o da Gupy, extraem o texto do currículo e comparam com a vaga. Se o texto sair embaralhado ou incompleto, o currículo perde pontos antes de uma pessoa vê-lo. Você não tem como rodar o ATS de cada empresa, mas consegue fazer uma verificação aproximada:
+
+**Teste de extração (faça sempre que tiver o PDF):** extraia o texto do arquivo (ler o PDF já faz isso) e confira:
+- O texto sai **completo**: nome, contato, todas as seções e todos os tópicos.
+- O texto sai **na ordem de leitura**: nada de colunas misturadas, com o tópico de um projeto no meio de outro.
+- **Contato no corpo do documento**, não só em cabeçalho, rodapé, imagem ou ícone (alguns ATS ignoram essas áreas).
+- **Datas legíveis** e perto do item a que se referem.
+- **Nenhuma informação só em imagem** (logo com o nome, foto com texto, gráfico de habilidades).
+
+Se o PDF for uma imagem escaneada, o ATS não lê nada: avise e peça uma versão exportada de um editor de texto.
+
+**Estrutura que os ATS leem bem:**
+- Uma coluna; sem tabelas, caixas de texto ou colunas lado a lado.
+- Títulos de seção convencionais: "Resumo", "Formação", "Experiência", "Projetos", "Habilidades", "Idiomas" (ou os equivalentes em inglês).
+- Fontes comuns, sem ícones no lugar de palavras (escreva "E-mail:", não só um ícone de envelope).
+- Arquivo em PDF gerado a partir do texto (ou .docx, se a vaga pedir).
+
+**Palavras-chave da vaga:** quando houver uma vaga, conte quantos termos importantes dela (tecnologias, conceitos, responsabilidades) aparecem **com a mesma grafia** no currículo — por exemplo, "7 de 9 termos da vaga aparecem; faltam 'APIs RESTful' e 'metodologias ágeis'". Só sugira acrescentar termos que a pessoa realmente domina. Essa checagem entra no currículo adaptado por vaga e na análise de vaga; ela não muda a nota geral, que avalia o currículo sem uma vaga específica.
+
 ## Antes e depois: reescrevendo frases fracas
 
-A diferença entre uma vitrine fraca e uma forte costuma estar nas frases. Uma frase forte diz **o quê** (o que foi construído), **com o quê** (tecnologias) e **qual o resultado ou desafio** (o que torna aquilo interessante). Use estes exemplos para mostrar à pessoa o padrão — e depois reescreva as frases *dela*, com os dados reais dela.
+A diferença entre uma vitrine fraca e uma forte costuma estar nas frases. Para conquistas (tópicos de projetos e experiências), use o **padrão XYZ** (seção 1). Para o resto (títulos, resumos, listas de habilidades), uma frase forte diz **o quê**, **com o quê** e **o que tem de interessante**. Use estes exemplos para mostrar à pessoa o padrão — e depois reescreva as frases *dela*, com os dados reais dela.
 
 | Antes (fraco) | Depois (forte) | O que mudou |
 |---|---|---|
@@ -79,7 +132,7 @@ Regras ao reescrever:
 Um mesmo currículo enviado para todas as vagas perde pontos na triagem. Quando a pessoa decidir se candidatar a uma vaga (normalmente depois de uma análise de vaga com `/mentor-vaga`), ofereça gerar uma versão adaptada:
 
 1. **Parta do currículo base** da pessoa (peça o arquivo ou o texto se ainda não tiver).
-2. **Extraia da vaga as palavras-chave** importantes: tecnologias, conceitos ("APIs REST", "testes unitários", "metodologias ágeis") e responsabilidades.
+2. **Extraia da vaga as palavras-chave** importantes: tecnologias, conceitos ("APIs REST", "testes unitários", "metodologias ágeis") e responsabilidades. Faça a contagem de palavras-chave da seção "Leitura por ATS" antes e depois do ajuste, e mostre as duas.
 3. **Ajuste o currículo:**
    - Use **os mesmos termos da vaga** quando a pessoa realmente tiver aquela habilidade (se a vaga diz "PostgreSQL" e o currículo diz "banco de dados", troque).
    - **Reordene os projetos** para que o mais relevante para a vaga venha primeiro.
@@ -99,24 +152,26 @@ Para cada parte, cada critério vale de 0 a 2 pontos (0 = ausente, 1 = parcial, 
 
 **GitHub**
 1. Projetos fixados (2 a 4) relevantes para a área
-2. README completo nos projetos fixados (o que é, como rodar, tecnologias, decisões)
+2. README completo nos projetos fixados (o que é, como rodar, tecnologias, decisões) com destaques no padrão XYZ
 3. Qualidade do código e organização dos projetos principais
 4. Histórico de commits (pequenos, descritivos, ao longo do tempo)
 5. README de perfil claro e pelo menos um projeto no ar (deploy)
 
 **LinkedIn**
 1. Título com área, stack e objetivo
-2. "Sobre" claro e específico
-3. Projetos em destaque com links
+2. "Sobre" claro e específico, com pelo menos uma conquista concreta
+3. Experiência e projetos com tópicos no padrão XYZ e links
 4. Formação com previsão de conclusão; localização e "Open to Work" corretos
 5. Foto e perfil completos (habilidades, idiomas)
 
 **Currículo**
-1. Uma página, formato simples e legível por ATS
-2. Projetos descritos com o quê, com quê e resultado/desafio
-3. Habilidades honestas e focadas
-4. Contato completo (e-mail, telefone, cidade, LinkedIn, GitHub) e sem dados desnecessários
-5. Escrita sem erros e com verbos de ação
+1. Uma página, organizado para leitura rápida; contato completo (e-mail, telefone, cidade, LinkedIn, GitHub) e sem dados desnecessários
+2. Leitura por ATS: passa no teste de extração e segue a estrutura da seção "Leitura por ATS"
+3. Projetos e experiências escritos no padrão XYZ, com Y real (métrica ou evidência verificável)
+4. Habilidades honestas e focadas
+5. Escrita sem erros, com verbos de ação e coerente entre versões (ex.: português e inglês)
+
+Ao revisar um currículo, diga explicitamente o resultado do teste de extração ("o texto saiu completo e na ordem certa" ou o que saiu errado).
 
 **Como apresentar:** mostre a nota de cada parte, os critérios que perderam pontos e, para cada um, a ação concreta que sobe a nota. Termine com a ação de maior impacto. Grave as notas no painel do plano para acompanhar a evolução — subir de 4 para 8 é uma ótima motivação.
 

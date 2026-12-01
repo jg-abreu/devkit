@@ -6,11 +6,13 @@ Regras ao preencher:
 - **Use só informações verdadeiras** que a pessoa forneceu ou que estão no código/plano. Se faltar um dado, pergunte ou deixe um marcador claro (`[preencher: ...]`) — nunca invente números, tecnologias ou experiências.
 - **Escreva no tom da pessoa**, em primeira pessoa quando fizer sentido. Um texto genérico demais soa como gerado automaticamente.
 - **Entregue pronto para colar**: em bloco de código Markdown, ou salvo como arquivo se a pessoa preferir (ex.: `README.md` no projeto dela).
+- **Conquistas no padrão XYZ** (veja `vitrine.md`): "realizei [X], conforme medido por [Y], ao fazer [Z]", com Y real.
 
 ## Índice
 1. README de projeto (backend)
 2. README de perfil do GitHub
 3. Currículo de estágio/júnior
+4. LinkedIn
 
 ---
 
@@ -22,6 +24,11 @@ Regras ao preencher:
 <Uma ou duas frases: o que o projeto faz e para quem. Ex.: "API para agendamento de horários em barbearias, com controle de disponibilidade e cancelamento.">
 
 🔗 **No ar:** <link do deploy, se houver> · 📄 **Documentação da API:** <link do Swagger, se houver>
+
+## Destaques
+<2 a 4 conquistas no padrão XYZ, com números ou evidências reais. Ex.:>
+- <Garanti a estabilidade da API com 182 testes automatizados rodando a cada push, usando JUnit 5, Mockito e GitHub Actions>
+- <Evitei agendamentos duplicados mesmo com requisições simultâneas, validando a sobreposição numa transação com restrição no banco>
 
 ## Funcionalidades
 - <Funcionalidade 1 — ex.: cadastro e login com JWT>
@@ -98,8 +105,8 @@ Uma página, formato simples (texto em uma coluna, sem tabelas, ícones ou barra
 
 ## Projetos
 **<Nome do projeto>** — <tecnologias principais> · <link>
-- <O que faz e o principal desafio resolvido, com resultado concreto quando houver>
-- <Uma segunda linha, se for relevante — ex.: testes, deploy, CI>
+- <Conquista no padrão XYZ: realizei [X], conforme medido por [Y], ao fazer [Z] — ex.: "Desenvolvi uma API de agendamento com 15 endpoints, sem horários sobrepostos, usando Spring Boot e transações no PostgreSQL">
+- <Outra conquista XYZ, se for relevante — ex.: testes, deploy, CI>
 
 **<Nome do projeto>** — <tecnologias> · <link>
 - <...>
@@ -109,10 +116,45 @@ Uma página, formato simples (texto em uma coluna, sem tabelas, ícones ou barra
 
 ## Experiência
 **<Cargo>** — <Empresa ou organização> · <período>
-- <Responsabilidade ou conquista, mesmo que fora de TI — ex.: "Atendimento a cerca de 50 clientes por dia; responsável pelo fechamento de caixa.">
+- <Conquista no padrão XYZ, mesmo que fora de TI — ex.: "Mantive o caixa sem divergências em cerca de 50 atendimentos por dia, sendo o responsável pelo fechamento diário.">
 
 ## Idiomas
 <Ex.: Inglês — leitura técnica avançada, conversação intermediária>
 ```
 
 Ordem alternativa: se a pessoa tem experiência relevante em TI (estágio anterior, freelas, monitoria em programação), "Experiência" pode vir antes de "Projetos".
+
+## 4. LinkedIn
+
+O LinkedIn é editado campo a campo; entregue cada parte separada, pronta para colar.
+
+**Título (headline)** — até uma linha:
+```
+<Estudante de [curso]> | <Desenvolvedor(a) [área] ([stack principal])> | <Em busca de estágio>
+```
+
+**Sobre** — 3 a 5 frases, em primeira pessoa:
+```
+Sou estudante de <curso> na <instituição> (<período>) e desenvolvo <área> com <stack>.
+<Uma ou duas conquistas no padrão XYZ — ex.: "Construí um sistema de monitorias acadêmicas com 20 endpoints e 182 testes automatizados, no ar em servidor próprio com Docker e CI/CD.">
+<O que gosta de construir ou o que está aprendendo agora.>
+Estou buscando <estágio em [área]>, <modalidade e cidade>. <Convite: "Fique à vontade para me chamar aqui ou por <e-mail>.">
+```
+
+**Experiência** — para cada uma, 2 a 3 tópicos:
+```
+<Cargo> — <Empresa> (<vínculo: estágio, voluntário, freelancer...>)
+• <Conquista XYZ>
+• <Conquista XYZ>
+```
+
+**Projetos** (seção "Projetos" ou "Em destaque"):
+```
+<Nome do projeto> — <tecnologias principais>
+<Uma frase sobre o que faz> + <1 ou 2 conquistas XYZ>
+Link: <projeto no ar> · <repositório>
+```
+
+**Formação:** curso, instituição e **mês/ano de previsão de conclusão**.
+
+**Habilidades:** as 5 a 10 que a pessoa realmente domina, com as principais (as da stack) fixadas no topo.
