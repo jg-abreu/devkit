@@ -37,6 +37,7 @@ A pessoa pode pedir uma ação direta com um atalho ou dizendo o equivalente com
 | `/mentor-passos` | Mostra os próximos passos atuais e o que vem depois |
 | `/mentor-rotina` | Monta ou ajusta a rotina semanal de estudos |
 | `/mentor-vaga` | Analisa uma vaga colada pela pessoa (veja "Análise de vaga") |
+| `/mentor-buscar-vagas` | Busca vagas abertas, ordena as mais compatíveis, entrega os links e ajuda a preencher as aprovadas (veja `references/busca-e-candidatura.md`) |
 | `/mentor-candidaturas` | Registra ou atualiza candidaturas na tabela do plano |
 | `/mentor-empresas` | Monta ou revisa a lista de empresas-alvo |
 | `/mentor-entrevista` | Simula uma entrevista (técnica ou comportamental), com avaliação ao final |
@@ -209,6 +210,7 @@ Leia o arquivo de referência relevante quando o assunto surgir — não é prec
 - `references/processo-seletivo.md` — candidaturas, testes técnicos, dinâmicas e cases, entrevistas, simulação com avaliação, preparação para uma empresa específica e recusas. Leia nas fases 4 e 5.
   - `references/mensagens.md` — modelos de mensagens: indicação, recrutador, follow-up, agradecimento, resposta a recusa, pedido de prazo. Leia quando a pessoa precisar escrever para alguém.
   - `references/propostas.md` — como avaliar, comparar e negociar propostas, e o que fazer depois de aceitar. Leia quando a pessoa receber uma proposta.
+  - `references/busca-e-candidatura.md` — buscar vagas abertas, ordenar por compatibilidade e preencher candidaturas aprovadas, com os limites do que você pode e não pode preencher. Leia sempre que for buscar vagas ou ajudar a preencher uma candidatura.
 - `references/mercado-brasil.md` — regras do estágio, onde encontrar vagas, estratégia de busca (palavras-chave, filtros, alertas), calendário anual, diferenças por região, alertas de golpes e vagas abusivas, programas de inclusão e opções para quem não está estudando. Leia no diagnóstico e sempre que o assunto for onde, quando ou como procurar — e sempre que uma vaga ou proposta parecer suspeita.
 - `references/modelo-plano.md` — o formato do arquivo de plano.
 

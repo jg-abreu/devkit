@@ -32,6 +32,8 @@ _Última atualização: AAAA-MM-DD · Último relatório mensal: AAAA-MM-DD_
 - **Stack principal:** <linguagem e framework>
 - **Conhecimentos:** <o que já domina> | **Lacunas:** <o que falta>
 - **Links:** GitHub <url> · LinkedIn <url>
+- **Currículo base:** <caminho do PDF que a pessoa usa nas candidaturas, se ela quiser informar — usado para anexar e adaptar>
+- **Contato para formulários:** <e-mail, telefone e cidade, se a pessoa quiser deixar salvo aqui para o preenchimento de candidaturas; nunca CPF, RG ou dados bancários>
 - **Estilo de mentoria:** gentil | equilibrado | linha dura
 
 ## Fase atual

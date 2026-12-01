@@ -9,6 +9,7 @@ Em vez de dicas genéricas, o mentor:
 - **define no máximo 3 próximos passos** concretos, com o motivo de cada um;
 - monta uma **rotina semanal de estudos** com base nas horas que você realmente tem;
 - **analisa vagas**: você cola uma vaga e ele diz o quanto você atende e se vale se candidatar;
+- **busca vagas para você**: procura vagas abertas, ordena pelas mais compatíveis com o seu perfil e, para as que você aprovar, preenche a candidatura junto com você. Ele nunca digita senhas ou documentos e só envia depois do seu "sim" (precisa de um agente com acesso ao navegador, como o Claude in Chrome);
 - faz **check-ins semanais** rápidos para manter o ritmo;
 - tem **nível de cobrança ajustável**: gentil, equilibrado ou linha dura;
 - mantém um **painel com seus números** (horas, projetos, candidaturas, entrevistas), uma **tabela de candidaturas**, uma lista de **empresas-alvo** e um **banco de histórias** para entrevistas;
@@ -48,6 +49,7 @@ No Claude Code, digite `/mentor` para ver todos na lista de comandos.
 | `/mentor-passos` | Próximos passos atuais |
 | `/mentor-rotina` | Monta ou ajusta a rotina de estudos |
 | `/mentor-vaga` | Analisa uma vaga (cole o texto ou link junto) |
+| `/mentor-buscar-vagas` | Busca vagas abertas, ordena as mais compatíveis e ajuda a se candidatar às que você aprovar |
 | `/mentor-candidaturas` | Registra ou atualiza candidaturas |
 | `/mentor-empresas` | Monta ou revisa as empresas-alvo |
 | `/mentor-entrevista` | Simula uma entrevista, com avaliação |
@@ -77,6 +79,7 @@ skills/
 │       ├── processo-seletivo.md     # candidaturas, testes, dinâmicas e entrevistas
 │       ├── mensagens.md             # modelos de mensagens
 │       ├── propostas.md             # avaliar, comparar e negociar propostas
+│       ├── busca-e-candidatura.md   # buscar vagas e candidatura assistida
 │       ├── mercado-brasil.md        # Lei do Estágio, onde e quando procurar
 │       └── modelo-plano.md          # formato do arquivo de progresso
 └── mentor-<atalho>/SKILL.md         # um atalho por pasta (/mentor-checkin, /mentor-vaga...)
