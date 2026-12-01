@@ -30,6 +30,24 @@ Pull requests fora dessas áreas, ou sem uma issue prévia quando ela é pedida,
 - **Não coloque dados pessoais** (seus ou de outras pessoas) nos exemplos.
 - **Teste** a mudança usando a skill num agente antes de enviar, sempre que possível.
 
+## Versões e changelog
+
+O projeto usa [versionamento semântico](https://semver.org/lang/pt-BR/) e registra as mudanças em [CHANGELOG.md](CHANGELOG.md). Em pull requests, acrescente sua mudança na seção **Não lançado** do changelog; quem mantém o projeto decide o número da versão na hora do lançamento.
+
+| Tipo de versão | Quando |
+|---|---|
+| **Major** (2.0.0) | Mudança que quebra o uso: atalho removido ou renomeado, ou plano que precisa de migração (o "Formato do plano" sobe) |
+| **Minor** (1.1.0) | Funcionalidade nova: atalho, guia de área, seção opcional do plano |
+| **Patch** (1.0.1) | Correções: informação desatualizada, links, português, instruções mais claras |
+
+Se a mudança altera a estrutura do `plano-de-carreira.md`, suba o "Formato do plano" no modelo (`references/modelo-plano.md`) e acrescente uma linha na tabela de formatos dizendo o que mudou e como migrar.
+
+### Lançando uma versão (quem mantém)
+
+1. Mova os itens de **Não lançado** para uma seção nova com a versão e a data.
+2. Faça o commit e crie a tag: `git tag -a v1.1.0 -m "v1.1.0"`.
+3. Envie com `git push origin main --tags` e crie a release no GitHub com o texto da seção do changelog (`gh release create v1.1.0 --notes-file <arquivo>`).
+
 ## Tempo de resposta
 
 Este projeto é mantido no tempo livre. Issues e pull requests podem levar alguns dias (ou mais) para serem respondidos. Obrigado pela paciência!

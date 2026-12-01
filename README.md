@@ -26,7 +26,7 @@ Serve para qualquer área, com um guia detalhado para **backend**.
 npx skills add jg-abreu/mentor-carreira-dev -g
 ```
 
-Isso instala o mentor e todos os atalhos. Se preferir instalar manualmente, copie todas as pastas de `skills/` para `~/.claude/skills/` (Claude Code). Os atalhos precisam ficar na mesma pasta que `mentor-carreira-dev`.
+Isso instala o mentor e todos os atalhos. Para atualizar, rode o mesmo comando de novo: o que mudou em cada versão está no [CHANGELOG.md](CHANGELOG.md) e nas [releases](https://github.com/jg-abreu/mentor-carreira-dev/releases). Se o formato do seu plano tiver mudado, o mentor atualiza o arquivo na próxima conversa sem apagar nada. Se preferir instalar manualmente, copie todas as pastas de `skills/` para `~/.claude/skills/` (Claude Code). Os atalhos precisam ficar na mesma pasta que `mentor-carreira-dev`.
 
 ## Como usar
 

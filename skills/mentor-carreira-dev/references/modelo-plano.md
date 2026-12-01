@@ -7,7 +7,7 @@ Seções que ainda não fazem sentido para a fase da pessoa (ex.: candidaturas n
 ```markdown
 # Plano de Carreira — <nome ou apelido, se a pessoa quiser>
 
-_Última atualização: AAAA-MM-DD · Último relatório mensal: AAAA-MM-DD_
+_Última atualização: AAAA-MM-DD · Último relatório mensal: AAAA-MM-DD · Formato do plano: 1_
 
 ## Painel
 | Indicador | Total | Este mês |
@@ -103,3 +103,24 @@ Status possíveis: enviada · teste · entrevista · proposta · recusada · sem
 - **Banco de histórias:** 3 a 5 histórias bem preparadas bastam. Prefira melhorar as existentes a acumular muitas.
 - **Relatórios mensais:** mantenha os 6 mais recentes no plano; os mais antigos podem ser resumidos em uma linha cada.
 - Ao mover um passo para "Concluído", registre a data. Se um passo foi abandonado ou trocado, apenas remova e mencione isso na linha do histórico.
+- **Formato do plano:** não altere o número à mão. Ele só muda quando o plano é migrado para um formato novo (veja abaixo).
+
+## Formatos do plano
+
+O número em "Formato do plano", no topo do arquivo, diz com qual versão deste modelo o plano foi escrito. Ele só sobe quando a estrutura muda de um jeito que exige ajustar planos antigos (seção renomeada, movida ou dividida, campo novo que o mentor precisa para funcionar). Mudanças de texto ou seções opcionais novas não mudam o número.
+
+| Formato | Desde a versão | O que mudou |
+|---|---|---|
+| 1 | 1.0.0 | Primeiro formato numerado. Planos sem o campo são de antes dele. |
+
+### Como migrar um plano antigo
+
+Quando o plano não tiver o campo "Formato do plano", ou tiver um número menor que o atual:
+
+1. Compare o plano com o modelo acima e com a tabela de formatos.
+2. Acrescente as seções e os campos que faltam, com "—" onde ainda não houver informação. Se uma seção mudou de nome ou de lugar, mova o conteúdo para ela.
+3. **Nunca apague conteúdo da pessoa.** O que não tiver lugar no modelo novo fica numa seção "Notas antigas" no fim do arquivo.
+4. Atualize o campo "Formato do plano" para o número atual e registre a migração no histórico (ex.: "AAAA-MM-DD — migração — plano atualizado do formato 1 para o 2").
+5. Conte à pessoa em uma linha o que mudou no arquivo, e siga a conversa normalmente.
+
+Se o plano tiver um número **maior** que o atual, ele foi escrito por uma versão mais nova do mentor: não migre nem reorganize. Use o que entender e sugira à pessoa atualizar a skill.
