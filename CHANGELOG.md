@@ -4,6 +4,11 @@ Todas as mudanças relevantes do projeto ficam aqui. O formato segue o [Keep a C
 
 ## [Não lançado]
 
+## [3.0.2] - 2026-12-02
+
+### Corrigido
+- Nas conversas e Projetos do app do Claude, o mentor não oferecia as tarefas agendadas, porque procurava só a ferramenta da aba Code (`create_scheduled_task`). Agora ele aceita também os gatilhos agendados (`create_trigger`) criados para rodar no computador da pessoa, e decide pelo que a ferramenta faz, não pelo nome.
+
 ## [3.0.1] - 2026-12-02
 
 ### Corrigido
