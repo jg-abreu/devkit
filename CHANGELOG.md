@@ -4,7 +4,9 @@ Todas as mudanças relevantes do projeto ficam aqui. O formato segue o [Keep a C
 
 ## [Não lançado]
 
-Versão 2.0.0. **Formato do plano: 1** (sem mudança: o seu plano continua igual).
+## [2.0.0] - 2026-12-01
+
+**Formato do plano: 1** (sem mudança: o seu plano continua igual).
 
 ### Alterado
 - **O mentor virou um plugin chamado `mentor`**, que se instala pelo app do Claude (Customize > Plugins) ou pelo Claude Code (`/plugin`). A instalação com `npx skills add` saiu do README.
@@ -39,5 +41,6 @@ Primeira versão lançada. **Formato do plano: 1.**
 - Campo "Formato do plano" e regra para migrar planos antigos sem perder conteúdo.
 - Este changelog e as regras de versionamento.
 
-[Não lançado]: https://github.com/jg-abreu/mentor-carreira-dev/compare/v1.0.0...HEAD
+[Não lançado]: https://github.com/jg-abreu/mentor-carreira-dev/compare/v2.0.0...HEAD
+[2.0.0]: https://github.com/jg-abreu/mentor-carreira-dev/releases/tag/v2.0.0
 [1.0.0]: https://github.com/jg-abreu/mentor-carreira-dev/releases/tag/v1.0.0
