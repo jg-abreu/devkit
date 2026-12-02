@@ -102,6 +102,13 @@ _(Opcional: só existe depois do primeiro `/mentor:agenda`. Veja `agenda.md`.)_
 |---|---|---|---|
 | — | — | — | — |
 
+## Tarefas agendadas
+_(Opcional: só existe depois que o mentor oferece as tarefas. Veja `tarefas-agendadas.md`.)_
+| Tarefa | Quando roda | Criada em |
+|---|---|---|
+| Mentor - check-in semanal | <ex.: domingo, 19h> | AAAA-MM-DD |
+| Mentor - fechamento do mês | dia 1, 9h | AAAA-MM-DD |
+
 ## Histórico de conversas
 - AAAA-MM-DD — <diagnóstico | revisão | check-in | relatório> — <1 linha: o que foi discutido e decidido; no check-in, horas estudadas e candidaturas enviadas na semana>
 ```

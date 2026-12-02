@@ -13,7 +13,7 @@ Em vez de dicas genéricas, o mentor:
 - **simula entrevistas por texto ou por voz**, com avaliação registrada no plano;
 - tem um **modo estudo** em que guia com perguntas em vez de dar a resposta pronta;
 - faz **check-ins semanais** rápidos para manter o ritmo;
-- tem **nível de cobrança ajustável**: gentil, equilibrado ou linha dura;
+- tem **nível de cobrança ajustável**: gentil, equilibrado ou linha dura (para trocar, é só pedir: "pode pegar mais pesado");
 - mantém um **painel com seus números** (horas, projetos, candidaturas, entrevistas), uma **tabela de candidaturas**, uma lista de **empresas-alvo** e um **banco de histórias** para entrevistas;
 - faz um **relatório mensal** comparando sua evolução com o mês anterior;
 - **organiza seus arquivos** numa pasta da mentoria: o plano, os currículos (versão atual, versões anteriores e versões adaptadas por vaga) e os roteiros de preparação para entrevistas;
@@ -62,6 +62,8 @@ O mentor procura o plano primeiro na pasta da conversa e depois em `~/.mentor-ca
 
 O plugin se atualiza pelo marketplace. O que mudou em cada versão está no [CHANGELOG.md](CHANGELOG.md) e nas [releases](https://github.com/jg-abreu/mentor-carreira-dev/releases). Se o formato do seu plano mudar, o mentor atualiza o arquivo na próxima conversa sem apagar nada.
 
+**Vindo da versão 2.x?** Alguns atalhos foram juntados: `/mentor:progresso` e `/mentor:passos` viraram `/mentor:revisao`; `/mentor:vaga`, `/mentor:buscar-vagas`, `/mentor:candidaturas` e `/mentor:empresas` viraram `/mentor:vagas`; `/mentor:preparar` e `/mentor:historias` viraram `/mentor:entrevista <empresa>` e `/mentor:entrevista historias`; `/mentor:github`, `/mentor:revisar-repo` e `/mentor:linkedin` viraram `/mentor:vitrine` (cole o link); `/mentor:curriculo` virou `/mentor:curriculo-avaliar`, com o `/mentor:curriculo-corrigir` para aplicar as correções e o `/mentor:curriculo-adaptar` para adaptar a uma vaga; o `/mentor:relatorio` virou a tarefa agendada do fechamento do mês (pedir "faz meu relatório" continua funcionando). Seu plano continua igual.
+
 **Vindo da versão 1.x?** Os atalhos mudaram de `/mentor-checkin` para `/mentor:checkin`. Apague as pastas `mentor-*` e `mentor-carreira-dev` de `~/.claude/skills/` (e de `~/.agents/skills/`, se você usou `npx skills`) para não ficarem duplicadas, e instale o plugin. Seu plano continua igual.
 
 ## Como usar
@@ -82,32 +84,26 @@ Digite `/mentor` para ver todos na lista de comandos.
 |---|---|
 | `/mentor:diagnostico` | Diagnóstico completo e novo plano |
 | `/mentor:checkin` | Check-in semanal rápido |
-| `/mentor:progresso` | Revisão completa do progresso |
-| `/mentor:passos` | Próximos passos atuais |
-| `/mentor:rotina` | Monta ou ajusta a rotina de estudos |
+| `/mentor:revisao` | Revisão completa do progresso, com o relatório mensal quando estiver vencido |
+| `/mentor:rotina` | Monta ou ajusta a rotina de estudos e oferece agendar o check-in e o fechamento do mês |
 | `/mentor:estudar` | Modo estudo: o mentor guia com perguntas em vez de dar a resposta pronta |
 | `/mentor:agenda` | Lê sua agenda, sugere onde encaixar passos, candidaturas, follow-ups e check-ins, e cria as tarefas |
-| `/mentor:vaga` | Analisa uma vaga (cole o texto ou link junto) |
-| `/mentor:buscar-vagas` | Busca vagas abertas, ordena as mais compatíveis e ajuda a se candidatar às que você aprovar |
-| `/mentor:candidaturas` | Registra ou atualiza candidaturas |
-| `/mentor:empresas` | Monta ou revisa as empresas-alvo |
-| `/mentor:entrevista` | Simula uma entrevista, por texto ou por voz, com avaliação |
-| `/mentor:preparar` | Prepara você para a entrevista numa empresa e oferece treinar por voz |
+| `/mentor:vagas` | Sozinho, busca vagas e ajuda a se candidatar às que você aprovar; com um link ou texto, analisa a vaga; com "me candidatei na X", registra; com "empresas", cuida das empresas-alvo |
+| `/mentor:entrevista` | Simula uma entrevista, por texto ou por voz, com avaliação; com o nome de uma empresa (`/mentor:entrevista Itaú`), prepara você para ela antes; com "historias", prepara suas histórias STAR |
 | `/mentor:salvar` | Salva no plano a simulação que você acabou de fazer |
 | `/mentor:mensagem` | Escreve mensagens (indicação, recrutador, follow-up...) |
 | `/mentor:proposta` | Avalia, compara e negocia propostas |
-| `/mentor:historias` | Prepara histórias STAR para entrevistas |
-| `/mentor:github` / `/mentor:curriculo` / `/mentor:linkedin` | Revisa sua vitrine |
-| `/mentor:revisar-repo` | Revisa cada repositório por dentro (README, código, testes, segurança), com nota por projeto |
-| `/mentor:relatorio` | Relatório mensal |
-| `/mentor:cobranca` | Muda o nível de cobrança |
+| `/mentor:vitrine` | Revisa o que você colar: link de um repositório (por dentro, com nota), do perfil do GitHub ou do LinkedIn. Sozinho, dá a nota de cada parte e diz por onde começar |
+| `/mentor:curriculo-avaliar` | Avalia o currículo (nota, leitura por ATS, padrão XYZ) e salva a lista do que corrigir |
+| `/mentor:curriculo-corrigir` | Corrige o currículo com base na avaliação e gera a nova versão, guardando a anterior |
+| `/mentor:curriculo-adaptar` | Adapta o currículo para uma vaga: o nome de uma vaga do seu plano (`/mentor:curriculo-adaptar Itaú`), o link ou o texto dela |
 | `/mentor:ajuda` | Lista os atalhos |
 
 ## Simulação de entrevista por voz
 
 Entrevista é falada, e treinar falando mostra o que o texto esconde. No app do Claude, numa conversa dentro da pasta da mentoria, tudo acontece na mesma conversa:
 
-1. **Digite** `/mentor:entrevista` (ou `/mentor:preparar <empresa>`). O mentor lê seu plano e escreve o roteiro da simulação: a vaga, o tipo de entrevista, as perguntas e as histórias do seu banco que valem usar.
+1. **Digite** `/mentor:entrevista` (ou `/mentor:entrevista <empresa>`). O mentor lê seu plano e escreve o roteiro da simulação: a vaga, o tipo de entrevista, as perguntas e as histórias do seu banco que valem usar.
 2. **Ligue o modo de voz** e responda. Ele faz uma pergunta por vez, como um entrevistador. Para encerrar, diga *encerrar entrevista*.
 3. **Saia da voz e digite** `/mentor:salvar`. Ele lê a simulação na própria conversa, dá as notas por critério e registra tudo no plano.
 
@@ -136,7 +132,14 @@ Na primeira vez (`/mentor:agenda`) ele pergunta se pode fazer isso sozinho daqui
 
 **Uma permissão só:** na primeira vez que o plugin criar uma tarefa, o app do Claude pede permissão para usar o conector da sua agenda. Escolha **Always allow** para não ser perguntado de novo.
 
-**Sem abrir o Claude:** no Projeto da mentoria, em **Scheduled**, crie uma tarefa semanal que rode `/mentor:agenda` (por exemplo, domingo à noite).
+## Tarefas agendadas
+
+No app do Claude para computador, o mentor oferece (no fim do diagnóstico ou do `/mentor:rotina`) criar duas tarefas agendadas, para o ritmo não depender de você lembrar:
+
+- **Check-in semanal:** no dia da sua rotina, abre uma conversa já com as perguntas do check-in.
+- **Fechamento do mês:** no dia 1, gera o relatório mensal sozinho, marca como "sem resposta" as candidaturas paradas há mais de 30 dias, lista os passos vencidos e as empresas-alvo que abrem vagas no mês, e te avisa com um resumo.
+
+Elas só rodam com o app aberto (se estiver fechado na hora, rodam quando ele abrir). O fechamento grava no plano sem você olhando, então precisa de permissão para editar arquivos. Sem tarefas agendadas (na web ou no celular), o `/mentor:agenda` coloca o check-in no seu calendário.
 
 **TickTick:** ele ainda não está no diretório de conectores do Claude. Para usar, conecte um servidor MCP de TickTick; enquanto isso, o plugin entrega a lista pronta para você copiar.
 
@@ -157,7 +160,7 @@ Responda sempre em português do Brasil.
 
 ## Busca de vagas
 
-O `/mentor:buscar-vagas` funciona melhor quando o Claude consegue controlar um navegador: aí ele busca e preenche as candidaturas com você. No app do Claude, isso depende da extensão Claude in Chrome conectada (ou do navegador do app, quando disponível). Sem navegador, ele busca na web e entrega os links e os textos prontos, ou trabalha com as vagas que você colar. O resultado pode variar entre o app e o Claude Code.
+O `/mentor:vagas` funciona melhor quando o Claude consegue controlar um navegador: aí ele busca e preenche as candidaturas com você. No app do Claude, isso depende da extensão Claude in Chrome conectada (ou do navegador do app, quando disponível). Sem navegador, ele busca na web e entrega os links e os textos prontos, ou trabalha com as vagas que você colar. O resultado pode variar entre o app e o Claude Code.
 
 ## Estrutura
 

@@ -1,6 +1,6 @@
 # Busca de Vagas e Candidatura Assistida
 
-Fluxo do atalho `/mentor:buscar-vagas`: buscar vagas abertas, ordenar pelas mais compatíveis com a pessoa, entregar os links e, para as que ela aprovar, preencher a candidatura junto com ela.
+Fluxo do atalho `/mentor:vagas` (sem nada junto): buscar vagas abertas, ordenar pelas mais compatíveis com a pessoa, entregar os links e, para as que ela aprovar, preencher a candidatura junto com ela.
 
 O objetivo não é mandar o máximo de candidaturas possível, e sim **economizar o tempo repetitivo** (procurar, filtrar, preencher campos) para a pessoa gastar energia no que importa: escolher bem e se preparar. Mantenha a meta semanal de candidaturas do plano como referência de volume.
 

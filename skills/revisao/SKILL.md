@@ -1,15 +1,15 @@
 ---
-name: relatorio
-description: Atalho do Mentor de Carreira (plugin mentor) — gera o relatório mensal de progresso. Use quando o usuário digitar /mentor:relatorio.
+name: revisao
+description: Atalho do Mentor de Carreira (plugin mentor) — faz a revisão completa do progresso e do plano, com o relatório mensal quando estiver vencido. Use quando o usuário digitar /mentor:revisao.
 disable-model-invocation: true
 ---
 
-# /mentor:relatorio
+# /mentor:revisao
 
 Este é um atalho da skill **mentor-carreira-dev**.
 
 1. Leia o arquivo `${CLAUDE_PLUGIN_ROOT}/skills/mentor-carreira-dev/SKILL.md` (se esse caminho não funcionar, use `../mentor-carreira-dev/SKILL.md`, na pasta vizinha a esta, ou procure a skill `mentor-carreira-dev` entre as skills instaladas) e siga as instruções dele, incluindo ler o plano da pessoa e respeitar o nível de cobrança gravado lá. Os arquivos citados nele (`references/`) ficam na pasta dessa skill.
-2. Se esta for a primeira mensagem da conversa, comece a sua resposta com a linha `**Relatório - (DD/MM/AAAA)**`, com a data de hoje (veja "Nome da conversa" na skill principal); se a conversa já tinha começado antes, não repita essa linha. Depois, em vez de começar pelo fluxo padrão, vá direto para esta ação: Gere o relatório mensal (seção "Relatório mensal").
+2. Se esta for a primeira mensagem da conversa, comece a sua resposta com a linha `**Revisão - (DD/MM/AAAA)**`, com a data de hoje (veja "Nome da conversa" na skill principal); se a conversa já tinha começado antes, não repita essa linha. Depois, em vez de começar pelo fluxo padrão, vá direto para esta ação: Faça a revisão completa do progresso (Fluxo 2). Se o último relatório mensal tiver mais de 30 dias (ou nunca houver um e o plano tiver mais de um mês), inclua o relatório mensal na revisão (seção "Relatório mensal"). Se a pessoa só quer ver os próximos passos, mostre-os com o motivo de cada um e o que vem depois, sem refazer a revisão.
 3. Se esta ação precisar do plano e ele ainda não existir, explique isso em uma linha e ofereça fazer o diagnóstico primeiro.
 4. Ao terminar, registre esta conversa com uma linha no histórico do plano (`plano-de-carreira.md`), como manda a skill principal ("Toda conversa gera uma linha no histórico"), mesmo que nada mais mude. Se a agenda estiver no modo automático (seção "Agenda"), sincronize a agenda seguindo `references/agenda.md`.
 

@@ -13,9 +13,11 @@ Arquivo complementar: `modelos-vitrine.md` — modelos prontos de README de proj
 4. Currículo
 5. Leitura por ATS
 6. Antes e depois: reescrevendo frases fracas
-7. Currículo adaptado para cada vaga
-8. Nota da vitrine
-9. Portfólio pessoal (site próprio)
+7. Avaliar o currículo (`/mentor:curriculo-avaliar`)
+8. Corrigir o currículo (`/mentor:curriculo-corrigir`)
+9. Currículo adaptado para cada vaga (`/mentor:curriculo-adaptar`)
+10. Nota da vitrine
+11. Portfólio pessoal (site próprio)
 
 ## Padrão XYZ: como escrever conquistas
 
@@ -127,9 +129,48 @@ Regras ao reescrever:
 - **Verbos de ação** no início das linhas: desenvolvi, implementei, automatizei, reduzi, integrei.
 - **Mostre a reescrita lado a lado** com o original, para a pessoa aprender o padrão e conseguir fazer sozinha da próxima vez.
 
+## Avaliar o currículo
+
+Fluxo do `/mentor:curriculo-avaliar`. Só diagnostica: não altere o arquivo.
+
+1. **Leia o currículo** e faça o teste de extração (seção "Leitura por ATS"). Diga o resultado explicitamente.
+2. **Dê a nota** pelos 5 critérios do currículo (seção "Nota da vitrine").
+3. **Liste as pendências** em ordem de impacto: o que está errado, onde (seção e trecho), por que pesa e o que fazer. Para frases fracas, mostre uma sugestão de reescrita (seção "Antes e depois"), mas marque como sugestão: números e resultados só entram com dados reais, então anote o que precisa perguntar à pessoa.
+4. **Salve a avaliação** em `curriculos/avaliacao.md`, na pasta da mentoria, substituindo a anterior (a nota anterior fica no painel do plano). Formato:
+
+   ```markdown
+   # Avaliação do currículo
+
+   _Arquivo avaliado: curriculos/atual/<arquivo> · Avaliado em: AAAA-MM-DD · Nota: <n>/10 (anterior: <n>)_
+
+   ## Teste de extração
+   <completo e na ordem certa | o que saiu errado>
+
+   ## Nota por critério
+   | Critério | Pontos (0–2) | Por quê |
+   |---|---|---|
+
+   ## Pendências (em ordem de impacto)
+   - [ ] <o que corrigir> — _onde:_ <seção/trecho> — _por quê:_ <motivo>
+   - [ ] <...> — _precisa de:_ <dado que só a pessoa sabe, ex.: "quantos usuários?">
+   ```
+
+5. **Atualize a nota do currículo** no painel do plano (guardando a anterior) e termine dizendo a pendência de maior impacto e que `/mentor:curriculo-corrigir` aplica as correções.
+
+## Corrigir o currículo
+
+Fluxo do `/mentor:curriculo-corrigir`.
+
+1. **Leia `curriculos/avaliacao.md`.** Se ela não existir, ou se o arquivo avaliado não for mais o currículo base do plano (ou mudou depois da data da avaliação), avalie antes, de forma resumida (nota e pendências), salve e siga.
+2. **Pergunte de uma vez só** os dados que as pendências marcam como "precisa de" (números, resultados, datas). Não invente: o que a pessoa não souber fica sem número, descrito pelo desafio técnico.
+3. **Corrija na ordem das pendências.** Mostre cada trecho alterado lado a lado (antes → depois), para a pessoa aprender o padrão.
+4. **Gere a nova versão** no mesmo formato do arquivo original (o editável e o PDF, se houver ferramenta para isso; se não, entregue o texto pronto e peça para a pessoa exportar). Dê o nome da versão seguinte (ex.: `-v7` vira `-v8`) e **mova** os arquivos da versão em uso de `curriculos/atual/` para `curriculos/versoes-anteriores/`, para que `atual/` tenha só a versão nova. Mover não é apagar: a versão anterior continua guardada. Nunca sobrescreva nem apague os arquivos da pessoa. Se houver uma versão em outro idioma, ofereça aplicar as mesmas correções nela.
+5. **Atualize a avaliação:** marque as pendências resolvidas com a data, aponte o arquivo novo e dê a nova nota. Atualize o painel e o campo "Currículo base" do plano.
+6. Termine com a nota antes e depois e o que ainda ficou pendente (e por quê, como um dado que a pessoa ainda vai trazer).
+
 ## Currículo adaptado para cada vaga
 
-Um mesmo currículo enviado para todas as vagas perde pontos na triagem. Quando a pessoa decidir se candidatar a uma vaga (normalmente depois de uma análise de vaga com `/mentor:vaga`), ofereça gerar uma versão adaptada:
+Um mesmo currículo enviado para todas as vagas perde pontos na triagem. Quando a pessoa decidir se candidatar a uma vaga (normalmente depois de uma análise de vaga com `/mentor:vagas`), ofereça gerar uma versão adaptada. É o que o `/mentor:curriculo-adaptar` faz:
 
 1. **Parta do currículo base** da pessoa (peça o arquivo ou o texto se ainda não tiver).
 2. **Extraia da vaga as palavras-chave** importantes: tecnologias, conceitos ("APIs REST", "testes unitários", "metodologias ágeis") e responsabilidades. Faça a contagem de palavras-chave da seção "Leitura por ATS" antes e depois do ajuste, e mostre as duas.
@@ -146,7 +187,7 @@ Para vagas muito parecidas entre si, não é preciso uma versão para cada uma: 
 
 ## Nota da vitrine
 
-Uma nota de 0 a 10 para cada parte da vitrine ajuda a pessoa a ver a evolução e a saber o que fazer para melhorar. Avalie quando a pessoa pedir uma revisão (`/mentor:github`, `/mentor:curriculo`, `/mentor:linkedin`) ou na fase 3. Só dê nota para o que você realmente conseguiu ver; se não conseguir abrir um link, peça para a pessoa colar o conteúdo.
+Uma nota de 0 a 10 para cada parte da vitrine ajuda a pessoa a ver a evolução e a saber o que fazer para melhorar. Avalie quando a pessoa pedir uma revisão (`/mentor:vitrine`, `/mentor:curriculo-avaliar`) ou na fase 3. Só dê nota para o que você realmente conseguiu ver; se não conseguir abrir um link, peça para a pessoa colar o conteúdo.
 
 Para cada parte, cada critério vale de 0 a 2 pontos (0 = ausente, 1 = parcial, 2 = bom). Some os 5 critérios para chegar à nota.
 

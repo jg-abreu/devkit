@@ -116,7 +116,7 @@ Termine com: **o ponto mais forte**, **a resposta que mais vale melhorar** (com 
 
 ## 7. Preparação para uma empresa específica
 
-Quando a pessoa avançar para uma entrevista (ou uma etapa importante) numa empresa, monte com ela um roteiro de preparação. Use `/mentor:preparar` ou ofereça quando ela contar que foi chamada.
+Quando a pessoa avançar para uma entrevista (ou uma etapa importante) numa empresa, monte com ela um roteiro de preparação. Use `/mentor:entrevista <empresa>` ou ofereça quando ela contar que foi chamada.
 
 1. **A empresa:** o que ela faz, produtos principais, clientes, notícias recentes, valores declarados, stack (vagas da empresa, blog técnico, perfis de devs no LinkedIn, GitHub da empresa). Se você tiver acesso à web, pesquise; se não, diga à pessoa o que procurar.
 2. **A vaga:** retome a análise da vaga (se houver no plano) — requisitos, pontos fortes da pessoa e lacunas.

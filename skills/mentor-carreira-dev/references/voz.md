@@ -8,7 +8,7 @@ Entrevista é falada. Treinar por voz mostra o que o texto esconde: travar no co
  TEXTO                        VOZ                          TEXTO
 ┌──────────────────────┐    ┌────────────────────────┐    ┌──────────────────────┐
 │ /mentor:entrevista   │ →  │ a pessoa liga a voz    │ →  │ /mentor:salvar       │
-│ ou /mentor:preparar  │    │ a simulação acontece   │    │ você lê a conversa   │
+│ (ou com a empresa)   │    │ a simulação acontece   │    │ você lê a conversa   │
 │ você lê o plano e    │    │ seguindo o roteiro     │    │ e registra a         │
 │ escreve o roteiro    │    │                        │    │ simulação no plano   │
 └──────────────────────┘    └────────────────────────┘    └──────────────────────┘

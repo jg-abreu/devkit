@@ -1,8 +1,8 @@
 # Revisão de Repositórios
 
-Fluxo do atalho `/mentor:revisar-repo`: revisar **cada repositório** da pessoa como um avaliador técnico faria antes de uma entrevista — README, código, testes, segurança e apresentação — e devolver uma nota por repositório com as correções em ordem de impacto.
+Fluxo do `/mentor:vitrine` com o link de um repositório (ou com "repos"): revisar **cada repositório** da pessoa como um avaliador técnico faria antes de uma entrevista — README, código, testes, segurança e apresentação — e devolver uma nota por repositório com as correções em ordem de impacto.
 
-A diferença para `/mentor:github`: o `/mentor:github` avalia o **perfil como um todo** (fixados, README de perfil, visão geral). Este atalho entra **dentro de cada repositório**.
+A diferença para a revisão do perfil (`/mentor:vitrine` com o link do perfil): o perfil é avaliado **como um todo** (fixados, README de perfil, visão geral). Esta revisão entra **dentro de cada repositório**.
 
 ## Índice
 1. Antes de começar
@@ -28,7 +28,7 @@ A diferença para `/mentor:github`: o `/mentor:github` avalia o **perfil como um
 
 ## 2. Escolher o que revisar
 
-Se a pessoa indicou um repositório (`/mentor:revisar-repo tutoring-management-system`), revise só ele.
+Se a pessoa indicou um repositório (`/mentor:vitrine github.com/<usuário>/tutoring-management-system`, ou `/mentor:vitrine repo tutoring-management-system`), revise só ele.
 
 Se não indicou, liste os repositórios públicos e faça uma **triagem** antes de revisar:
 

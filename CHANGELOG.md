@@ -4,6 +4,22 @@ Todas as mudanças relevantes do projeto ficam aqui. O formato segue o [Keep a C
 
 ## [Não lançado]
 
+## [3.0.0] - 2026-12-02
+
+### Alterado
+- Menos atalhos: `/mentor:progresso` e `/mentor:passos` viraram `/mentor:revisao`, que inclui o relatório mensal quando ele estiver vencido.
+- `/mentor:vaga`, `/mentor:buscar-vagas`, `/mentor:candidaturas` e `/mentor:empresas` viraram `/mentor:vagas`, que decide a ação pelo que vem junto: nada (busca), uma vaga (análise), uma candidatura (registro) ou "empresas" (empresas-alvo).
+- `/mentor:preparar` e `/mentor:historias` entraram no `/mentor:entrevista`: com o nome de uma empresa, ele monta a preparação antes de oferecer a simulação; com "historias", trabalha o banco de histórias STAR. O `/mentor:salvar` continua separado, para fechar a simulação por voz.
+- `/mentor:github`, `/mentor:revisar-repo` e `/mentor:linkedin` viraram `/mentor:vitrine`, que descobre pelo link o que revisar (repositório, perfil do GitHub ou LinkedIn) e, sem nada junto, faz a avaliação geral com a nota de cada parte.
+- `/mentor:curriculo` virou três: `/mentor:curriculo-avaliar` (nota e pendências salvas em `curriculos/avaliacao.md`, sem mexer no arquivo), `/mentor:curriculo-corrigir` (aplica as pendências, gera a nova versão e move a anterior para `versoes-anteriores/`) e `/mentor:curriculo-adaptar` (adapta o currículo a uma vaga, pelo nome de uma vaga do plano, pelo link ou pelo texto, e salva em `curriculos/adaptados/`).
+
+### Removido
+- `/mentor:cobranca`: para mudar o nível de cobrança, basta pedir na conversa ("pode pegar mais pesado", "vai com calma"); o mentor confirma e grava no plano.
+- `/mentor:relatorio`: o relatório mensal passa a rodar no fechamento do mês agendado, dentro da `/mentor:revisao` ou quando a pessoa pede. Os nomes antigos dos atalhos removidos continuam sendo entendidos quando escritos na conversa.
+
+### Adicionado
+- Tarefas agendadas: no fim do diagnóstico ou do `/mentor:rotina`, o mentor oferece criar o check-in semanal e o fechamento do mês (relatório, candidaturas sem resposta, passos vencidos e empresas que abrem no mês). Nova referência `tarefas-agendadas.md` e seção opcional "Tarefas agendadas" no plano (sem mudança de formato).
+
 ## [2.2.0] - 2026-12-02
 
 ### Adicionado
