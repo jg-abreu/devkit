@@ -129,7 +129,7 @@ Regras ao reescrever:
 
 ## Currículo adaptado para cada vaga
 
-Um mesmo currículo enviado para todas as vagas perde pontos na triagem. Quando a pessoa decidir se candidatar a uma vaga (normalmente depois de uma análise de vaga com `/mentor-vaga`), ofereça gerar uma versão adaptada:
+Um mesmo currículo enviado para todas as vagas perde pontos na triagem. Quando a pessoa decidir se candidatar a uma vaga (normalmente depois de uma análise de vaga com `/mentor:vaga`), ofereça gerar uma versão adaptada:
 
 1. **Parta do currículo base** da pessoa (peça o arquivo ou o texto se ainda não tiver).
 2. **Extraia da vaga as palavras-chave** importantes: tecnologias, conceitos ("APIs REST", "testes unitários", "metodologias ágeis") e responsabilidades. Faça a contagem de palavras-chave da seção "Leitura por ATS" antes e depois do ajuste, e mostre as duas.
@@ -140,13 +140,13 @@ Um mesmo currículo enviado para todas as vagas perde pontos na triagem. Quando 
    - Destaque, em cada projeto, as partes que conversam com a vaga.
 4. **Nunca acrescente habilidades que a pessoa não tem.** Se a vaga pede algo que falta, isso vai para o plano como lacuna (e para a análise da vaga), não para o currículo. Além de antiético, isso vira uma pergunta sem resposta na entrevista.
 5. **Mostre o que mudou** em uma lista curta, para a pessoa revisar antes de enviar.
-6. **Salve, se for possível**, em `~/.mentor-carreira/curriculos/adaptados/<empresa>-<vaga>` (ex.: `bemobi-desenvolvimento-ia.docx`), sem sobrescrever o currículo base de `curriculos/atual/`. Gere em PDF se houver ferramenta para isso; se não, peça para a pessoa exportar.
+6. **Salve, se for possível**, em `curriculos/adaptados/<empresa>-<vaga>`, na pasta da mentoria (ex.: `bemobi-desenvolvimento-ia.docx`), sem sobrescrever o currículo base de `curriculos/atual/`. Gere em PDF se houver ferramenta para isso; se não, peça para a pessoa exportar.
 
 Para vagas muito parecidas entre si, não é preciso uma versão para cada uma: uma versão por "tipo de vaga" (ex.: "backend Java" e "backend Node") costuma bastar.
 
 ## Nota da vitrine
 
-Uma nota de 0 a 10 para cada parte da vitrine ajuda a pessoa a ver a evolução e a saber o que fazer para melhorar. Avalie quando a pessoa pedir uma revisão (`/mentor-github`, `/mentor-curriculo`, `/mentor-linkedin`) ou na fase 3. Só dê nota para o que você realmente conseguiu ver; se não conseguir abrir um link, peça para a pessoa colar o conteúdo.
+Uma nota de 0 a 10 para cada parte da vitrine ajuda a pessoa a ver a evolução e a saber o que fazer para melhorar. Avalie quando a pessoa pedir uma revisão (`/mentor:github`, `/mentor:curriculo`, `/mentor:linkedin`) ou na fase 3. Só dê nota para o que você realmente conseguiu ver; se não conseguir abrir um link, peça para a pessoa colar o conteúdo.
 
 Para cada parte, cada critério vale de 0 a 2 pontos (0 = ausente, 1 = parcial, 2 = bom). Some os 5 critérios para chegar à nota.
 

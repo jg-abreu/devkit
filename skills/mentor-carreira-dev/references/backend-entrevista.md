@@ -1,7 +1,7 @@
 # Perguntas Técnicas Comuns em Entrevistas de Backend
 
 Perguntas que aparecem com frequência em entrevistas de estágio e júnior. Use para:
-- **Simular entrevistas técnicas** (`/mentor-entrevista`): faça uma pergunta por vez, deixe a pessoa responder com as próprias palavras e só depois comente.
+- **Simular entrevistas técnicas** (`/mentor:entrevista`): faça uma pergunta por vez, deixe a pessoa responder com as próprias palavras e só depois comente.
 - **Identificar lacunas**: se ela não souber responder, isso vira um item de estudo no plano.
 
 O que o entrevistador quer ver não é uma definição decorada, e sim **entendimento**: a pessoa explica com as próprias palavras e, de preferência, dá um exemplo dos projetos dela. Ao dar feedback, valorize isso mais do que a precisão do vocabulário. "Não sei, mas imagino que seja..." com um raciocínio razoável é uma resposta boa.

@@ -18,7 +18,7 @@ Antes de abrir, veja se já existe uma issue parecida.
 | Correções de informação (leis, plataformas, programas, links, erros de português) | ✅ Sim |
 | Guias de novas áreas em `references/` (ex.: `frontend.md`, `mobile.md`, `dados.md`), seguindo o formato de `backend.md` | ✅ Sim |
 | Novos modelos (mensagens, README, currículo) e novos projetos em `backend-projetos.md` | ✅ Sim |
-| Mudanças na personalidade, nos fluxos, nas fases ou nos atalhos do mentor (`SKILL.md` e pastas `mentor-*`) | 💬 Abra uma issue primeiro para conversarmos |
+| Mudanças na personalidade, nos fluxos, nas fases ou nos atalhos do mentor (`skills/mentor-carreira-dev/SKILL.md` e as pastas dos atalhos em `skills/`) | 💬 Abra uma issue primeiro para conversarmos |
 
 Pull requests fora dessas áreas, ou sem uma issue prévia quando ela é pedida, podem ser fechados sem revisão. Não é nada pessoal: é a forma de manter o projeto organizado.
 
@@ -28,7 +28,7 @@ Pull requests fora dessas áreas, ou sem uma issue prévia quando ela é pedida,
 - **Explique o porquê** na descrição: o que estava errado ou faltando, e de onde vem a informação (para leis e regras, inclua a fonte oficial).
 - **Siga o estilo do projeto**: português do Brasil, tom direto e acolhedor, instruções que explicam o motivo em vez de só mandar.
 - **Não coloque dados pessoais** (seus ou de outras pessoas) nos exemplos.
-- **Teste** a mudança usando a skill num agente antes de enviar, sempre que possível.
+- **Teste** a mudança antes de enviar, sempre que possível: rode `claude plugin validate .` e instale o plugin a partir da sua cópia (no Claude Code, `/plugin marketplace add <caminho da pasta>`; no app, gere o zip com `scripts\empacotar.ps1` e envie em Customize > Plugins).
 
 ## Versões e changelog
 
@@ -45,8 +45,10 @@ Se a mudança altera a estrutura do `plano-de-carreira.md`, suba o "Formato do p
 ### Lançando uma versão (quem mantém)
 
 1. Mova os itens de **Não lançado** para uma seção nova com a versão e a data.
-2. Faça o commit e crie a tag: `git tag -a v1.1.0 -m "v1.1.0"`.
-3. Envie com `git push origin main --tags` e crie a release no GitHub com o texto da seção do changelog (`gh release create v1.1.0 --notes-file <arquivo>`).
+2. Suba o `version` em `.claude-plugin/plugin.json` para o mesmo número. É ele que faz o app e o Claude Code oferecerem a atualização.
+3. Rode `claude plugin validate .`.
+4. Faça o commit e crie a tag: `git tag -a v1.1.0 -m "v1.1.0"`.
+5. Envie com `git push origin main --tags` e crie a release no GitHub com o texto da seção do changelog (`gh release create v1.1.0 --notes-file <arquivo>`).
 
 ## Tempo de resposta
 

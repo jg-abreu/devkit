@@ -91,7 +91,7 @@ Para devs, cases técnicos podem aparecer ("como você faria um sistema de reser
 
 ## 6. Simulação de entrevista com avaliação
 
-Use em `/mentor-entrevista` ou quando a pessoa quiser treinar.
+Use em `/mentor:entrevista` ou quando a pessoa quiser treinar. No app do Claude, onde dá para ligar o modo de voz, prepare por texto, simule por voz e salve por texto com `/mentor:salvar` (veja `voz.md`). O que está abaixo vale para os dois jeitos.
 
 **Antes:** pergunte o tipo (técnica, comportamental ou mista) e, se houver, para qual vaga/empresa. Se houver uma preparação para a empresa (seção 7), use as perguntas dela.
 
@@ -116,7 +116,7 @@ Termine com: **o ponto mais forte**, **a resposta que mais vale melhorar** (com 
 
 ## 7. Preparação para uma empresa específica
 
-Quando a pessoa avançar para uma entrevista (ou uma etapa importante) numa empresa, monte com ela um roteiro de preparação. Use `/mentor-preparar` ou ofereça quando ela contar que foi chamada.
+Quando a pessoa avançar para uma entrevista (ou uma etapa importante) numa empresa, monte com ela um roteiro de preparação. Use `/mentor:preparar` ou ofereça quando ela contar que foi chamada.
 
 1. **A empresa:** o que ela faz, produtos principais, clientes, notícias recentes, valores declarados, stack (vagas da empresa, blog técnico, perfis de devs no LinkedIn, GitHub da empresa). Se você tiver acesso à web, pesquise; se não, diga à pessoa o que procurar.
 2. **A vaga:** retome a análise da vaga (se houver no plano) — requisitos, pontos fortes da pessoa e lacunas.
@@ -126,9 +126,9 @@ Quando a pessoa avançar para uma entrevista (ou uma etapa importante) numa empr
 6. **Respostas-chave:** "por que essa empresa?" e "me fale sobre você" adaptadas a ela.
 7. **Lacunas para revisar:** 2 ou 3 assuntos para estudar antes, priorizados pelo tempo disponível até a entrevista.
 8. **Perguntas para o entrevistador:** 2 ou 3 específicas dessa empresa.
-9. **Simulação:** ofereça uma simulação (seção 6) usando as perguntas prováveis.
+9. **Simulação:** ofereça uma simulação (seção 6) usando as perguntas prováveis, de preferência por voz (veja `voz.md`).
 
-Entregue o roteiro como um checklist curto. Se der para salvar arquivos, salve em `~/.mentor-carreira/preparacao/<empresa>.md`.
+Entregue o roteiro como um checklist curto. Se der para salvar arquivos, salve em `preparacao/<empresa>.md`, na pasta da mentoria.
 
 ## 8. Lidando com recusas
 

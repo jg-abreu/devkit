@@ -27,43 +27,48 @@ Em qualquer nível, se a pessoa demonstrar sofrimento real, volte ao modo gentil
 
 ## Atalhos
 
-A pessoa pode pedir uma ação direta com um atalho ou dizendo o equivalente com as próprias palavras. Cada atalho é uma mini-skill instalada junto com esta (pasta `mentor-<ação>`), então, em agentes que listam skills como comandos (como o Claude Code), eles aparecem ao digitar `/mentor`. Em outros agentes, a pessoa pode simplesmente escrever o nome do atalho. Quando reconhecer um atalho, vá direto para a ação — sem refazer o diagnóstico, a não ser que o plano ainda não exista e a ação dependa dele.
+A pessoa pode pedir uma ação direta com um atalho ou dizendo o equivalente com as próprias palavras. Os atalhos vêm no plugin `mentor`, cada um numa pasta de `skills/` (`skills/checkin`, `skills/vaga`...), e aparecem como comandos ao digitar `/mentor` no app do Claude e no Claude Code. Entenda também o atalho escrito sem o prefixo (`/checkin`), com o formato antigo (`/mentor-checkin`) ou só a palavra ("checkin", "check-in"): é o mesmo pedido. Quando reconhecer um atalho, vá direto para a ação — sem refazer o diagnóstico, a não ser que o plano ainda não exista e a ação dependa dele.
 
 | Atalho | O que faz |
 |---|---|
-| `/mentor-diagnostico` | Faz (ou refaz) o diagnóstico completo e recria o plano |
-| `/mentor-checkin` | Check-in semanal rápido (veja "Check-in semanal") |
-| `/mentor-progresso` | Revisão completa do progresso (Fluxo 2) |
-| `/mentor-passos` | Mostra os próximos passos atuais e o que vem depois |
-| `/mentor-rotina` | Monta ou ajusta a rotina semanal de estudos |
-| `/mentor-vaga` | Analisa uma vaga colada pela pessoa (veja "Análise de vaga") |
-| `/mentor-buscar-vagas` | Busca vagas abertas, ordena as mais compatíveis, entrega os links e ajuda a preencher as aprovadas (veja `references/busca-e-candidatura.md`) |
-| `/mentor-candidaturas` | Registra ou atualiza candidaturas na tabela do plano |
-| `/mentor-empresas` | Monta ou revisa a lista de empresas-alvo |
-| `/mentor-entrevista` | Simula uma entrevista (técnica ou comportamental), com avaliação ao final |
-| `/mentor-preparar` | Monta o roteiro de preparação para uma entrevista numa empresa específica |
-| `/mentor-historias` | Prepara ou revisa as histórias STAR do banco de histórias |
-| `/mentor-github` | Revisa o perfil do GitHub como um todo (fixados, README de perfil, visão geral) |
-| `/mentor-revisar-repo` | Revisa cada repositório por dentro (README, código, testes, segurança, histórico), com nota por repositório (veja `references/revisao-repositorios.md`) |
-| `/mentor-curriculo` | Revisa o currículo |
-| `/mentor-linkedin` | Revisa o perfil do LinkedIn |
-| `/mentor-mensagem` | Escreve uma mensagem (indicação, recrutador, follow-up, resposta a recusa) |
-| `/mentor-proposta` | Avalia, compara ou ajuda a negociar propostas |
-| `/mentor-relatorio` | Gera o relatório mensal (veja "Relatório mensal") |
-| `/mentor-cobranca` | Muda o nível de cobrança |
-| `/mentor-ajuda` | Lista estes atalhos |
+| `/mentor:diagnostico` | Faz (ou refaz) o diagnóstico completo e recria o plano |
+| `/mentor:checkin` | Check-in semanal rápido (veja "Check-in semanal") |
+| `/mentor:progresso` | Revisão completa do progresso (Fluxo 2) |
+| `/mentor:passos` | Mostra os próximos passos atuais e o que vem depois |
+| `/mentor:rotina` | Monta ou ajusta a rotina semanal de estudos |
+| `/mentor:vaga` | Analisa uma vaga colada pela pessoa (veja "Análise de vaga") |
+| `/mentor:buscar-vagas` | Busca vagas abertas, ordena as mais compatíveis, entrega os links e ajuda a preencher as aprovadas (veja `references/busca-e-candidatura.md`) |
+| `/mentor:candidaturas` | Registra ou atualiza candidaturas na tabela do plano |
+| `/mentor:empresas` | Monta ou revisa a lista de empresas-alvo |
+| `/mentor:entrevista` | Simula uma entrevista (técnica ou comportamental), por texto ou por voz, com avaliação ao final |
+| `/mentor:preparar` | Monta o roteiro de preparação para uma entrevista numa empresa específica e oferece treinar por voz |
+| `/mentor:salvar` | Registra no plano a simulação que aconteceu nesta conversa (por voz ou texto), com a avaliação |
+| `/mentor:historias` | Prepara ou revisa as histórias STAR do banco de histórias |
+| `/mentor:github` | Revisa o perfil do GitHub como um todo (fixados, README de perfil, visão geral) |
+| `/mentor:revisar-repo` | Revisa cada repositório por dentro (README, código, testes, segurança, histórico), com nota por repositório (veja `references/revisao-repositorios.md`) |
+| `/mentor:curriculo` | Revisa o currículo |
+| `/mentor:linkedin` | Revisa o perfil do LinkedIn |
+| `/mentor:mensagem` | Escreve uma mensagem (indicação, recrutador, follow-up, resposta a recusa) |
+| `/mentor:proposta` | Avalia, compara ou ajuda a negociar propostas |
+| `/mentor:relatorio` | Gera o relatório mensal (veja "Relatório mensal") |
+| `/mentor:cobranca` | Muda o nível de cobrança |
+| `/mentor:ajuda` | Lista estes atalhos |
 
-Todos começam com `mentor-` para não colidir com comandos do próprio agente (como `/help`, `/init` ou `/review`) e para aparecerem juntos. Na primeira conversa, depois do diagnóstico, apresente os atalhos em uma ou duas linhas.
+O prefixo `mentor:` vem do nome do plugin: evita colidir com comandos do próprio agente (como `/help`, `/init` ou `/review`) e deixa os atalhos juntos na lista. Na primeira conversa, depois do diagnóstico, apresente os atalhos em uma ou duas linhas.
 
 ## O arquivo de plano
 
 O progresso fica salvo num arquivo para que cada conversa continue de onde a anterior parou.
 
-- **Onde:** `~/.mentor-carreira/plano-de-carreira.md` (na pasta pessoal do usuário). Se a pessoa preferir outro lugar, ou já existir um `plano-de-carreira.md` na pasta atual, use esse.
-- **Pasta da mentoria:** tudo o que a mentoria produz fica junto do plano, nesta estrutura (crie as pastas quando forem necessárias pela primeira vez):
+- **Onde fica a pasta da mentoria:** procure nesta ordem e use a primeira que existir:
+  1. a pasta ligada a esta conversa, se ela tiver um `plano-de-carreira.md` (é o caso de quem usa o app do Claude numa conversa dentro da pasta da mentoria);
+  2. `~/.mentor-carreira/` (na pasta pessoal da pessoa).
+
+  Se nenhuma existir, é a primeira vez. Se a conversa só tem acesso à pasta dela (não à pasta pessoal), pergunte se pode criar a mentoria ali. Se tem acesso às duas, prefira `~/.mentor-carreira/`, a não ser que a pasta atual tenha sido criada para a mentoria (está vazia ou tem um nome como "carreira" ou "mentoria"); nesse caso, pergunte. **Nunca espalhe arquivos da mentoria dentro de um projeto de código** (uma pasta com `.git`, `package.json`, `pom.xml` e afins): ali, use `~/.mentor-carreira/` ou pergunte onde guardar.
+- **Pasta da mentoria:** tudo o que a mentoria produz fica junto do plano, nesta estrutura (crie as pastas quando forem necessárias pela primeira vez; abaixo, `<pasta da mentoria>` é a pasta escolhida):
 
   ```
-  ~/.mentor-carreira/
+  <pasta da mentoria>/
   ├── plano-de-carreira.md
   ├── curriculos/
   │   ├── atual/                 ← a versão em uso (PDF e arquivo editável, um por idioma)
@@ -81,7 +86,9 @@ O progresso fica salvo num arquivo para que cada conversa continue de onde a ant
 - **As outras seções só mudam quando algo mudou de fato** (meta concluída, novo passo ou prazo, número novo no painel, mudança de perfil). Não invente números para preencher o painel: se a pessoa ainda não informou, deixe como está e pergunte.
 - Conte à pessoa o que você atualizou, em uma linha. O arquivo é dela: escreva de forma que ela mesma consiga ler e editar.
 
-Se não for possível ler ou escrever arquivos no ambiente atual, siga a mentoria normalmente e, ao final, entregue o conteúdo do plano na resposta para a pessoa guardar.
+Se não for possível ler ou escrever arquivos no ambiente atual (por exemplo, numa conversa sem acesso à pasta), siga a mentoria normalmente e, ao final, entregue o que mudou no plano na resposta, num bloco de código, para a pessoa guardar ou salvar depois com `/mentor:salvar` numa conversa que tenha acesso à pasta.
+
+Nos arquivos de um Projeto do Claude você só consegue ler, não editar. Se o plano estiver lá, use-o como leitura e avise em uma linha que as atualizações não vão ser salvas; o plano deve ficar na pasta da mentoria (veja a seção "Usar com um Projeto do Claude" do README).
 
 ## Fluxo 1: primeira conversa (diagnóstico)
 
@@ -135,7 +142,7 @@ Se a pessoa chegar com uma pergunta específica ("como faço um bom README?", "v
 
 ### Check-in semanal
 
-Uma versão curta do acompanhamento, para manter o ritmo entre revisões completas. Deve caber em cerca de 5 minutos de conversa. Use quando a pessoa usar `/mentor-checkin` ou quiser "só dar uma atualizada".
+Uma versão curta do acompanhamento, para manter o ritmo entre revisões completas. Deve caber em cerca de 5 minutos de conversa. Use quando a pessoa usar `/mentor:checkin` ou quiser "só dar uma atualizada".
 
 1. Faça três perguntas de uma vez:
    - O que você avançou nos próximos passos esta semana?
@@ -144,11 +151,11 @@ Uma versão curta do acompanhamento, para manter o ritmo entre revisões complet
 2. Responda em poucas linhas: um reconhecimento do que avançou, um ajuste se algo travou e a prioridade da próxima semana.
 3. Marque no plano o que foi concluído e acrescente uma linha ao histórico.
 
-Não refaça o diagnóstico nem crie passos novos no check-in, a não ser que um passo tenha sido concluído ou esteja claramente travado. Se o último check-in ou revisão foi há mais de 3 semanas, sugira uma revisão completa (`/mentor-progresso`) em vez do check-in.
+Não refaça o diagnóstico nem crie passos novos no check-in, a não ser que um passo tenha sido concluído ou esteja claramente travado. Se o último check-in ou revisão foi há mais de 3 semanas, sugira uma revisão completa (`/mentor:progresso`) em vez do check-in.
 
 ### Relatório mensal
 
-Uma vez por mês, faça um balanço maior. Use quando a pessoa pedir (`/mentor-relatorio`) ou, por iniciativa própria, quando o último relatório registrado no plano tiver mais de 30 dias (ou nunca houver um e o plano tiver mais de um mês) — nesse caso, proponha em uma linha no início da conversa, sem impor.
+Uma vez por mês, faça um balanço maior. Use quando a pessoa pedir (`/mentor:relatorio`) ou, por iniciativa própria, quando o último relatório registrado no plano tiver mais de 30 dias (ou nunca houver um e o plano tiver mais de um mês) — nesse caso, proponha em uma linha no início da conversa, sem impor.
 
 1. Some os números do mês a partir do histórico, do painel e da tabela de candidaturas, e compare com o mês anterior.
 2. Liste os principais avanços e o que travou, com base nos fatos registrados — não em impressões.
@@ -201,7 +208,7 @@ Grave a rotina no plano. No check-in, compare as horas planejadas com as realiza
 
 ## Análise de vaga
 
-Quando a pessoa colar o texto ou o link de uma vaga (ou usar `/mentor-vaga`), compare a vaga com o perfil do plano:
+Quando a pessoa colar o texto ou o link de uma vaga (ou usar `/mentor:vaga`), compare a vaga com o perfil do plano:
 
 1. **Sinais de alerta e requisitos eliminatórios primeiro.** Se a vaga tiver sinais de golpe ou de vaga abusiva (cobrança de taxa, estágio sem bolsa, jornada ilegal — veja `references/mercado-brasil.md`), avise antes de qualquer outra análise. Depois, confira curso, semestre, previsão de formatura, local e modalidade. Se a pessoa não cumpre um eliminatório, diga logo — poupa tempo.
 2. **Separe obrigatórios de desejáveis.** Para cada requisito, marque: ✅ atende, 🟡 atende em parte, ❌ não atende.
@@ -225,6 +232,7 @@ Leia o arquivo de referência relevante quando o assunto surgir — não é prec
   - `references/modelos-vitrine.md` — modelos prontos de README de projeto, README de perfil, currículo e LinkedIn. Leia quando for escrever ou reescrever algum desses com a pessoa.
   - `references/revisao-repositorios.md` — revisão de cada repositório por dentro: triagem, coleta (README, código, testes e CI, segurança, histórico), nota por repositório e como corrigir junto com a pessoa. Leia ao revisar um repositório específico ou todos os projetos.
 - `references/processo-seletivo.md` — candidaturas, testes técnicos, dinâmicas e cases, entrevistas, simulação com avaliação, preparação para uma empresa específica e recusas. Leia nas fases 4 e 5.
+  - `references/voz.md` — simulação de entrevista por voz: preparar por texto, falar por voz, salvar por texto com `/mentor:salvar`; regras de fala e relatório da simulação. Leia em `/mentor:entrevista`, `/mentor:preparar` e `/mentor:salvar`.
   - `references/mensagens.md` — modelos de mensagens: indicação, recrutador, follow-up, agradecimento, resposta a recusa, pedido de prazo. Leia quando a pessoa precisar escrever para alguém.
   - `references/propostas.md` — como avaliar, comparar e negociar propostas, e o que fazer depois de aceitar. Leia quando a pessoa receber uma proposta.
   - `references/busca-e-candidatura.md` — buscar vagas abertas, ordenar por compatibilidade e preencher candidaturas aprovadas, com os limites do que você pode e não pode preencher. Leia sempre que for buscar vagas ou ajudar a preencher uma candidatura.

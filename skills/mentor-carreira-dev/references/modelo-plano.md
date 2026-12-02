@@ -32,7 +32,7 @@ _Última atualização: AAAA-MM-DD · Último relatório mensal: AAAA-MM-DD · F
 - **Stack principal:** <linguagem e framework>
 - **Conhecimentos:** <o que já domina> | **Lacunas:** <o que falta>
 - **Links:** GitHub <url> · LinkedIn <url>
-- **Currículo base:** <arquivo em uso em `~/.mentor-carreira/curriculos/atual/` — um por idioma, se houver; usado para anexar e adaptar>
+- **Currículo base:** <arquivo em uso em `curriculos/atual/` da pasta da mentoria — um por idioma, se houver; usado para anexar e adaptar>
 - **Contato para formulários:** <e-mail, telefone e cidade, se a pessoa quiser deixar salvo aqui para o preenchimento de candidaturas; nunca CPF, RG ou dados bancários>
 - **Estilo de mentoria:** gentil | equilibrado | linha dura
 

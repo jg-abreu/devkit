@@ -1,6 +1,6 @@
 # Busca de Vagas e Candidatura Assistida
 
-Fluxo do atalho `/mentor-buscar-vagas`: buscar vagas abertas, ordenar pelas mais compatíveis com a pessoa, entregar os links e, para as que ela aprovar, preencher a candidatura junto com ela.
+Fluxo do atalho `/mentor:buscar-vagas`: buscar vagas abertas, ordenar pelas mais compatíveis com a pessoa, entregar os links e, para as que ela aprovar, preencher a candidatura junto com ela.
 
 O objetivo não é mandar o máximo de candidaturas possível, e sim **economizar o tempo repetitivo** (procurar, filtrar, preencher campos) para a pessoa gastar energia no que importa: escolher bem e se preparar. Mantenha a meta semanal de candidaturas do plano como referência de volume.
 
@@ -79,7 +79,7 @@ Não comece nenhuma candidatura antes de a pessoa dizer quais aprova.
 
 Para cada vaga aprovada, uma de cada vez:
 
-1. **Currículo:** use o PDF de `~/.mentor-carreira/curriculos/atual/` no idioma da vaga (o campo "Currículo base" do plano diz qual é). Ofereça também a versão adaptada para a vaga (`vitrine.md`, "Currículo adaptado para cada vaga"); se a pessoa aceitar, salve em `curriculos/adaptados/` e use essa. Se a pasta não existir, peça o currículo e ofereça guardá-lo lá.
+1. **Currículo:** use o PDF de `curriculos/atual/` da pasta da mentoria no idioma da vaga (o campo "Currículo base" do plano diz qual é). Ofereça também a versão adaptada para a vaga (`vitrine.md`, "Currículo adaptado para cada vaga"); se a pessoa aceitar, salve em `curriculos/adaptados/` e use essa. Se a pasta não existir, peça o currículo e ofereça guardá-lo lá.
 2. **Abra a página de candidatura.**
    - **LinkedIn:** não preencha nem envie candidaturas dentro do LinkedIn — os termos de uso proíbem automação, e uma conta bloqueada custa caro. Entregue o link e os textos prontos (respostas às perguntas, mensagem para o recrutador); a pessoa se candidata.
    - **Gupy e sites de empresas:** se a pessoa não estiver logada, peça que ela faça o login na própria janela e avise quando terminar. Nunca digite senhas e nunca crie contas por ela.

@@ -1,0 +1,12 @@
+{
+  "name": "mentor-carreira",
+  "description": "Mentor de carreira para devs iniciantes, para o app do Claude e o Claude Code.",
+  "owner": { "name": "João Abreu" },
+  "plugins": [
+    {
+      "name": "mentor",
+      "source": "./",
+      "description": "Mentor de carreira para quem busca o primeiro estágio ou a primeira vaga júnior em tecnologia, com o plano salvo entre conversas."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Propostas: Avaliar, Comparar e Negociar
 
-Use quando a pessoa receber uma proposta (ou mais de uma). Use `/mentor-proposta` ou ofereça quando ela contar que foi aprovada.
+Use quando a pessoa receber uma proposta (ou mais de uma). Use `/mentor:proposta` ou ofereça quando ela contar que foi aprovada.
 
 Comece comemorando — chegar a uma proposta é uma grande conquista e merece ser reconhecida antes de qualquer análise.
 

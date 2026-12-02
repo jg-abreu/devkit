@@ -4,8 +4,24 @@ Todas as mudanças relevantes do projeto ficam aqui. O formato segue o [Keep a C
 
 ## [Não lançado]
 
+Versão 2.0.0. **Formato do plano: 1** (sem mudança: o seu plano continua igual).
+
 ### Alterado
+- **O mentor virou um plugin chamado `mentor`**, que se instala pelo app do Claude (Customize > Plugins) ou pelo Claude Code (`/plugin`). A instalação com `npx skills add` saiu do README.
+- **Os atalhos mudaram de nome:** `/mentor-checkin` agora é `/mentor:checkin`, `/mentor-vaga` é `/mentor:vaga`, e assim por diante para todos. O mentor ainda entende o nome antigo e a palavra sozinha ("checkin").
+- A pasta da mentoria não é mais fixa em `~/.mentor-carreira/`: o mentor usa primeiro a pasta ligada à conversa, se ela tiver um `plano-de-carreira.md`, e só depois `~/.mentor-carreira/`. Ele nunca cria arquivos da mentoria dentro de um projeto de código.
 - Aviso do README deixa claro que o mentor não substitui conversar com gente da área.
+
+### Adicionado
+- Simulação de entrevista por voz no app do Claude: `/mentor:entrevista` e `/mentor:preparar` escrevem o roteiro por texto, a simulação acontece por voz e `/mentor:salvar` registra a avaliação no plano.
+- `/mentor:salvar`: registra no plano a simulação da conversa, ou a partir de um relatório colado.
+- Seção "Usar com um Projeto do Claude" no README, com as instruções prontas para o projeto.
+- `scripts/empacotar.ps1`, que gera `dist/mentor.zip` para testar o plugin no app antes de publicar.
+
+### Como migrar da 1.x
+1. Remova os atalhos antigos para não ficarem duplicados: apague as pastas `mentor-*` e `mentor-carreira-dev` de `~/.claude/skills/` (e de `~/.agents/skills/`, se você instalou com `npx skills`).
+2. Instale o plugin seguindo o README.
+3. O seu plano e a pasta `~/.mentor-carreira/` continuam onde estão e funcionam sem mudança.
 
 ## [1.0.0] - 2026-12-01
 
@@ -15,9 +31,9 @@ Primeira versão lançada. **Formato do plano: 1.**
 - Mentor de carreira com diagnóstico, cinco fases, até 3 próximos passos, rotina semanal, check-in, relatório mensal e nível de cobrança ajustável.
 - Arquivo de plano (`~/.mentor-carreira/plano-de-carreira.md`) com painel, candidaturas, empresas-alvo, banco de histórias e simulações de entrevista.
 - Guia detalhado de backend: trilha, stacks, projetos e perguntas de entrevista.
-- `/mentor-buscar-vagas`: busca vagas abertas, ordena pelas mais compatíveis e ajuda a preencher as candidaturas aprovadas.
+- `/mentor:buscar-vagas`: busca vagas abertas, ordena pelas mais compatíveis e ajuda a preencher as candidaturas aprovadas.
 - Leitura do currículo como um ATS e padrão XYZ nas experiências.
-- `/mentor-revisar-repo`: revisão de cada repositório com nota.
+- `/mentor:revisar-repo`: revisão de cada repositório com nota.
 - Pasta da mentoria padronizada, com currículos (atual, versões anteriores e adaptados por vaga) e roteiros de preparação para entrevistas.
 - Campo "Formato do plano" e regra para migrar planos antigos sem perder conteúdo.
 - Este changelog e as regras de versionamento.
