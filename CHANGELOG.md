@@ -18,7 +18,7 @@ Todas as mudanças relevantes do projeto ficam aqui. O formato segue o [Keep a C
 - `/mentor:relatorio`: o relatório mensal passa a rodar no fechamento do mês agendado, dentro da `/mentor:revisao` ou quando a pessoa pede. Os nomes antigos dos atalhos removidos continuam sendo entendidos quando escritos na conversa.
 
 ### Adicionado
-- Tarefas agendadas: no fim do diagnóstico ou do `/mentor:rotina`, o mentor oferece criar o check-in semanal e o fechamento do mês (relatório, candidaturas sem resposta, passos vencidos e empresas que abrem no mês). Nova referência `tarefas-agendadas.md` e seção opcional "Tarefas agendadas" no plano (sem mudança de formato).
+- Tarefas agendadas: no fim do diagnóstico ou do `/mentor:rotina`, o mentor oferece criar o check-in semanal e o fechamento do mês (relatório, candidaturas sem resposta, passos vencidos e empresas que abrem no mês). O `/mentor:checkin`, a `/mentor:revisao` e o relatório mensal recomendam, em uma linha, agendar a tarefa que falta; uma recusa vale por 30 dias. As tarefas só são criadas numa conversa aberta na pasta da mentoria, onde elas vão rodar. Nova referência `tarefas-agendadas.md` e seção opcional "Tarefas agendadas" no plano (sem mudança de formato).
 
 ## [2.2.0] - 2026-12-02
 

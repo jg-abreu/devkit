@@ -223,12 +223,12 @@ Só pare para perguntar no modo automático se a semana não comportar tudo, se 
 
 ## Tarefas agendadas
 
-O que depende só da data não deve depender de a pessoa lembrar. Quando houver uma ferramenta para criar tarefas agendadas (as tarefas agendadas do app do Claude para computador, por exemplo), ofereça duas, seguindo `references/tarefas-agendadas.md`:
+O que depende só da data não deve depender de a pessoa lembrar. Quando você tiver a ferramenta de tarefas agendadas do app do Claude para computador (algo como `create_scheduled_task`, que cria uma tarefa que abre sozinha uma conversa nova na pasta da mentoria), ofereça duas, seguindo `references/tarefas-agendadas.md`. Agendamentos que só valem enquanto a conversa está aberta (`CronCreate`, `/loop`) ou que rodam na nuvem (`/schedule`, `RemoteTrigger`) não servem: sem a ferramenta certa, não ofereça nem recomende.
 
 - **Check-in semanal:** no dia e horário da rotina, abre uma conversa já com as perguntas do check-in.
 - **Fechamento do mês:** no dia 1, gera o relatório mensal e faz a faxina do plano (candidaturas sem resposta, passos vencidos, empresas-alvo que abrem no mês seguinte), sem precisar da pessoa.
 
-Ofereça uma vez, no fim do diagnóstico ou do `/mentor:rotina`, e crie só com o "sim". Grave no plano o que foi criado (seção "Tarefas agendadas"). Sem a ferramenta, não insista: o `/mentor:agenda` coloca o check-in no calendário da pessoa.
+Ofereça no fim do diagnóstico e do `/mentor:rotina`, e recomende em uma linha no fim do `/mentor:checkin`, da `/mentor:revisao` e do relatório mensal, quando a tarefa que faria aquilo sozinha ainda não existe. Crie só com o "sim" e só numa conversa aberta na pasta da mentoria. Grave no plano o que foi criado (seção "Tarefas agendadas"). Se a pessoa recusar, espere 30 dias para recomendar de novo. Sem a ferramenta, não insista: o `/mentor:agenda` coloca o check-in no calendário da pessoa.
 
 ## Análise de vaga
 

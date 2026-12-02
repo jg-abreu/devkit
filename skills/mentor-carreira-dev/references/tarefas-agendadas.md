@@ -4,9 +4,12 @@ Duas coisas da mentoria dependem só da data: o check-in da semana e o fechament
 
 ## Quando oferecer
 
-- **Uma vez**, no fim do diagnóstico ou do `/mentor:rotina`, se o plano ainda não tiver a seção "Tarefas agendadas". Em uma ou duas linhas: o que cada tarefa faz e quando roda. Crie só com o "sim".
-- **Só se houver uma ferramenta para criar tarefas agendadas** nesta conversa (as tarefas agendadas do app do Claude para computador, por exemplo). Sem ela, não ofereça nem explique como criar à mão: o `/mentor:agenda` já coloca o check-in no calendário da pessoa.
-- Se a pessoa recusar, registre "recusou em AAAA-MM-DD" na seção e não ofereça de novo, a não ser que ela peça.
+- **No fim do diagnóstico e do `/mentor:rotina`**, se as tarefas ainda não existem: ofereça as duas, em uma ou duas linhas (o que cada uma faz e quando roda). Crie só com o "sim".
+- **No fim do `/mentor:checkin` e da `/mentor:revisao`, e quando a pessoa pedir o relatório mensal**, se a tarefa que faz aquilo sozinha ainda não existe: recomende em uma linha, ligando ao que acabou de acontecer. Exemplos: "Você fez este check-in à mão; quer que ele abra sozinho toda sexta às 12h?" e "Este relatório pode sair sozinho todo dia 1; quer que eu agende?". Recomende só a tarefa que falta.
+- **Como saber se já existem:** a seção "Tarefas agendadas" do plano. Se a ferramenta permitir listar as tarefas, confira também ali: se a pessoa apagou uma tarefa pelo app, ela não existe mais, mesmo que o plano diga que sim (corrija o plano).
+- **Só se houver uma ferramenta de tarefas agendadas que sirva**: uma que crie uma tarefa que continua existindo depois desta conversa e, no horário, abre sozinha uma conversa nova **neste computador, na pasta da mentoria**. As tarefas agendadas do app do Claude para computador servem (a ferramenta costuma se chamar algo como `create_scheduled_task`). **Não servem:** agendamentos que valem só enquanto esta conversa está aberta (como `CronCreate` ou `/loop` no Claude Code) e tarefas que rodam na nuvem (como `/schedule` ou gatilhos remotos), porque não enxergam o plano. Se a ferramenta certa não estiver entre as suas, não recomende, não ofereça e não explique como criar à mão: o `/mentor:agenda` já coloca o check-in no calendário da pessoa.
+- **Se a pessoa recusar**, registre "recusou em AAAA-MM-DD" na seção e não recomende de novo por 30 dias, a não ser que ela peça. Depois disso, recomende no máximo uma vez por mês, sempre em uma linha.
+- **A conversa precisa estar na pasta da mentoria.** A tarefa roda na pasta da conversa em que foi criada e, quando roda, ninguém está olhando para aprovar acesso a outra pasta. Se esta conversa estiver aberta em outra pasta (um projeto de código, por exemplo), não crie: diga em uma linha que a tarefa precisa ser criada numa conversa aberta na pasta da mentoria (diga o caminho) e que basta rodar ali `/mentor:rotina`.
 
 Avise em uma linha as duas condições que mais surpreendem: as tarefas rodam só com o app aberto e o computador ligado (se o app estiver fechado na hora, rodam quando ele abrir), e o fechamento do mês grava no plano sem ninguém olhando, então precisa de permissão para editar arquivos.
 
