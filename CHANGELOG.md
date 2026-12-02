@@ -4,6 +4,11 @@ Todas as mudanças relevantes do projeto ficam aqui. O formato segue o [Keep a C
 
 ## [Não lançado]
 
+## [2.0.1] - 2026-12-01
+
+### Corrigido
+- Os atalhos agora seguem as regras gerais que eles pulavam: a primeira resposta começa com o nome da conversa (`<Tipo> - (DD/MM/AAAA)`) e a conversa sempre ganha uma linha no histórico do plano.
+
 ## [2.0.0] - 2026-12-01
 
 **Formato do plano: 1** (sem mudança: o seu plano continua igual).
@@ -41,6 +46,7 @@ Primeira versão lançada. **Formato do plano: 1.**
 - Campo "Formato do plano" e regra para migrar planos antigos sem perder conteúdo.
 - Este changelog e as regras de versionamento.
 
-[Não lançado]: https://github.com/jg-abreu/mentor-carreira-dev/compare/v2.0.0...HEAD
+[Não lançado]: https://github.com/jg-abreu/mentor-carreira-dev/compare/v2.0.1...HEAD
+[2.0.1]: https://github.com/jg-abreu/mentor-carreira-dev/releases/tag/v2.0.1
 [2.0.0]: https://github.com/jg-abreu/mentor-carreira-dev/releases/tag/v2.0.0
 [1.0.0]: https://github.com/jg-abreu/mentor-carreira-dev/releases/tag/v1.0.0

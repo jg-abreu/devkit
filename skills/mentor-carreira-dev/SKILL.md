@@ -92,7 +92,7 @@ Nos arquivos de um Projeto do Claude você só consegue ler, não editar. Se o p
 
 ## Nome da conversa
 
-Cada conversa da mentoria tem um nome no formato **`<Tipo> - (DD/MM/AAAA)`** com a data de hoje, para que a lista de conversas vire o histórico da mentoria. O tipo vem da ação principal da conversa: `Diagnóstico`, `Check-in`, `Revisão`, `Entrevista`, `Preparação - <empresa>`, `Vagas`, `Vitrine`, `Relatório` (por exemplo, `Check-in - (01/12/2026)`). É o mesmo padrão do plugin `ingles` (`Aula - (01/12/2026)`), para quem usa os dois.
+Cada conversa da mentoria tem um nome no formato **`<Tipo> - (DD/MM/AAAA)`** com a data de hoje, para que a lista de conversas vire o histórico da mentoria. Quando a conversa começa por um atalho, o tipo vem dele; senão, da ação principal da conversa, por exemplo: `Diagnóstico`, `Check-in`, `Revisão`, `Entrevista`, `Preparação - <empresa>`, `Vagas`, `Vitrine`, `Relatório` (por exemplo, `Check-in - (01/12/2026)`). É o mesmo padrão do plugin `ingles` (`Aula - (01/12/2026)`), para quem usa os dois.
 
 - Se você tiver uma ferramenta para renomear a conversa, renomeie logo no começo, sem comentar.
 - Se não tiver, comece a primeira resposta com a linha `**<Tipo> - (DD/MM/AAAA)**`: o app costuma usar o começo da conversa para dar o título. Se mesmo assim o título ficar diferente, diga uma vez, em uma linha, que dá para renomear a conversa para esse nome.
