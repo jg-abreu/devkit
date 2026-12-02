@@ -26,13 +26,63 @@ Serve para qualquer área, com um guia detalhado para **backend**.
 
 O mentor é um plugin chamado `mentor`. Uma instalação traz o mentor e todos os atalhos.
 
-### No app do Claude (recomendado: tem modo de voz)
+### Recomendado: app do Claude + um Projeto
 
-1. Nas configurações, deixe ligada a criação e edição de arquivos (execução de código).
-2. Em **Customize > Plugins**, clique em **Add > Add marketplace** e cole `jg-abreu/mentor-carreira-dev`. Depois instale o plugin **mentor**.
-3. Crie uma pasta para a mentoria (por exemplo, `Documentos\Carreira`) e converse com o Claude **dentro dessa pasta**. É lá que ficam seu plano, seus currículos e seus roteiros de preparação.
+O jeito recomendado é instalar o plugin no app do Claude para computador e usar o mentor dentro de um **Projeto**:
 
-Plugins instalados no app também aparecem no Claude Code da mesma conta. Os nomes dos menus podem mudar entre versões do app.
+- todas as conversas da mentoria ficam juntas, com as mesmas instruções;
+- a pasta da mentoria fica ligada ao Projeto, então toda conversa já começa lendo o seu plano;
+- tem **modo de voz** para simular entrevistas;
+- as **tarefas agendadas** (check-in semanal e fechamento do mês) ficam e rodam dentro do Projeto.
+
+Antes de começar, deixe ligada nas configurações a criação e edição de arquivos (execução de código). Os nomes dos menus podem mudar entre versões do app.
+
+**1. Adicione o marketplace.** Em **Plugins**, clique em **Add > Add marketplace**, cole `jg-abreu/mentor-carreira-dev` e clique em **Sync**.
+
+![Adicionar o marketplace jg-abreu/mentor-carreira-dev](docs/prints/01-marketplace.png)
+
+**2. Adicione o plugin Mentor.** Ele aparece na lista de plugins. Na página dele dá para ver os atalhos e a versão instalada.
+
+![Página do plugin Mentor instalado](docs/prints/02-plugin.png)
+
+**3. Crie um Projeto.** Em **Projects > New project**, dê um nome (por exemplo, "Carreira") e clique em **Create project**.
+
+![Criar o Projeto Carreira](docs/prints/03-projeto.png)
+
+**4. Ligue a pasta da mentoria ao Projeto.** Na página do Projeto, clique em **Add folder**, abaixo da caixa de mensagem, e escolha a pasta onde vão ficar seu plano, seus currículos e seus roteiros (por exemplo, `Documentos\Carreira`; pode ser uma pasta vazia).
+
+![Escolher a pasta da mentoria](docs/prints/04-pasta.png)
+
+Quando o app perguntar se o Claude pode alterar arquivos nessa pasta, escolha **Always allow**. Sem isso, o mentor lê o plano mas não consegue salvar o check-in, as candidaturas ou a simulação.
+
+![Permitir que o Claude altere os arquivos da pasta](docs/prints/05-permissao.png)
+
+Pronto: o Projeto mostra **Context · 1 linked folder**.
+
+![Projeto com a pasta ligada](docs/prints/06-pasta-ligada.png)
+
+**5. Cole as instruções do Projeto.** Clique em **Instructions > Add** e cole:
+
+```
+Toda conversa neste projeto é uma conversa de mentoria de carreira.
+Use o plugin "mentor" (skill mentor-carreira-dev) desde a primeira mensagem.
+Leia e salve o plano (plano-de-carreira.md) na pasta da mentoria desta conversa,
+seguindo as regras do mentor para escolher a pasta.
+Use uma conversa nova para cada check-in, revisão ou simulação de entrevista.
+Responda sempre em português do Brasil.
+```
+
+**6. Teste.** Numa conversa nova do Projeto, digite `/mentor`: a lista de atalhos aparece. Comece por `/mentor:diagnostico`.
+
+![Atalhos do mentor numa conversa do Projeto](docs/prints/07-atalhos.png)
+
+**Não coloque o plano nos arquivos do Projeto** (em Context, como arquivo enviado). Ali o Claude só lê, não atualiza. O plano fica na pasta ligada.
+
+Plugins instalados no app também aparecem no Claude Code da mesma conta.
+
+### Sem Projeto
+
+Também funciona numa conversa comum do app aberta na pasta da mentoria: o mentor procura o plano na pasta da conversa. Você só perde as instruções fixas e as conversas agrupadas.
 
 ### No Claude Code
 
@@ -142,21 +192,6 @@ No app do Claude para computador, o mentor oferece (no fim do diagnóstico ou do
 Elas só rodam com o app aberto (se estiver fechado na hora, rodam quando ele abrir). O fechamento grava no plano sem você olhando, então precisa de permissão para editar arquivos. Sem tarefas agendadas (na web ou no celular), o `/mentor:agenda` coloca o check-in no seu calendário.
 
 **TickTick:** ele ainda não está no diretório de conectores do Claude. Para usar, conecte um servidor MCP de TickTick; enquanto isso, o plugin entrega a lista pronta para você copiar.
-
-## Usar com um Projeto do Claude
-
-Um Projeto do Claude deixa todas as conversas da mentoria num lugar só. Crie um projeto (por exemplo, "Carreira") e cole isto nas instruções do projeto:
-
-```
-Toda conversa neste projeto é uma conversa de mentoria de carreira.
-Use o plugin "mentor" (skill mentor-carreira-dev) desde a primeira mensagem.
-Leia e salve o plano (plano-de-carreira.md) na pasta da mentoria desta conversa,
-seguindo as regras do mentor para escolher a pasta.
-Use uma conversa nova para cada check-in, revisão ou simulação de entrevista.
-Responda sempre em português do Brasil.
-```
-
-**Não coloque o plano nos arquivos do projeto.** Ali o Claude só lê, não atualiza: o mentor leria o plano, mas não conseguiria salvar o check-in, as candidaturas ou a simulação. O plano fica na pasta da mentoria.
 
 ## Busca de vagas
 

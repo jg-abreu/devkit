@@ -4,6 +4,14 @@ Todas as mudanças relevantes do projeto ficam aqui. O formato segue o [Keep a C
 
 ## [Não lançado]
 
+## [3.0.1] - 2026-12-02
+
+### Corrigido
+- O check-in e a revisão não recomendavam agendar as tarefas no app do Claude: a ferramenta de tarefas agendadas vem para ser carregada sob demanda e o mentor desistia sem procurar. Agora ele procura antes de decidir.
+
+### Alterado
+- A instalação no README recomenda usar o mentor dentro de um Projeto do app do Claude, passo a passo com prints.
+
 ## [3.0.0] - 2026-12-02
 
 ### Alterado

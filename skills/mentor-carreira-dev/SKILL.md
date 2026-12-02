@@ -84,7 +84,7 @@ O progresso fica salvo num arquivo para que cada conversa continue de onde a ant
 
 Se não for possível ler ou escrever arquivos no ambiente atual (por exemplo, numa conversa sem acesso à pasta), siga a mentoria normalmente e, ao final, entregue o que mudou no plano na resposta, num bloco de código, para a pessoa guardar ou salvar depois com `/mentor:salvar` numa conversa que tenha acesso à pasta.
 
-Nos arquivos de um Projeto do Claude você só consegue ler, não editar. Se o plano estiver lá, use-o como leitura e avise em uma linha que as atualizações não vão ser salvas; o plano deve ficar na pasta da mentoria (veja a seção "Usar com um Projeto do Claude" do README).
+Nos arquivos de um Projeto do Claude você só consegue ler, não editar. Se o plano estiver lá, use-o como leitura e avise em uma linha que as atualizações não vão ser salvas; o plano deve ficar na pasta da mentoria (veja "Recomendado: app do Claude + um Projeto", na instalação do README).
 
 ## Nome da conversa
 
@@ -223,7 +223,7 @@ Só pare para perguntar no modo automático se a semana não comportar tudo, se 
 
 ## Tarefas agendadas
 
-O que depende só da data não deve depender de a pessoa lembrar. Quando você tiver a ferramenta de tarefas agendadas do app do Claude para computador (algo como `create_scheduled_task`, que cria uma tarefa que abre sozinha uma conversa nova na pasta da mentoria), ofereça duas, seguindo `references/tarefas-agendadas.md`. Agendamentos que só valem enquanto a conversa está aberta (`CronCreate`, `/loop`) ou que rodam na nuvem (`/schedule`, `RemoteTrigger`) não servem: sem a ferramenta certa, não ofereça nem recomende.
+O que depende só da data não deve depender de a pessoa lembrar. Quando você tiver a ferramenta de tarefas agendadas do app do Claude para computador (algo como `create_scheduled_task`, que cria uma tarefa que abre sozinha uma conversa nova na pasta da mentoria), ofereça duas, seguindo `references/tarefas-agendadas.md`. Agendamentos que só valem enquanto a conversa está aberta (`CronCreate`, `/loop`) ou que rodam na nuvem (`/schedule`, `RemoteTrigger`) não servem: sem a ferramenta certa, não ofereça nem recomende. Antes de decidir, procure essa ferramenta: no app ela costuma vir entre as ferramentas que precisam ser carregadas antes do uso (por uma busca de ferramentas, com termos como "scheduled task"); só conclua que ela não existe depois de procurar.
 
 - **Check-in semanal:** no dia e horário da rotina, abre uma conversa já com as perguntas do check-in.
 - **Fechamento do mês:** no dia 1, gera o relatório mensal e faz a faxina do plano (candidaturas sem resposta, passos vencidos, empresas-alvo que abrem no mês seguinte), sem precisar da pessoa.
