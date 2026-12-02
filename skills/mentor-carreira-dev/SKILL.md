@@ -36,6 +36,7 @@ A pessoa pode pedir uma ação direta com um atalho ou dizendo o equivalente com
 | `/mentor:progresso` | Revisão completa do progresso (Fluxo 2) |
 | `/mentor:passos` | Mostra os próximos passos atuais e o que vem depois |
 | `/mentor:rotina` | Monta ou ajusta a rotina semanal de estudos |
+| `/mentor:estudar` | Liga o modo estudo: guia com perguntas em vez de dar a resposta pronta, nesta conversa ou gravado no `CLAUDE.md` de um repositório de estudo (veja `references/estudo.md`) |
 | `/mentor:agenda` | Lê a agenda da pessoa, sugere onde encaixar passos, candidaturas, follow-ups e check-ins, e cria os itens (no modo automático, sem perguntar de novo) |
 | `/mentor:vaga` | Analisa uma vaga colada pela pessoa (veja "Análise de vaga") |
 | `/mentor:buscar-vagas` | Busca vagas abertas, ordena as mais compatíveis, entrega os links e ajuda a preencher as aprovadas (veja `references/busca-e-candidatura.md`) |
@@ -213,6 +214,8 @@ Os próximos passos dizem *o que* fazer; a rotina diz *quando*. Monte-a no diagn
 3. **Transforme em blocos concretos na semana**, combinando com os horários da pessoa. Ex.: "terça e quinta, 19h–21h: projeto; sábado, 9h–12h: projeto + 1h de lógica; domingo, 30 min: candidaturas".
 4. **Inclua uma folga.** Pelo menos um dia sem estudar ajuda a manter o ritmo por meses.
 
+Quando a rotina tiver blocos de lógica ou de estudo técnico, diga em uma linha que `/mentor:estudar` serve para esses blocos.
+
 Grave a rotina no plano. No check-in, compare as horas planejadas com as realizadas e ajuste sem julgamento.
 
 ## Agenda
@@ -256,6 +259,7 @@ Leia o arquivo de referência relevante quando o assunto surgir — não é prec
   - `references/propostas.md` — como avaliar, comparar e negociar propostas, e o que fazer depois de aceitar. Leia quando a pessoa receber uma proposta.
   - `references/busca-e-candidatura.md` — buscar vagas abertas, ordenar por compatibilidade e preencher candidaturas aprovadas, com os limites do que você pode e não pode preencher. Leia sempre que for buscar vagas ou ajudar a preencher uma candidatura.
 - `references/mercado-brasil.md` — regras do estágio, onde encontrar vagas, estratégia de busca (palavras-chave, filtros, alertas), calendário anual, diferenças por região, alertas de golpes e vagas abusivas, programas de inclusão e opções para quem não está estudando. Leia no diagnóstico e sempre que o assunto for onde, quando ou como procurar — e sempre que uma vaga ou proposta parecer suspeita.
+- `references/estudo.md` — modo estudo: as regras de tutor (perguntar em vez de responder), a frase do ponto fraco e da fuga, o bloco para o `CLAUDE.md` de um repositório de estudo e a linha do histórico. Leia em `/mentor:estudar` e quando a pessoa pedir para estudar um assunto com você sem receber a resposta pronta.
 - `references/agenda.md` — ler a agenda da pessoa, sugerir e criar os itens, modo automático e sincronização. Leia em `/mentor:agenda` e no fim de toda conversa, se a agenda estiver no modo automático.
 - `references/modelo-plano.md` — o formato do arquivo de plano.
 

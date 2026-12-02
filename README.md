@@ -11,6 +11,7 @@ Em vez de dicas genéricas, o mentor:
 - **analisa vagas**: você cola uma vaga e ele diz o quanto você atende e se vale se candidatar;
 - **busca vagas para você**: procura vagas abertas, ordena pelas mais compatíveis com o seu perfil e, para as que você aprovar, preenche a candidatura junto com você. Ele nunca digita senhas ou documentos e só envia depois do seu "sim" (veja "Busca de vagas" abaixo);
 - **simula entrevistas por texto ou por voz**, com avaliação registrada no plano;
+- tem um **modo estudo** em que guia com perguntas em vez de dar a resposta pronta;
 - faz **check-ins semanais** rápidos para manter o ritmo;
 - tem **nível de cobrança ajustável**: gentil, equilibrado ou linha dura;
 - mantém um **painel com seus números** (horas, projetos, candidaturas, entrevistas), uma **tabela de candidaturas**, uma lista de **empresas-alvo** e um **banco de histórias** para entrevistas;
@@ -84,6 +85,7 @@ Digite `/mentor` para ver todos na lista de comandos.
 | `/mentor:progresso` | Revisão completa do progresso |
 | `/mentor:passos` | Próximos passos atuais |
 | `/mentor:rotina` | Monta ou ajusta a rotina de estudos |
+| `/mentor:estudar` | Modo estudo: o mentor guia com perguntas em vez de dar a resposta pronta |
 | `/mentor:agenda` | Lê sua agenda, sugere onde encaixar passos, candidaturas, follow-ups e check-ins, e cria as tarefas |
 | `/mentor:vaga` | Analisa uma vaga (cole o texto ou link junto) |
 | `/mentor:buscar-vagas` | Busca vagas abertas, ordena as mais compatíveis e ajuda a se candidatar às que você aprovar |
@@ -110,6 +112,17 @@ Entrevista é falada, e treinar falando mostra o que o texto esconde. No app do 
 3. **Saia da voz e digite** `/mentor:salvar`. Ele lê a simulação na própria conversa, dá as notas por critério e registra tudo no plano.
 
 O mentor recebe só a transcrição, não o áudio: ele avalia o que você disse (clareza, estrutura, exemplos), não tom de voz ou sotaque.
+
+## Modo estudo
+
+Com `/mentor:estudar`, o mentor para de entregar a resposta pronta. Ele pergunta até você chegar na resposta, pede o porquê de cada decisão, manda tentar antes de pesquisar a sintaxe e pede o desenho antes do código. Uma das regras é sua: o mentor lê no plano em que você trava e o que costuma fazer em vez de insistir (pedir a solução, pular para uma feature nova), confirma com você e não deixa você fugir para lá. Se você tentou duas vezes e continua travado, ele ajuda um degrau por vez: uma dica, depois parte da solução, depois a solução explicada e um problema parecido para você resolver sozinho.
+
+Dá para usar de dois jeitos:
+
+- **Numa conversa:** digite `/mentor:estudar algoritmos` (ou o assunto que for) e a conversa vira uma sessão de estudo. No fim, o plano ganha uma linha com o que você resolveu sozinho e onde travou.
+- **Num repositório de estudo**, como uma pasta de exercícios de algoritmos: no Claude Code, rode `/mentor:estudar` dentro dele e o mentor oferece gravar as regras no fim do `CLAUDE.md`. Daí em diante, toda conversa naquele repositório já começa no modo estudo. Ele não faz commit, e não serve para projetos de trabalho, em que você precisa de código pronto.
+
+A ideia veio do [mentor-prompt](https://github.com/guithepc/mentor-prompt), de guithepc.
 
 ## Agenda
 
@@ -165,6 +178,7 @@ skills/
 │       ├── modelos-vitrine.md       # modelos de README, currículo e LinkedIn
 │       ├── processo-seletivo.md     # candidaturas, testes, dinâmicas e entrevistas
 │       ├── voz.md                   # simulação de entrevista por voz e /mentor:salvar
+│       ├── estudo.md                # modo estudo e bloco para o CLAUDE.md
 │       ├── mensagens.md             # modelos de mensagens
 │       ├── propostas.md             # avaliar, comparar e negociar propostas
 │       ├── busca-e-candidatura.md   # buscar vagas e candidatura assistida

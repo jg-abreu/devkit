@@ -4,6 +4,12 @@ Todas as mudanças relevantes do projeto ficam aqui. O formato segue o [Keep a C
 
 ## [Não lançado]
 
+## [2.2.0] - 2026-12-02
+
+### Adicionado
+- `/mentor:estudar`: modo estudo, em que o mentor guia com perguntas em vez de dar a resposta pronta. Funciona numa conversa (o plano ganha uma linha com o que a pessoa resolveu sozinha e onde travou) ou gravado no fim do `CLAUDE.md` de um repositório de estudo. Uma das regras vem do plano: o ponto fraco da pessoa e o que ela costuma fazer para fugir dele. Ideia do [mentor-prompt](https://github.com/guithepc/mentor-prompt).
+- `/mentor:rotina` indica o modo estudo para os blocos de lógica e de estudo técnico.
+
 ## [2.1.0] - 2026-12-02
 
 ### Adicionado
@@ -63,7 +69,8 @@ Primeira versão lançada. **Formato do plano: 1.**
 - Campo "Formato do plano" e regra para migrar planos antigos sem perder conteúdo.
 - Este changelog e as regras de versionamento.
 
-[Não lançado]: https://github.com/jg-abreu/mentor-carreira-dev/compare/v2.1.0...HEAD
+[Não lançado]: https://github.com/jg-abreu/mentor-carreira-dev/compare/v2.2.0...HEAD
+[2.2.0]: https://github.com/jg-abreu/mentor-carreira-dev/releases/tag/v2.2.0
 [2.1.0]: https://github.com/jg-abreu/mentor-carreira-dev/releases/tag/v2.1.0
 [2.0.3]: https://github.com/jg-abreu/mentor-carreira-dev/releases/tag/v2.0.3
 [2.0.2]: https://github.com/jg-abreu/mentor-carreira-dev/releases/tag/v2.0.2
