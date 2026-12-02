@@ -1,6 +1,6 @@
 ---
 name: ajuda
-description: Atalho do Mentor de Carreira para Devs Iniciantes (plugin mentor) — lista todos os atalhos do mentor. Use quando o usuário digitar /mentor:ajuda.
+description: Atalho do Mentor de Carreira (plugin mentor) — lista todos os atalhos do mentor. Use quando o usuário digitar /mentor:ajuda.
 disable-model-invocation: true
 ---
 

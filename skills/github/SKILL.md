@@ -1,6 +1,6 @@
 ---
 name: github
-description: Atalho do Mentor de Carreira para Devs Iniciantes (plugin mentor) — revisa o GitHub e os projetos. Use quando o usuário digitar /mentor:github.
+description: Atalho do Mentor de Carreira (plugin mentor) — revisa o perfil do GitHub e os projetos fixados. Use quando o usuário digitar /mentor:github.
 disable-model-invocation: true
 ---
 

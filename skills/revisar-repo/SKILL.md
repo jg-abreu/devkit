@@ -1,6 +1,6 @@
 ---
 name: revisar-repo
-description: Atalho do Mentor de Carreira para Devs Iniciantes (plugin mentor) — revisa cada repositório do GitHub da pessoa (README, código, testes, segurança e histórico) e dá uma nota por repositório com as correções em ordem de impacto. Use quando o usuário digitar /mentor:revisar-repo.
+description: Atalho do Mentor de Carreira (plugin mentor) — revisa cada repositório do GitHub (README, código, testes, segurança e histórico) e dá uma nota por repositório, com as correções em ordem de impacto. Use quando o usuário digitar /mentor:revisar-repo.
 disable-model-invocation: true
 ---
 

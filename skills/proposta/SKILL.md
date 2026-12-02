@@ -1,6 +1,6 @@
 ---
 name: proposta
-description: Atalho do Mentor de Carreira para Devs Iniciantes (plugin mentor) — avalia, compara ou ajuda a negociar propostas de estágio ou emprego. Use quando o usuário digitar /mentor:proposta.
+description: Atalho do Mentor de Carreira (plugin mentor) — avalia, compara ou ajuda a negociar propostas de estágio ou emprego. Use quando o usuário digitar /mentor:proposta.
 disable-model-invocation: true
 ---
 

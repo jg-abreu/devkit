@@ -1,6 +1,6 @@
 ---
 name: progresso
-description: Atalho do Mentor de Carreira para Devs Iniciantes (plugin mentor) — revisão completa do progresso e do plano. Use quando o usuário digitar /mentor:progresso.
+description: Atalho do Mentor de Carreira (plugin mentor) — faz a revisão completa do progresso e do plano. Use quando o usuário digitar /mentor:progresso.
 disable-model-invocation: true
 ---
 

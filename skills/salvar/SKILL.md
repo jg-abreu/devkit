@@ -1,6 +1,6 @@
 ---
 name: salvar
-description: Atalho do Mentor de Carreira para Devs Iniciantes (plugin mentor) — registra no plano a simulação de entrevista que aconteceu nesta conversa (por voz ou texto), ou a partir de um relatório colado. Use quando o usuário digitar /mentor:salvar.
+description: Atalho do Mentor de Carreira (plugin mentor) — salva no plano a simulação de entrevista desta conversa (por texto ou voz), ou uma simulação a partir de um relatório colado. Use quando o usuário digitar /mentor:salvar.
 disable-model-invocation: true
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: vaga
-description: Atalho do Mentor de Carreira para Devs Iniciantes (plugin mentor) — analisa uma vaga e diz se vale se candidatar. Use quando o usuário digitar /mentor:vaga.
+description: Atalho do Mentor de Carreira (plugin mentor) — analisa uma vaga e diz se vale se candidatar. Use quando o usuário digitar /mentor:vaga.
 disable-model-invocation: true
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: buscar-vagas
-description: Atalho do Mentor de Carreira para Devs Iniciantes (plugin mentor) — busca vagas abertas, ordena as mais compatíveis com o seu perfil, entrega os links e ajuda a preencher as candidaturas que você aprovar. Use quando o usuário digitar /mentor:buscar-vagas.
+description: Atalho do Mentor de Carreira (plugin mentor) — busca vagas abertas, ordena as mais compatíveis com o perfil, entrega os links e ajuda a preencher as candidaturas que a pessoa aprovar. Use quando o usuário digitar /mentor:buscar-vagas.
 disable-model-invocation: true
 ---
 

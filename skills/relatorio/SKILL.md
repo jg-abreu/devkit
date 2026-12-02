@@ -1,6 +1,6 @@
 ---
 name: relatorio
-description: Atalho do Mentor de Carreira para Devs Iniciantes (plugin mentor) — gera o relatório mensal de progresso. Use quando o usuário digitar /mentor:relatorio.
+description: Atalho do Mentor de Carreira (plugin mentor) — gera o relatório mensal de progresso. Use quando o usuário digitar /mentor:relatorio.
 disable-model-invocation: true
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: curriculo
-description: Atalho do Mentor de Carreira para Devs Iniciantes (plugin mentor) — revisa o currículo. Use quando o usuário digitar /mentor:curriculo.
+description: Atalho do Mentor de Carreira (plugin mentor) — revisa o currículo. Use quando o usuário digitar /mentor:curriculo.
 disable-model-invocation: true
 ---
 

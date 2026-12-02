@@ -1,6 +1,6 @@
 ---
 name: empresas
-description: Atalho do Mentor de Carreira para Devs Iniciantes (plugin mentor) — monta ou revisa a lista de empresas-alvo. Use quando o usuário digitar /mentor:empresas.
+description: Atalho do Mentor de Carreira (plugin mentor) — monta ou revisa a lista de empresas-alvo. Use quando o usuário digitar /mentor:empresas.
 disable-model-invocation: true
 ---
 

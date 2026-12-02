@@ -1,6 +1,6 @@
 ---
 name: candidaturas
-description: Atalho do Mentor de Carreira para Devs Iniciantes (plugin mentor) — registra ou atualiza candidaturas no plano. Use quando o usuário digitar /mentor:candidaturas.
+description: Atalho do Mentor de Carreira (plugin mentor) — registra ou atualiza candidaturas no plano. Use quando o usuário digitar /mentor:candidaturas.
 disable-model-invocation: true
 ---
 

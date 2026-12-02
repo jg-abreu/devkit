@@ -1,6 +1,6 @@
 ---
 name: checkin
-description: Atalho do Mentor de Carreira para Devs Iniciantes (plugin mentor) — check-in semanal rápido do progresso. Use quando o usuário digitar /mentor:checkin.
+description: Atalho do Mentor de Carreira (plugin mentor) — faz o check-in semanal rápido do progresso. Use quando o usuário digitar /mentor:checkin.
 disable-model-invocation: true
 ---
 

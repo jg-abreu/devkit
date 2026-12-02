@@ -1,6 +1,6 @@
 ---
 name: rotina
-description: Atalho do Mentor de Carreira para Devs Iniciantes (plugin mentor) — monta ou ajusta a rotina semanal de estudos. Use quando o usuário digitar /mentor:rotina.
+description: Atalho do Mentor de Carreira (plugin mentor) — monta ou ajusta a rotina semanal de estudos. Use quando o usuário digitar /mentor:rotina.
 disable-model-invocation: true
 ---
 

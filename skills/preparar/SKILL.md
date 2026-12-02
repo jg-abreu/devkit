@@ -1,6 +1,6 @@
 ---
 name: preparar
-description: Atalho do Mentor de Carreira para Devs Iniciantes (plugin mentor) — monta um roteiro de preparação para a entrevista numa empresa específica e oferece treinar por voz. Use quando o usuário digitar /mentor:preparar.
+description: Atalho do Mentor de Carreira (plugin mentor) — monta um roteiro de preparação para a entrevista numa empresa específica e oferece treinar por voz. Use quando o usuário digitar /mentor:preparar.
 disable-model-invocation: true
 ---
 

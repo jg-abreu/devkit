@@ -1,6 +1,6 @@
 ---
 name: linkedin
-description: Atalho do Mentor de Carreira para Devs Iniciantes (plugin mentor) — revisa o perfil do LinkedIn. Use quando o usuário digitar /mentor:linkedin.
+description: Atalho do Mentor de Carreira (plugin mentor) — revisa o perfil do LinkedIn. Use quando o usuário digitar /mentor:linkedin.
 disable-model-invocation: true
 ---
 

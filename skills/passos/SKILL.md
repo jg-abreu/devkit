@@ -1,6 +1,6 @@
 ---
 name: passos
-description: Atalho do Mentor de Carreira para Devs Iniciantes (plugin mentor) — mostra os próximos passos atuais do plano. Use quando o usuário digitar /mentor:passos.
+description: Atalho do Mentor de Carreira (plugin mentor) — mostra os próximos passos atuais do plano. Use quando o usuário digitar /mentor:passos.
 disable-model-invocation: true
 ---
 

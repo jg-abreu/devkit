@@ -1,6 +1,6 @@
 ---
 name: mensagem
-description: Atalho do Mentor de Carreira para Devs Iniciantes (plugin mentor) — escreve uma mensagem para indicação, recrutador, follow-up ou resposta a recusa. Use quando o usuário digitar /mentor:mensagem.
+description: Atalho do Mentor de Carreira (plugin mentor) — escreve uma mensagem para indicação, recrutador, follow-up ou resposta a recusa. Use quando o usuário digitar /mentor:mensagem.
 disable-model-invocation: true
 ---
 

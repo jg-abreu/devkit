@@ -1,10 +1,19 @@
 {
   "name": "mentor",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "description": "Mentor de carreira para devs iniciantes que buscam o primeiro estágio ou a primeira vaga júnior no Brasil: diagnóstico, próximos passos, rotina, vitrine, busca de vagas, simulação de entrevista por texto ou voz e plano salvo entre conversas.",
-  "author": { "name": "João Abreu" },
+  "author": {
+    "name": "João Abreu"
+  },
   "homepage": "https://github.com/jg-abreu/mentor-carreira-dev",
   "repository": "https://github.com/jg-abreu/mentor-carreira-dev",
   "license": "MIT",
-  "keywords": ["carreira", "estagio", "primeiro-emprego", "dev", "mentoria", "entrevista"]
+  "keywords": [
+    "carreira",
+    "estagio",
+    "primeiro-emprego",
+    "dev",
+    "mentoria",
+    "entrevista"
+  ]
 }

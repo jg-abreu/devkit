@@ -1,6 +1,6 @@
 ---
 name: diagnostico
-description: Atalho do Mentor de Carreira para Devs Iniciantes (plugin mentor) — faz (ou refaz) o diagnóstico completo e cria um novo plano de carreira. Use quando o usuário digitar /mentor:diagnostico.
+description: Atalho do Mentor de Carreira (plugin mentor) — faz ou refaz o diagnóstico completo e cria um novo plano de carreira. Use quando o usuário digitar /mentor:diagnostico.
 disable-model-invocation: true
 ---
 

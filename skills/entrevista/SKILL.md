@@ -1,6 +1,6 @@
 ---
 name: entrevista
-description: Atalho do Mentor de Carreira para Devs Iniciantes (plugin mentor) — simula uma entrevista técnica ou comportamental, por texto ou por voz na mesma conversa. Use quando o usuário digitar /mentor:entrevista.
+description: Atalho do Mentor de Carreira (plugin mentor) — simula uma entrevista técnica ou comportamental, por texto ou por voz na mesma conversa. Use quando o usuário digitar /mentor:entrevista.
 disable-model-invocation: true
 ---
 

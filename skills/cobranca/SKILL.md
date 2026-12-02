@@ -1,6 +1,6 @@
 ---
 name: cobranca
-description: Atalho do Mentor de Carreira para Devs Iniciantes (plugin mentor) — muda o nível de cobrança do mentor (gentil, equilibrado ou linha dura). Use quando o usuário digitar /mentor:cobranca.
+description: Atalho do Mentor de Carreira (plugin mentor) — muda o nível de cobrança do mentor (gentil, equilibrado ou linha dura). Use quando o usuário digitar /mentor:cobranca.
 disable-model-invocation: true
 ---
 

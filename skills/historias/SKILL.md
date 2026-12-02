@@ -1,6 +1,6 @@
 ---
 name: historias
-description: Atalho do Mentor de Carreira para Devs Iniciantes (plugin mentor) — prepara ou revisa as histórias STAR para entrevistas. Use quando o usuário digitar /mentor:historias.
+description: Atalho do Mentor de Carreira (plugin mentor) — prepara ou revisa as histórias STAR para entrevistas. Use quando o usuário digitar /mentor:historias.
 disable-model-invocation: true
 ---
 
