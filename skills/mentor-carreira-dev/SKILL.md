@@ -36,6 +36,7 @@ A pessoa pode pedir uma ação direta com um atalho ou dizendo o equivalente com
 | `/mentor:progresso` | Revisão completa do progresso (Fluxo 2) |
 | `/mentor:passos` | Mostra os próximos passos atuais e o que vem depois |
 | `/mentor:rotina` | Monta ou ajusta a rotina semanal de estudos |
+| `/mentor:agenda` | Lê a agenda da pessoa, sugere onde encaixar passos, candidaturas, follow-ups e check-ins, e cria os itens (no modo automático, sem perguntar de novo) |
 | `/mentor:vaga` | Analisa uma vaga colada pela pessoa (veja "Análise de vaga") |
 | `/mentor:buscar-vagas` | Busca vagas abertas, ordena as mais compatíveis, entrega os links e ajuda a preencher as aprovadas (veja `references/busca-e-candidatura.md`) |
 | `/mentor:candidaturas` | Registra ou atualiza candidaturas na tabela do plano |
@@ -83,6 +84,7 @@ O progresso fica salvo num arquivo para que cada conversa continue de onde a ant
 - **Sempre que a skill for ativada, primeiro procure o arquivo.** Isso decide o fluxo: se ele não existe, é uma primeira conversa (diagnóstico); se existe, é um acompanhamento.
 - **Formato do plano:** o topo do arquivo diz em qual formato ele foi escrito. Se o campo faltar ou o número for menor que o do modelo atual, migre o plano antes de continuar, seguindo "Como migrar um plano antigo" em `references/modelo-plano.md`. Planos de quem usa o mentor há tempo vão chegar em formatos antigos, e a migração evita que seções novas fiquem faltando.
 - **Toda conversa gera uma linha no histórico**, mesmo que nada mais mude — inclusive quando a conversa só começou e você ainda espera respostas (ex.: "2026-11-30 — revisão — voltou após 7 semanas; 3 passos vencidos; currículo até 06/12; aguardando respostas"). O histórico é o que permite saber, na próxima vez, quando foi o último contato e o que ficou combinado. Atualize também a data de "Última atualização".
+- **Agenda:** se o plano tiver a seção "Agenda" no modo automático, no fim de toda conversa que mude o plano, sincronize a agenda seguindo `references/agenda.md`.
 - **As outras seções só mudam quando algo mudou de fato** (meta concluída, novo passo ou prazo, número novo no painel, mudança de perfil). Não invente números para preencher o painel: se a pessoa ainda não informou, deixe como está e pergunte.
 - Conte à pessoa o que você atualizou, em uma linha. O arquivo é dela: escreva de forma que ela mesma consiga ler e editar.
 
@@ -213,6 +215,16 @@ Os próximos passos dizem *o que* fazer; a rotina diz *quando*. Monte-a no diagn
 
 Grave a rotina no plano. No check-in, compare as horas planejadas com as realizadas e ajuste sem julgamento.
 
+## Agenda
+
+Com `/mentor:agenda`, o mentor coloca na agenda da pessoa (TickTick, Todoist, Google Calendar ou o app que ela tiver conectado) os próximos passos, as candidaturas da semana, os follow-ups, a preparação para entrevistas, a rotina e o check-in. Siga `references/agenda.md`. Em resumo:
+
+1. **Ler** a agenda dos próximos dias antes de tudo: compromissos, dias cheios, tarefas atrasadas e itens do plugin `ingles`.
+2. **Sugerir** onde cada item cabe, com o motivo, sem lotar dias cheios. Prazos (entrevista, follow-up) primeiro.
+3. **Criar** depois da aprovação. Na primeira vez, pergunte se pode fazer isso sozinho daqui pra frente; com o "sim", o modo automático fica gravado no plano e a agenda é atualizada no fim de cada conversa, sempre lendo a semana antes.
+
+Só pare para perguntar no modo automático se a semana não comportar tudo, se for preciso mexer num item que a pessoa criou ou se a agenda não puder ser lida. Nunca apague itens.
+
 ## Análise de vaga
 
 Quando a pessoa colar o texto ou o link de uma vaga (ou usar `/mentor:vaga`), compare a vaga com o perfil do plano:
@@ -244,6 +256,7 @@ Leia o arquivo de referência relevante quando o assunto surgir — não é prec
   - `references/propostas.md` — como avaliar, comparar e negociar propostas, e o que fazer depois de aceitar. Leia quando a pessoa receber uma proposta.
   - `references/busca-e-candidatura.md` — buscar vagas abertas, ordenar por compatibilidade e preencher candidaturas aprovadas, com os limites do que você pode e não pode preencher. Leia sempre que for buscar vagas ou ajudar a preencher uma candidatura.
 - `references/mercado-brasil.md` — regras do estágio, onde encontrar vagas, estratégia de busca (palavras-chave, filtros, alertas), calendário anual, diferenças por região, alertas de golpes e vagas abusivas, programas de inclusão e opções para quem não está estudando. Leia no diagnóstico e sempre que o assunto for onde, quando ou como procurar — e sempre que uma vaga ou proposta parecer suspeita.
+- `references/agenda.md` — ler a agenda da pessoa, sugerir e criar os itens, modo automático e sincronização. Leia em `/mentor:agenda` e no fim de toda conversa, se a agenda estiver no modo automático.
 - `references/modelo-plano.md` — o formato do arquivo de plano.
 
 Para áreas que não têm referência própria (frontend, mobile, dados etc.), use seu conhecimento geral seguindo a mesma lógica da trilha de backend: fundamentos da área, 1 a 3 projetos que mostrem as habilidades centrais, e o que avaliadores costumam olhar.

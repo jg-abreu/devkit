@@ -91,6 +91,17 @@ Status possíveis: enviada · teste · entrevista · proposta · recusada · sem
 - **O que travou:** <...>
 - **Foco do próximo mês:** <...>
 
+## Agenda
+_(Opcional: só existe depois do primeiro `/mentor:agenda`. Veja `agenda.md`.)_
+- **App:** <TickTick, Todoist, Google Calendar…> · **Lista ou calendário:** <nome>
+- **Modo:** automático | manual — _autorizado em AAAA-MM-DD_
+- **Preferências:** <dia do check-in, horários para candidaturas, horários a evitar, período lido (padrão 7 dias)>
+
+### Itens na agenda
+| Item | Data | ID no app | Situação |
+|---|---|---|---|
+| — | — | — | — |
+
 ## Histórico de conversas
 - AAAA-MM-DD — <diagnóstico | revisão | check-in | relatório> — <1 linha: o que foi discutido e decidido; no check-in, horas estudadas e candidaturas enviadas na semana>
 ```

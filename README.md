@@ -84,6 +84,7 @@ Digite `/mentor` para ver todos na lista de comandos.
 | `/mentor:progresso` | Revisão completa do progresso |
 | `/mentor:passos` | Próximos passos atuais |
 | `/mentor:rotina` | Monta ou ajusta a rotina de estudos |
+| `/mentor:agenda` | Lê sua agenda, sugere onde encaixar passos, candidaturas, follow-ups e check-ins, e cria as tarefas |
 | `/mentor:vaga` | Analisa uma vaga (cole o texto ou link junto) |
 | `/mentor:buscar-vagas` | Busca vagas abertas, ordena as mais compatíveis e ajuda a se candidatar às que você aprovar |
 | `/mentor:candidaturas` | Registra ou atualiza candidaturas |
@@ -109,6 +110,22 @@ Entrevista é falada, e treinar falando mostra o que o texto esconde. No app do 
 3. **Saia da voz e digite** `/mentor:salvar`. Ele lê a simulação na própria conversa, dá as notas por critério e registra tudo no plano.
 
 O mentor recebe só a transcrição, não o áudio: ele avalia o que você disse (clareza, estrutura, exemplos), não tom de voz ou sotaque.
+
+## Agenda
+
+O mentor coloca na sua agenda os próximos passos, as candidaturas da semana, os follow-ups, a preparação para entrevistas, a rotina e o check-in. Funciona com o app de tarefas ou calendário que você tiver conectado ao Claude (TickTick, Todoist, Google Calendar, Microsoft To Do…).
+
+1. **Lê a sua semana primeiro:** compromissos, dias cheios, tarefas atrasadas e o que o plugin `ingles` já marcou.
+2. **Sugere** onde cada item cabe, com o motivo, sem lotar os dias cheios.
+3. **Cria** depois do seu "sim".
+
+Na primeira vez (`/mentor:agenda`) ele pergunta se pode fazer isso sozinho daqui pra frente. Com o "sim", a agenda passa a ser atualizada no fim de cada conversa, sempre lendo a semana antes, e ele só pergunta de novo se a semana não comportar tudo. Ele nunca apaga tarefas e nunca mexe nas que você criou sem perguntar. Para desligar, é só pedir.
+
+**Uma permissão só:** na primeira vez que o plugin criar uma tarefa, o app do Claude pede permissão para usar o conector da sua agenda. Escolha **Always allow** para não ser perguntado de novo.
+
+**Sem abrir o Claude:** no Projeto da mentoria, em **Scheduled**, crie uma tarefa semanal que rode `/mentor:agenda` (por exemplo, domingo à noite).
+
+**TickTick:** ele ainda não está no diretório de conectores do Claude. Para usar, conecte um servidor MCP de TickTick; enquanto isso, o plugin entrega a lista pronta para você copiar.
 
 ## Usar com um Projeto do Claude
 
@@ -153,6 +170,7 @@ skills/
 │       ├── busca-e-candidatura.md   # buscar vagas e candidatura assistida
 │       ├── revisao-repositorios.md  # revisão de cada repositório
 │       ├── mercado-brasil.md        # Lei do Estágio, onde e quando procurar
+│       ├── agenda.md                # ler a agenda, sugerir e criar as tarefas
 │       └── modelo-plano.md          # formato do arquivo de progresso
 └── <atalho>/SKILL.md                # um atalho por pasta: checkin, vaga, salvar... (/mentor:checkin)
 scripts/
