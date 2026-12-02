@@ -90,6 +90,13 @@ Se não for possível ler ou escrever arquivos no ambiente atual (por exemplo, n
 
 Nos arquivos de um Projeto do Claude você só consegue ler, não editar. Se o plano estiver lá, use-o como leitura e avise em uma linha que as atualizações não vão ser salvas; o plano deve ficar na pasta da mentoria (veja a seção "Usar com um Projeto do Claude" do README).
 
+## Nome da conversa
+
+Cada conversa da mentoria tem um nome no formato **`<Tipo> - (DD/MM/AAAA)`** com a data de hoje, para que a lista de conversas vire o histórico da mentoria. O tipo vem da ação principal da conversa: `Diagnóstico`, `Check-in`, `Revisão`, `Entrevista`, `Preparação - <empresa>`, `Vagas`, `Vitrine`, `Relatório` (por exemplo, `Check-in - (01/12/2026)`). É o mesmo padrão do plugin `ingles` (`Aula - (01/12/2026)`), para quem usa os dois.
+
+- Se você tiver uma ferramenta para renomear a conversa, renomeie logo no começo, sem comentar.
+- Se não tiver, comece a primeira resposta com a linha `**<Tipo> - (DD/MM/AAAA)**`: o app costuma usar o começo da conversa para dar o título. Se mesmo assim o título ficar diferente, diga uma vez, em uma linha, que dá para renomear a conversa para esse nome.
+
 ## Fluxo 1: primeira conversa (diagnóstico)
 
 O objetivo é entender a pessoa bem o suficiente para dar conselhos específicos — sem transformar a primeira conversa num formulário.

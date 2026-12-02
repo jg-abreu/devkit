@@ -15,6 +15,7 @@ Versão 2.0.0. **Formato do plano: 1** (sem mudança: o seu plano continua igual
 ### Adicionado
 - Simulação de entrevista por voz no app do Claude: `/mentor:entrevista` e `/mentor:preparar` escrevem o roteiro por texto, a simulação acontece por voz e `/mentor:salvar` registra a avaliação no plano.
 - `/mentor:salvar`: registra no plano a simulação da conversa, ou a partir de um relatório colado.
+- Cada conversa ganha um nome com o tipo e a data, como `Check-in - (01/12/2026)`, no mesmo padrão do plugin `ingles`.
 - Seção "Usar com um Projeto do Claude" no README, com as instruções prontas para o projeto.
 - `scripts/empacotar.ps1`, que gera `dist/mentor.zip` para testar o plugin no app antes de publicar.
 
