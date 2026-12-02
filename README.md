@@ -191,6 +191,8 @@ No app do Claude para computador, o mentor oferece (no fim do diagnóstico ou do
 
 Num Projeto, elas são criadas para rodar no seu computador, porque é ali que está a pasta da mentoria, e aparecem em **Scheduled**, na barra lateral. Elas só rodam com o app aberto e o computador ligado (se o app estiver fechado na hora, rodam quando ele abrir). O fechamento grava no plano sem você olhando, então precisa de permissão para editar arquivos. Sem tarefas agendadas (na web ou no celular), o `/mentor:agenda` coloca o check-in no seu calendário.
 
+![As duas tarefas do mentor em Scheduled, rodando neste computador, no Projeto Carreira](docs/prints/08-tarefas.png)
+
 **TickTick:** ele ainda não está no diretório de conectores do Claude. Para usar, conecte um servidor MCP de TickTick; enquanto isso, o plugin entrega a lista pronta para você copiar.
 
 ## Busca de vagas
