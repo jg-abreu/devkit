@@ -233,7 +233,7 @@ scripts/
 
 ## Projetos relacionados
 
-- **[Professor de Inglês](https://github.com/jg-abreu/professor-ingles):** se seu objetivo inclui entrevista em inglês, o professor pode usar o banco de histórias do mentor para simular a entrevista em inglês.
+- **[Método dos Poliglotas](https://github.com/jg-abreu/professor-ingles):** plugin de inglês com exposição, roleplay e shadowing. Se seu objetivo inclui entrevista em inglês, o roleplay de entrevista pode usar o banco de histórias do mentor.
 
 ## Contribuindo
 
