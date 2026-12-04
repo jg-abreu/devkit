@@ -9,6 +9,7 @@ Todas as mudanças relevantes do projeto ficam aqui. O formato segue o [Keep a C
 
 ### Adicionado
 - `/mentor:briefing`: monta o perfil em 2 ou 3 blocos de perguntas (matrícula, área, o que já sabe, vitrine, tempo, local, urgência e candidaturas), dá uma olhada rápida na vitrine e diz em que fase a pessoa está (Base, Vitrine ou Candidatura) e qual o maior obstáculo. Sugere criar a pasta `Documentos\Carreira` na primeira vez.
+- `/mentor:passos`: confere o que saiu da semana anterior (feito, em parte ou não feito, com o motivo) e monta os passos da semana pela fase, dentro das horas desta semana. O que travou por dificuldade volta quebrado em partes menores. No primeiro uso oferece um lembrete semanal: tarefa agendada no Claude, evento na agenda (pelo conector ou por um arquivo `.ics`) ou nenhum.
 
 ### Removido
 - Todos os atalhos e referências da v3. Os que voltarem serão redesenhados um a um.
