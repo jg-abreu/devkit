@@ -4,6 +4,15 @@ Todas as mudanças relevantes do projeto ficam aqui. O formato segue o [Keep a C
 
 ## [Não lançado]
 
+### Alterado
+- Redesenho do zero (v4), comando por comando. Foco só em estágio no Brasil. Os dados da pessoa passam a ficar em arquivos separados por assunto (`perfil.md`, `historico.md`...) em vez do `plano-de-carreira.md` único.
+
+### Adicionado
+- `/mentor:briefing`: monta o perfil em 2 ou 3 blocos de perguntas (matrícula, área, o que já sabe, vitrine, tempo, local, urgência e candidaturas), dá uma olhada rápida na vitrine e diz em que fase a pessoa está (Base, Vitrine ou Candidatura) e qual o maior obstáculo. Sugere criar a pasta `Documentos\Carreira` na primeira vez.
+
+### Removido
+- Todos os atalhos e referências da v3. Os que voltarem serão redesenhados um a um.
+
 ## [3.0.2] - 2026-12-02
 
 ### Corrigido
