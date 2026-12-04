@@ -24,6 +24,7 @@ Comandos da v4:
 | `/mentor:briefing` | escrito e testado |
 | `/mentor:passos` | escrito e testado |
 | `/mentor:candidatar` | escrito, sem teste (precisa do Claude in Chrome e de sites reais) |
+| `/mentor:curriculo` | escrito e testado (método do [resume-optimizer-star-ats](https://github.com/guithepc/resume-optimizer-star-ats), com crédito) |
 
 ## Decisões que valem para todos os comandos
 
