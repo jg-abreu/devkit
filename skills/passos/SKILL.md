@@ -67,7 +67,7 @@ Se a mudança de horas parece permanente ("agora trabalho o dia todo"), ofereça
 | Fase | Passos |
 |---|---|
 | **Base** | Estudar o essencial da área **e** começar um projeto pequeno já na primeira semana. Aprender fazendo, sem esperar "saber tudo". |
-| **Vitrine** | Terminar e publicar o projeto com README, fazer projetos maiores e mais completos para o portfólio, montar o currículo, arrumar o GitHub e o LinkedIn. |
+| **Vitrine** | Terminar e publicar o projeto com README, fazer projetos maiores e mais completos para o portfólio, montar o currículo com o `/mentor:curriculo`, arrumar o GitHub e o LinkedIn com o `/mentor:vitrine`, que revisa e escreve o README, o título e o "Sobre". |
 | **Candidatura** | Um passo recomendando rodar o `/mentor:candidatar`, que busca vagas, se candidata e acompanha as candidaturas (sem meta de quantidade). Treinar entrevista e teste de lógica com o `/mentor:entrevista`, que também prepara para uma entrevista marcada. Continuar evoluindo o projeto. |
 
 **O guia da área** diz o que é cada passo. Leia na skill `guias` do plugin `mentor` (arquivo `${CLAUDE_PLUGIN_ROOT}/skills/guias/<área>.md`; se esse caminho não funcionar, `../guias/<área>.md`, na pasta vizinha a esta) só o que precisar:
