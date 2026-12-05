@@ -29,6 +29,7 @@ Comandos da v4:
 | `/mentor:estudar` | escrito e testado |
 | `/mentor:vitrine` | escrito e testado |
 | `/mentor:mensagem` | escrito e testado |
+| `/mentor:proposta` | escrito e testado |
 
 ## Decisões que valem para todos os comandos
 

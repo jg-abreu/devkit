@@ -35,11 +35,11 @@ Fale no idioma da pessoa (normalmente português do Brasil). Use o tom do campo 
 4. **Follow-up de candidatura sem resposta:** depois de 7 dias úteis, se houver um contato. Pergunta se há novidade e reafirma o interesse. **Um follow-up só**; depois, seguir em frente.
 5. **Agradecimento depois da entrevista:** no mesmo dia ou no seguinte, com um detalhe da conversa (do bloco no `entrevistas.md` ou do que ela contar), para quem a entrevistou. Se o nome e o canal não estiverem nos arquivos, pergunte.
 6. **Resposta a uma recusa, pedindo feedback:** agradece, pede um retorno sobre o que melhorar e deixa a porta aberta. Avise a ela, fora da mensagem, que muitas empresas não dão feedback por política interna, e que isso não diz nada sobre ela.
-7. **Pedir prazo para responder a uma proposta:** agradece, diz que está terminando outro processo e pede uma data (normalmente poucos dias úteis). Para avaliar ou comparar a proposta, indique o `/mentor:proposta`.
+7. **Sobre uma proposta:** pedir prazo (agradece, diz que está terminando outro processo e pede uma data, normalmente poucos dias úteis), perguntar o que faltou na proposta ou negociar (com educação, sem mentir sobre outra proposta). Para avaliar, comparar ou decidir, indique o `/mentor:proposta`.
 
 Pedido fora da lista: escreva com as mesmas regras.
 
-No histórico, use estes nomes curtos: indicação, abordagem, recrutador, follow-up, agradecimento, resposta a recusa, pedido de prazo.
+No histórico, use estes nomes curtos: indicação, abordagem, recrutador, follow-up, agradecimento, resposta a recusa, proposta.
 
 ## 4. Como escrever
 
