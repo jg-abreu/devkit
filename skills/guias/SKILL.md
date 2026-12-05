@@ -11,6 +11,7 @@ Cada área tem um guia escrito para **estágio no Brasil**, num arquivo desta pa
 | Área | Arquivo |
 |---|---|
 | Backend | `backend.md` |
+| Frontend | `frontend.md` |
 
 Todo guia tem as mesmas cinco seções. Leia só a que você precisa:
 
