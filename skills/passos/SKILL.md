@@ -28,7 +28,7 @@ Com o "sim", siga a skill `briefing` do plugin `mentor` (arquivo `${CLAUDE_PLUGI
 
 Olhe a data em "Semana de" no `passos.md`:
 
-- **Não há `passos.md`:** é a primeira semana. Pule o check-in e vá para a seção 5, perguntando antes só as horas desta semana (seção 4, segundo item).
+- **Não há `passos.md`:** é a primeira semana. Não há semana anterior para conferir: numa mensagem só, pergunte as horas desta semana (seção 4, segundo item) e faça as perguntas do checklist do guia da área (seção 5). Depois vá para a seção 5.
 - **Menos de 7 dias:** a semana ainda está em andamento. Mostre os passos atuais com o status de cada um e pergunte se ela quer marcar o que já fez ou ajustar algum passo. Atualize o `passos.md` com o que ela disser e registre no histórico (seção 7). Não monte semana nova, a não ser que ela peça.
 - **7 dias ou mais:** faça o check-in (seção 4) e monte a semana nova.
 - **Mais de 14 dias:** no começo da mensagem do check-in, comente em uma linha, sem julgar, que faz um tempo que ela não aparece, e pergunte se algo mudou no perfil (horas, área, rotina, matrícula). Se mudou, atualize o `perfil.md`.
@@ -70,6 +70,13 @@ Se a mudança de horas parece permanente ("agora trabalho o dia todo"), ofereça
 | **Vitrine** | Terminar e publicar o projeto com README, fazer projetos maiores e mais completos para o portfólio, montar o currículo, arrumar o GitHub e o LinkedIn. |
 | **Candidatura** | Um passo recomendando rodar o `/mentor:candidatar`, que busca vagas, se candidata e acompanha as candidaturas (sem meta de quantidade). Preparação para entrevista e teste técnico. Continuar evoluindo o projeto. |
 
+**O guia da área** diz o que é cada passo. Leia na skill `guias` do plugin `mentor` (arquivo `${CLAUDE_PLUGIN_ROOT}/skills/guias/<área>.md`; se esse caminho não funcionar, `../guias/<área>.md`, na pasta vizinha a esta) só o que precisar:
+- **Seção 1:** a lista da fase e o checklist. Na primeira semana, ou quando não souber o que falta, faça as perguntas do checklist junto com a pergunta das horas. O que ela ainda não sabe vem antes do resto, mesmo que a fase seja outra, na ordem da lista do guia, até encher a semana.
+- **Seção 2:** a linguagem, se o perfil ainda não tem uma. Ajude a escolher na própria conversa, com os critérios do guia, para os passos da semana já usarem a linguagem escolhida. Se precisar saber o que ela prefere, pergunte na mesma mensagem das horas e do checklist. Com a escolha feita, grave no campo "O que já sabe" do perfil (ex.: "linguagem de backend: Python") junto com o `passos.md`, e registre no histórico (`perfil: linguagem: Python`). Se ela quiser olhar vagas antes de decidir, isso vira o primeiro passo ("olhar 20 vagas de estágio e contar as linguagens, ~1 h") e os outros passos usam a linguagem sugerida. O framework é escolhido pela mesma tabela quando chegar o passo dele.
+- **Seção 3:** o projeto da vez e o escopo mínimo dele.
+
+Se a área não tiver guia, monte os passos com o que você sabe das vagas de estágio daquela área, no mesmo espírito.
+
 Pode entrar um pouco da fase seguinte quando fizer sentido (ex.: quem está na Vitrine e já tem currículo pode começar a se candidatar). E pode entrar o que ficou faltando de uma fase anterior (ex.: criar o LinkedIn para quem já está na Candidatura).
 
 **Casos especiais:**
@@ -90,7 +97,7 @@ Pode entrar um pouco da fase seguinte quando fizer sentido (ex.: quem está na V
 
 Semana de: AAAA-MM-DD
 Horas desta semana: <X> h (passos somam ~<Y> h)
-Fase: Base | Vitrine | Candidatura
+Fase: Base | Vitrine | Candidatura (a do perfil)
 
 1. <passo concreto> — ~<h> h
    - Por quê: <uma linha>
@@ -108,7 +115,7 @@ Acrescente as linhas ao fim do `historico.md`, sem apagar nada:
 - Resultado da semana anterior: `AAAA-MM-DD — passos — semana anterior: <X> de <Y> feitos; <passo que não saiu>: <motivo> (<dificuldade | intercorrência>)`. Com mais de um passo que não saiu, repita `; <passo>: <motivo> (<tipo>)` para cada um.
 - Semana nova: `AAAA-MM-DD — passos — semana nova: <N> passos, ~<H> h; fase <fase>`
 - Ajuste no meio da semana: `AAAA-MM-DD — passos — ajuste: <o que mudou>`
-- Mudança no perfil ou lembrete criado: `AAAA-MM-DD — passos — perfil: <o que mudou>` (ex.: "área: frontend"; "lembrete: tarefa agendada, domingo 20h")
+- Mudança no perfil ou lembrete criado ou recusado: `AAAA-MM-DD — passos — perfil: <o que mudou>` (ex.: "área: frontend"; "lembrete: tarefa agendada, domingo 20h")
 
 ## 8. O lembrete semanal
 

@@ -123,13 +123,7 @@ Para a vaga que chegou por fora dos sites de estágio (indicação, e-mail de re
 
 ## 8. Palavras-chave de ATS
 
-Use a lista da área do perfil. Para **backend**, a lista de estágio abaixo. Para as outras áreas, monte na hora uma lista equivalente com o que as vagas de **estágio** daquela área pedem no Brasil, com o mesmo formato (alto e médio valor).
-
-**Backend (estágio)**
-- **Alto valor:** Git, GitHub, SQL, PostgreSQL, MySQL, APIs REST, HTTP, JSON, Java, Spring Boot, Python, Django, FastAPI, Node.js, Express, JavaScript, TypeScript, C#, .NET, Programação Orientada a Objetos, Testes unitários.
-- **Médio valor:** Docker, Linux, JPA, Hibernate, ORM, MVC, JUnit, pytest, Jest, GitHub Actions, CI/CD, Swagger/OpenAPI, autenticação (JWT), estruturas de dados, Scrum, metodologias ágeis, AWS (básico).
-
-As vagas brasileiras misturam termos em português e em inglês: use no currículo o termo que aparece nas vagas da área (ex.: "APIs REST", "testes unitários").
+Use a seção "4. Palavras-chave" do guia da área do perfil, na skill `guias` do plugin `mentor` (arquivo `${CLAUDE_PLUGIN_ROOT}/skills/guias/<área>.md`; se esse caminho não funcionar, `../guias/<área>.md`, na pasta vizinha a esta). Se a área não tiver guia, monte na hora uma lista com o que as vagas de **estágio** daquela área pedem no Brasil, no mesmo formato (alto e médio valor).
 
 ## 9. Ao gravar
 
