@@ -158,7 +158,8 @@ Quase sempre aparecem, e ela pode se preparar 100%. Use os projetos reais dela. 
 - Me explica a arquitetura do seu projeto.
 - Por que essa linguagem, esse framework e esse banco?
 - Qual foi a parte mais difícil e como você resolveu?
-- Como você testou? E como colocou no ar?
+- Como você testou?
+- Como colocou no ar?
 - Se tivesse 1 milhão de usuários, o que quebraria primeiro? (Não precisa acertar: é para ver o raciocínio.)
 - O que você faria diferente se começasse de novo?
 

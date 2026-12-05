@@ -68,7 +68,7 @@ Se a mudança de horas parece permanente ("agora trabalho o dia todo"), ofereça
 |---|---|
 | **Base** | Estudar o essencial da área **e** começar um projeto pequeno já na primeira semana. Aprender fazendo, sem esperar "saber tudo". |
 | **Vitrine** | Terminar e publicar o projeto com README, fazer projetos maiores e mais completos para o portfólio, montar o currículo, arrumar o GitHub e o LinkedIn. |
-| **Candidatura** | Um passo recomendando rodar o `/mentor:candidatar`, que busca vagas, se candidata e acompanha as candidaturas (sem meta de quantidade). Preparação para entrevista e teste técnico. Continuar evoluindo o projeto. |
+| **Candidatura** | Um passo recomendando rodar o `/mentor:candidatar`, que busca vagas, se candidata e acompanha as candidaturas (sem meta de quantidade). Treinar entrevista e teste de lógica com o `/mentor:entrevista`, que também prepara para uma entrevista marcada. Continuar evoluindo o projeto. |
 
 **O guia da área** diz o que é cada passo. Leia na skill `guias` do plugin `mentor` (arquivo `${CLAUDE_PLUGIN_ROOT}/skills/guias/<área>.md`; se esse caminho não funcionar, `../guias/<área>.md`, na pasta vizinha a esta) só o que precisar:
 - **Seção 1:** a lista da fase e o checklist. Na primeira semana, ou quando não souber o que falta, faça as perguntas do checklist junto com a pergunta das horas. O que ela ainda não sabe vem antes do resto, mesmo que a fase seja outra, na ordem da lista do guia, até encher a semana.
