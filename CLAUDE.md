@@ -30,6 +30,7 @@ Comandos da v4:
 | `/mentor:vitrine` | escrito e testado |
 | `/mentor:mensagem` | escrito e testado |
 | `/mentor:proposta` | escrito e testado |
+| `/mentor:ajuda` | escrito e testado |
 
 ## Decisões que valem para todos os comandos
 

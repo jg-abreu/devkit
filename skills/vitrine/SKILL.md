@@ -24,6 +24,7 @@ Decida pelo que ela mandou:
 | Link de um repositório (`github.com/<usuário>/<repo>`) | Só esse repositório, por dentro (seção 3) |
 | Link do perfil do GitHub (`github.com/<usuário>`) | O perfil e os repositórios principais (seções 3 e 4) |
 | Link do LinkedIn (`linkedin.com/in/...`) | Só o LinkedIn (seção 5) |
+| Uma parte pelo nome, sem link ("meu LinkedIn", "meu GitHub") | Só essa parte, com o link do `perfil.md`; sem ele, peça o link ou o texto |
 | Nada | Tudo, com os links do `perfil.md`; os que faltarem, peça numa mensagem só |
 | Um currículo | Diga em uma linha que o currículo é com o `/mentor:curriculo` |
 
