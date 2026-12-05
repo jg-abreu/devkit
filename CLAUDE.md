@@ -27,6 +27,7 @@ Comandos da v4:
 | `/mentor:curriculo` | escrito e testado (método do [resume-optimizer-star-ats](https://github.com/guithepc/resume-optimizer-star-ats), com crédito) |
 | `/mentor:entrevista` | escrito e testado |
 | `/mentor:estudar` | escrito e testado |
+| `/mentor:vitrine` | escrito e testado |
 
 ## Decisões que valem para todos os comandos
 
