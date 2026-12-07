@@ -18,7 +18,7 @@ As decisões ficam na nota `10-Projetos/mentor-redesenho.md` do vault do Obsidia
 
 | Comando | Estado |
 |---|---|
-| `/devkit:briefing` | rascunho do mentor; refazer: só monta o perfil |
+| `/devkit:briefing` | escrito e testado |
 | `/devkit:curriculo` | rascunho do mentor; refazer para todos os níveis |
 | `/devkit:linkedin` | a escrever (rascunho: `vitrine`) |
 | `/devkit:github` | a escrever (rascunho: `vitrine`) |
@@ -31,7 +31,7 @@ As decisões ficam na nota `10-Projetos/mentor-redesenho.md` do vault do Obsidia
 
 - **Público:** devs no Brasil, de qualquer nível. A ferramenta se ajusta ao nível que a pessoa disser (ou ao do perfil). Mercado e língua brasileiros.
 - **Só plugin do Claude:** as ações precisam de plano pago (Claude in Chrome ou controle do computador). As skills seguem o formato padrão `SKILL.md`; versões para outras IAs podem vir depois, se fizerem falta.
-- **Dados da pessoa:** numa pasta só dela (`Documentos\Carreira`), nunca dentro de um projeto de código. **Um arquivo por assunto:** `perfil.md`, `historico.md`, `candidaturas.md`, `curriculos/`... Cada comando lê só o que precisa. Sem pasta ligada (arquivos enviados a um Projeto), os arquivos contam como a pasta e o Claude entrega no fim cada arquivo que mudou, completo, para a pessoa trocar.
+- **Dados da pessoa:** numa pasta só dela (`Documentos\Carreira`), nunca dentro de um projeto de código. **Um arquivo por assunto:** `perfil.md`, `historico.md`, `candidaturas.md`, `curriculos/`... Cada comando lê só o que precisa. Sem pasta ligada, a ferramenta funciona sem memória e entrega na conversa o que gravaria (o caminho de enviar e trocar arquivos num Projeto saiu; os rascunhos do mentor ainda o têm e perdem ao serem refeitos).
 - **Perfil:** o `/devkit:briefing` é o caminho recomendado e só monta o perfil. Quem vai direto a uma ferramenta não fica bloqueado: ela pergunta o que falta (ou tira do currículo) e grava no perfil.
 - **Histórico:** toda conversa acrescenta uma linha em `historico.md`: `AAAA-MM-DD — <comando> — <o que aconteceu>`.
 - **Escrita:** todo texto escrito para a pessoa (posts, bios, "Sobre", README, mensagens) segue `skills/referencias/escrita.md`: as regras do humanizer (a skill, se instalada) e nunca inventar fato.
