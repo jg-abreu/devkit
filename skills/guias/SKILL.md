@@ -12,6 +12,7 @@ Cada área tem um guia escrito para **estágio no Brasil**, num arquivo desta pa
 |---|---|
 | Backend | `backend.md` |
 | Frontend | `frontend.md` |
+| Dados (análise e BI no centro; engenharia e ciência de dados como desvio) | `dados.md` |
 
 Todo guia tem as mesmas cinco seções. Leia só a que você precisa:
 
