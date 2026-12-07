@@ -1,14 +1,14 @@
 {
   "name": "mentor-carreira",
-  "description": "Mentor de carreira para devs iniciantes que buscam o primeiro estágio no Brasil, para o app do Claude e o Claude Code.",
+  "description": "Caixa de ferramentas de carreira para devs no Brasil, para o app do Claude e o Claude Code.",
   "owner": {
     "name": "João Abreu"
   },
   "plugins": [
     {
-      "name": "mentor",
+      "name": "devkit",
       "source": "./",
-      "description": "Mentor de carreira para devs iniciantes que buscam o primeiro estágio no Brasil, com perfil salvo entre conversas."
+      "description": "Caixa de ferramentas de carreira para devs no Brasil: currículo, LinkedIn, GitHub, posts, candidaturas e mensagens."
     }
   ]
 }
