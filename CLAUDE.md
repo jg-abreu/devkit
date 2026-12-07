@@ -20,7 +20,7 @@ As decisões ficam na nota `10-Projetos/mentor-redesenho.md` do vault do Obsidia
 |---|---|
 | `/devkit:briefing` | escrito e testado |
 | `/devkit:curriculo` | escrito e testado |
-| `/devkit:linkedin` | a escrever (rascunho: `vitrine`) |
+| `/devkit:linkedin` | escrito e testado |
 | `/devkit:github` | a escrever (rascunho: `vitrine`) |
 | `/devkit:post` | a escrever (novo) |
 | `/devkit:mensagem` | rascunho do mentor |
