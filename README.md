@@ -1,91 +1,57 @@
-# Mentor de Carreira para Devs Iniciantes
+# devkit
 
-Um plugin para o Claude (app e Claude Code) para quem busca o **primeiro estágio em tecnologia no Brasil**.
+Uma caixa de ferramentas de carreira para **devs no Brasil, de qualquer nível**: estágio, júnior, pleno, sênior, staff, gestão e quem está mudando de área. É um plugin do Claude e funciona no app (conversas e Projetos) e no Claude Code.
 
-O mentor é duas coisas ao mesmo tempo:
-
-- **Um guia:** conhece você com um briefing, diz em que fase você está (Base, Vitrine ou Candidatura) e monta os passos de cada semana dentro das horas que você tem. Na conversa seguinte, continua de onde parou.
-- **Uma caixa de ferramentas:** comandos que resolvem na hora, com ou sem perfil: otimizar o currículo, revisar o GitHub e o LinkedIn, estudar com perguntas, se candidatar, escrever mensagens, simular entrevistas e avaliar propostas.
-
-A ajuda é específica para a sua área, com guias escritos para **backend**, **frontend** e **dados**. Para outras áreas, o mentor usa o que sabe do mercado de estágio.
+Cada ferramenta resolve uma coisa na hora: o currículo, o LinkedIn, o GitHub, um post, uma candidatura, uma mensagem. Com a extensão Claude in Chrome, o devkit também faz a parte chata no seu navegador (aplica o texto no LinkedIn, preenche a candidatura, envia a mensagem), sempre com o seu "sim" para cada envio.
 
 ## Comandos
 
-Digite `/mentor` para ver todos na lista de comandos. Dá para escrever junto com o comando o que você quer (`/mentor:curriculo adapta para esta vaga`).
-
-**O guia**
+Digite `/devkit` para ver todos na lista de comandos. Dá para escrever junto com o comando o que você quer (`/devkit:curriculo adapta para esta vaga`).
 
 | Comando | O que faz |
 |---|---|
-| `/mentor:briefing` | Monta o seu perfil e diz em que fase você está. Comece por aqui. |
-| `/mentor:passos` | Confere a semana que passou e monta os passos desta, dentro das horas que você tem. |
+| `/devkit:briefing` | Monta o seu perfil, para as outras ferramentas não perguntarem tudo de novo. Recomendado para começar. |
+| `/devkit:curriculo` | Avalia, otimiza ou cria o currículo, ou adapta para uma vaga. Bullets com resultado, palavras-chave de ATS e PDF legível para os sistemas de seleção. |
+| `/devkit:linkedin` | Revisa e escreve o perfil do LinkedIn e aplica campo a campo com o seu "sim". Cuida do Open to Work e da discrição se você está empregado. |
+| `/devkit:github` | Revisa o perfil e os repositórios, escreve README, bio e descrição e aplica por pull request (o merge é seu). |
+| `/devkit:post` | Sugere ideias de post tiradas do seu trabalho e revisa o rascunho que você escreveu. Não escreve nem publica: o post é seu. |
+| `/devkit:candidatar` | Busca vagas, se candidata com o seu "sim" e acompanha cada processo. Precisa do Claude in Chrome. |
+| `/devkit:mensagem` | Escreve e envia mensagens: indicação, recrutador, follow-up, agradecimento, resposta a proposta. |
+| `/devkit:ajuda` | Mostra as ferramentas e sugere o que faz sentido agora. |
 
-**A caixa de ferramentas**
-
-| Comando | O que faz |
-|---|---|
-| `/mentor:curriculo` | Cria, avalia e otimiza o currículo, ou adapta para uma vaga. |
-| `/mentor:vitrine` | Revisa e escreve o GitHub (perfil e repositórios) e o LinkedIn. |
-| `/mentor:estudar` | Modo estudo: o mentor guia com perguntas e não entrega a resposta pronta. |
-| `/mentor:candidatar` | Busca vagas, se candidata com o seu "sim" e acompanha cada processo. Precisa do Claude in Chrome. |
-| `/mentor:mensagem` | Escreve mensagens para recrutadores e contatos: indicação, follow-up, agradecimento. |
-| `/mentor:entrevista` | Simula a entrevista (RH, técnica e lógica) e prepara você para uma entrevista marcada. |
-| `/mentor:proposta` | Avalia uma proposta pela Lei do Estágio, compara propostas e ajuda a negociar. |
-| `/mentor:ajuda` | Mostra os comandos e sugere o que faz sentido agora. |
+Nenhuma ferramenta exige o briefing antes: quem vai direto ao currículo, por exemplo, recebe só as perguntas que faltam.
 
 ## Instalação
 
-O mentor é um plugin chamado `mentor`. Uma instalação traz todos os comandos.
+O plugin se chama `devkit`. Uma instalação traz todos os comandos.
 
-### No app do Claude, com um Projeto ligado a uma pasta
+### No app do Claude
 
-É o jeito recomendado: o mentor lê e grava os seus arquivos numa pasta do seu computador, e toda conversa do Projeto já começa sabendo quem você é. Precisa do **Claude Desktop** num **plano pago** (Pro, Max, Team ou Enterprise), com o app aberto enquanto você usa. Os nomes dos menus podem mudar entre versões do app.
+1. Em **Plugins**, clique em **Add > Add marketplace**, cole `jg-abreu/devkit` e clique em **Sync**.
+2. Adicione o plugin **devkit**, que aparece na lista.
+3. **Para o devkit lembrar de você entre conversas** (recomendado): crie uma pasta `Carreira` dentro de `Documentos`. No Claude Desktop, em **Projects > New project**, crie um Projeto e, na página dele, clique em **Add folder** e escolha a pasta. Quando o app perguntar se o Claude pode alterar arquivos ali, escolha **Always allow**. Precisa de um plano pago, com o app aberto enquanto você usa.
+4. Numa conversa nova do Projeto, digite `/devkit:briefing`.
 
-**1. Adicione o marketplace.** Em **Plugins**, clique em **Add > Add marketplace**, cole `jg-abreu/mentor-carreira-dev` e clique em **Sync**.
-
-![Adicionar o marketplace jg-abreu/mentor-carreira-dev](docs/prints/01-marketplace.png)
-
-**2. Adicione o plugin Mentor.** Ele aparece na lista de plugins. Na página dele dá para ver os comandos e a versão instalada.
-
-![Página do plugin Mentor instalado](docs/prints/02-plugin.png)
-
-**3. Crie a pasta e o Projeto.** Crie uma pasta `Carreira` dentro de `Documentos` (pode ficar vazia). No app, em **Projects > New project**, dê um nome (por exemplo, "Carreira") e clique em **Create project**.
-
-![Criar o Projeto Carreira](docs/prints/03-projeto.png)
-
-**4. Ligue a pasta ao Projeto.** Na página do Projeto, clique em **Add folder** e escolha `Documentos\Carreira`.
-
-![Escolher a pasta da mentoria](docs/prints/04-pasta.png)
-
-Quando o app perguntar se o Claude pode alterar arquivos nessa pasta, escolha **Always allow**. Sem isso, o mentor lê o perfil mas não consegue gravar o que muda.
-
-![Permitir que o Claude altere os arquivos da pasta](docs/prints/05-permissao.png)
-
-Pronto: o Projeto mostra **Context · 1 linked folder**.
-
-![Projeto com a pasta ligada](docs/prints/06-pasta-ligada.png)
-
-**5. Comece.** Numa conversa nova do Projeto, digite `/mentor:briefing`.
-
-Plugins instalados no app também aparecem no Claude Code da mesma conta.
-
-### No plano gratuito ou só pela web
-
-O app não liga uma pasta do computador a um Projeto comum. O mentor funciona do mesmo jeito, com uma diferença: ele lê os arquivos, mas não grava.
-
-1. Instale o plugin (passos 1 e 2 acima).
-2. Rode `/mentor:briefing` numa conversa. No fim, ele entrega o `perfil.md` e o `historico.md`.
-3. Em [claude.ai/projects](https://claude.ai/projects), crie um Projeto (o plano gratuito tem até 5) e envie os dois arquivos aos arquivos do Projeto.
-4. Use o mentor nas conversas desse Projeto. No fim de cada uma, ele entrega completo cada arquivo que mudou, para você trocar no Projeto.
+Sem a pasta, o devkit ajuda do mesmo jeito; só não lembra de você na próxima conversa. Os nomes dos menus podem mudar entre versões do app.
 
 ### No Claude Code
 
 ```
-/plugin marketplace add jg-abreu/mentor-carreira-dev
-/plugin install mentor@mentor-carreira
+/plugin marketplace add jg-abreu/devkit
+/plugin install devkit@devkit
 ```
 
-O mentor usa a pasta `~/Documents/Carreira` (no Windows em português, `Documentos\Carreira`) ou a pasta em que você abrir o Claude Code, se ela já tiver um `perfil.md`.
+No Claude Code 2.1.275 ou mais novo, dá para fazer em um passo:
+
+```
+/plugin install devkit --marketplace jg-abreu/devkit
+```
+
+O devkit usa a pasta `~/Documents/Carreira` (no Windows em português, `Documentos\Carreira`) ou a pasta em que você abrir o Claude Code, se ela já tiver um `perfil.md`.
+
+### Para agir na sua conta
+
+LinkedIn, sites de vaga, e-mail e GitHub pelo navegador precisam da extensão Claude in Chrome (na Chrome Web Store), que pede um plano pago. O GitHub também funciona pelo `gh` no Claude Code. Sem nada disso, o devkit entrega o texto pronto para você colar.
 
 ## Onde ficam seus dados
 
@@ -93,32 +59,43 @@ Numa pasta só sua, um arquivo por assunto. Cada comando lê só o que precisa e
 
 ```
 Documentos\Carreira\
-├── perfil.md         ← quem você é: curso, área, o que sabe, vitrine, horas, fase
-├── historico.md      ← uma linha por conversa
-├── passos.md         ← os passos da semana
-├── candidaturas.md   ← as vagas e a próxima ação de cada uma
-├── entrevistas.md    ← o que foi bem e o que melhorar em cada simulação
-└── curriculos/       ← o currículo base e as versões por vaga
+├── perfil.md               ← quem você é e o que busca
+├── historico.md            ← uma linha por conversa
+├── curriculos/             ← o original, a base otimizada, o PDF e as versões por vaga
+├── linkedin.md             ← os textos aprovados do LinkedIn
+├── github.md               ← o que foi revisado e os PRs abertos
+├── posts.md                ← as ideias sugeridas e os posts revisados
+├── candidaturas.md         ← as vagas e a próxima ação de cada uma
+├── dados-candidatura.md    ← pretensão, disponibilidade e respostas-base
+├── contatos.md             ← com quem você falou e quando
+└── avisos.md               ← novidades do e-mail, se você ligar a verificação diária
 ```
 
-O mentor nunca grava esses arquivos dentro de um projeto de código. Sem a pasta, ele ajuda do mesmo jeito, só não lembra de você na próxima conversa.
+O devkit nunca grava esses arquivos dentro de um projeto de código. Seu currículo original nunca é alterado: as versões novas ficam ao lado, e as antigas vão para `curriculos/versoes-anteriores/`.
 
-## O que o mentor faz na sua conta
+## O que o devkit faz e o que não faz
 
-No LinkedIn, no e-mail, nos sites de vaga e no GitHub, o mentor só age pela extensão Claude in Chrome, e só com o seu "sim" para cada envio. Sem a extensão, ele entrega o texto pronto para você colar. Ele não digita senha, documentos (CPF, RG) nem dados bancários, não responde testes e não resolve captcha.
+- **Nada inventado.** Currículo, perfil, posts e mensagens usam só o que você contou ou o que está nos seus arquivos e perfis. Se falta um número, ele pergunta.
+- **Um "sim" por ação.** Cada envio, publicação ou mudança na sua conta espera a sua confirmação para aquele item.
+- **Discrição.** Se você está empregado e busca com discrição, o devkit não liga o Open to Work público, não usa o e-mail da empresa e não se candidata a vagas da empresa atual.
+- **Limites.** Ele não digita senha, documentos (CPF, RG, CNPJ) nem dados bancários, não responde testes e não resolve captcha. WhatsApp: só o texto para você colar.
+- **A única coisa automática** é a verificação diária do e-mail, se você aceitar no `/devkit:candidatar`: ela só lê e anota as novidades das candidaturas.
+
+Fora do escopo por enquanto: vagas e currículos para fora do Brasil e mentoria (plano de estudos, simulação de entrevista).
+
+## Vindo do Mentor de Carreira?
+
+O devkit substitui o plugin `mentor` (versão 4). Desinstale o `mentor` e instale o `devkit`. A pasta `Documentos\Carreira` continua a mesma: o currículo, as candidaturas e o histórico são aproveitados, e o `/devkit:briefing` passa o seu perfil para o formato novo, perguntando só o que falta. Os comandos de mentoria (`passos`, `estudar`, `entrevista` e `proposta`) saíram; a versão 4 continua no histórico do repositório, na tag `v4.0.0`.
 
 ## Atualizar
 
-O plugin se atualiza pelo marketplace. O que mudou em cada versão está no [CHANGELOG.md](CHANGELOG.md) e nas [releases](https://github.com/jg-abreu/mentor-carreira-dev/releases).
-
-**Vindo da versão 3?** A versão 4 foi refeita do zero, com comandos novos. O plano antigo (`plano-de-carreira.md`) não é apagado: rode `/mentor:briefing`, e o mentor aproveita o que está nele para montar o perfil novo, perguntando só o que falta.
+O plugin se atualiza pelo marketplace. O que mudou em cada versão está no [CHANGELOG.md](CHANGELOG.md) e nas [releases](https://github.com/jg-abreu/devkit/releases).
 
 ## Créditos
 
-- O `/mentor:curriculo` segue o método do [resume-optimizer-star-ats](https://github.com/guithepc/resume-optimizer-star-ats), de guithepc.
-- O `/mentor:estudar` é baseado no [mentor-prompt](https://github.com/guithepc/mentor-prompt), de guithepc.
-- O `/mentor:mensagem` usa as regras do [humanizer](https://github.com/blader/humanizer), de blader (MIT), para as mensagens não parecerem escritas por IA.
-- Os guias por área usam o [roadmap.sh](https://roadmap.sh), o [techguide.sh](https://techguide.sh) (Alura) e, no de backend, o [Bora na Tech](https://boranatech.com.br/roadmaps), adaptados a estágio no Brasil.
+- O `/devkit:curriculo` segue o método do [resume-optimizer-star-ats](https://github.com/guithepc/resume-optimizer-star-ats), de guithepc.
+- Os textos seguem as regras do [humanizer](https://github.com/blader/humanizer), de blader (MIT), para não parecerem escritos por IA.
+- As listas de palavras-chave usam o [roadmap.sh](https://roadmap.sh) e o [techguide.sh](https://techguide.sh) (Alura), adaptados ao mercado brasileiro.
 
 ## Projetos relacionados
 
@@ -126,11 +103,11 @@ O plugin se atualiza pelo marketplace. O que mudou em cada versão está no [CHA
 
 ## Contribuindo
 
-Issues (erros, informação desatualizada, ideias) são sempre bem-vindas. Pull requests são aceitos para correções de informação e guias de novas áreas; mudanças nos comandos começam por uma issue. Os detalhes estão em [CONTRIBUTING.md](CONTRIBUTING.md).
+Issues (erros, informação desatualizada, ideias) são sempre bem-vindas. Pull requests são aceitos para correções de informação e listas de palavras-chave de novas áreas; mudanças nos comandos começam por uma issue. Os detalhes estão em [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Aviso
 
-Este mentor dá orientação geral de carreira. Ele não substitui conversar com gente da área e não garante vagas. Leis e plataformas mudam: confirme detalhes importantes nas fontes oficiais ou na sua instituição de ensino.
+O devkit dá orientação geral de carreira e não garante vagas. Leis, plataformas e sites mudam: confirme detalhes importantes nas fontes oficiais.
 
 ## Licença
 

@@ -1,13 +1,13 @@
 # Como contribuir
 
-Obrigado pelo interesse em melhorar o Mentor de Carreira! Este é um projeto pessoal mantido por uma pessoa, então as contribuições seguem algumas regras para o mentor continuar coerente.
+Obrigado pelo interesse em melhorar o devkit! Este é um projeto pessoal mantido por uma pessoa, então as contribuições seguem algumas regras para o devkit continuar coerente.
 
 ## Issues: sempre bem-vindas
 
 Abra uma issue para:
-- **Reportar um erro**: o mentor deu um conselho errado, desatualizado ou estranho (cole o trecho da conversa, sem dados pessoais).
-- **Avisar sobre informação desatualizada**: uma plataforma de vagas que mudou, um programa que acabou, uma regra que mudou.
-- **Sugerir uma ideia**: um comando novo, um assunto que falta, uma melhoria num comando.
+- **Reportar um erro**: uma ferramenta deu um conselho errado, desatualizado ou estranho, ou fez algo na sua conta que não devia (cole o trecho da conversa, sem dados pessoais).
+- **Avisar sobre informação desatualizada**: um site de vagas que mudou, um menu do LinkedIn que mudou de lugar, uma regra que mudou.
+- **Sugerir uma ideia**: uma ferramenta nova, uma área que falta, uma melhoria num comando.
 
 Antes de abrir, veja se já existe uma issue parecida.
 
@@ -15,10 +15,10 @@ Antes de abrir, veja se já existe uma issue parecida.
 
 | Tipo de contribuição | Aceito? |
 |---|---|
-| Correções de informação (leis, plataformas, programas, links, erros de português) | ✅ Sim |
-| Guias de novas áreas em `skills/guias/` (ex.: `mobile.md`), com as mesmas cinco seções dos guias de backend, frontend e dados | ✅ Sim |
-| Correções e melhorias nos guias que já existem (stacks, projetos, palavras-chave, temas de entrevista) | ✅ Sim |
-| Mudanças nos fluxos, nas fases ou nos comandos do mentor (`skills/<comando>/SKILL.md`) | 💬 Abra uma issue primeiro para conversarmos |
+| Correções de informação (leis, sites, links, erros de português) | ✅ Sim |
+| Palavras-chave de novas áreas em `skills/referencias/palavras-chave/` (ex.: `devops.md`), no mesmo formato das que existem | ✅ Sim |
+| Correções e melhorias nas listas de palavras-chave que já existem | ✅ Sim |
+| Mudanças nos fluxos ou nos comandos (`skills/<comando>/SKILL.md`) | 💬 Abra uma issue primeiro para conversarmos |
 
 Pull requests fora dessas áreas, ou sem uma issue prévia quando ela é pedida, podem ser fechados sem revisão. Não é nada pessoal: é a forma de manter o projeto organizado.
 
@@ -26,7 +26,7 @@ Pull requests fora dessas áreas, ou sem uma issue prévia quando ela é pedida,
 
 - **Uma mudança por pull request.** Fica mais fácil revisar.
 - **Explique o porquê** na descrição: o que estava errado ou faltando, e de onde vem a informação (para leis e regras, inclua a fonte oficial).
-- **Siga o estilo do projeto**: português do Brasil, tom direto e acolhedor, instruções que explicam o motivo em vez de só mandar.
+- **Siga o estilo do projeto**: português do Brasil, tom direto e acolhedor, instruções que explicam o motivo em vez de só mandar. Texto escrito para a pessoa segue `skills/referencias/escrita.md`.
 - **Não coloque dados pessoais** (seus ou de outras pessoas) nos exemplos.
 - **Teste** a mudança antes de enviar, sempre que possível: rode `claude plugin validate .` e instale o plugin a partir da sua cópia (no Claude Code, `/plugin marketplace add <caminho da pasta>`; no app, gere o zip com `scripts\empacotar.ps1` e envie em Customize > Plugins).
 
@@ -37,7 +37,7 @@ O projeto usa [versionamento semântico](https://semver.org/lang/pt-BR/) e regis
 | Tipo de versão | Quando |
 |---|---|
 | **Major** (2.0.0) | Mudança que quebra o uso: comando removido ou renomeado, ou arquivo da pessoa (`perfil.md`, `candidaturas.md`...) que precisa de migração |
-| **Minor** (1.1.0) | Funcionalidade nova: comando, guia de área, campo opcional num arquivo |
+| **Minor** (1.1.0) | Funcionalidade nova: comando, área de palavras-chave, campo opcional num arquivo |
 | **Patch** (1.0.1) | Correções: informação desatualizada, links, português, instruções mais claras |
 
 Se a mudança altera o formato de um arquivo da pessoa, os comandos precisam continuar lendo os arquivos no formato antigo.

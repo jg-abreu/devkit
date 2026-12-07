@@ -1,17 +1,18 @@
 {
-  "name": "mentor",
-  "version": "4.0.0",
-  "description": "Mentor de carreira para devs iniciantes que buscam o primeiro estágio no Brasil: briefing, passos da semana, currículo, GitHub e LinkedIn, modo estudo, candidaturas, mensagens, entrevistas e propostas, com perfil salvo entre conversas.",
+  "name": "devkit",
+  "version": "5.0.0",
+  "description": "Caixa de ferramentas de carreira para devs no Brasil: currículo, LinkedIn, GitHub, posts, candidaturas e mensagens, com perfil salvo entre conversas.",
   "author": {
     "name": "João Abreu"
   },
-  "homepage": "https://github.com/jg-abreu/mentor-carreira-dev",
-  "repository": "https://github.com/jg-abreu/mentor-carreira-dev",
+  "homepage": "https://github.com/jg-abreu/devkit",
+  "repository": "https://github.com/jg-abreu/devkit",
   "license": "MIT",
   "keywords": [
     "carreira",
-    "estagio",
     "dev",
-    "mentoria"
+    "curriculo",
+    "linkedin",
+    "vagas"
   ]
 }

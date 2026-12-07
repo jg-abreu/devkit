@@ -4,9 +4,30 @@ Todas as mudanças relevantes do projeto ficam aqui. O formato segue o [Keep a C
 
 ## [Não lançado]
 
+## [5.0.0] - 2026-12-07
+
+O Mentor de Carreira (plugin `mentor`, só para o primeiro estágio) virou o **devkit** (plugin `devkit`): uma caixa de ferramentas de carreira para devs no Brasil de qualquer nível, do estágio a staff e gestão. O repositório passa a se chamar `devkit`, e o marketplace também.
+
 ### Alterado
-- `/mentor:briefing`: a última linha sugere o `/mentor:passos` e oferece o lembrete semanal, sem pergunta e sem começar outro comando. Se a pessoa quiser o lembrete, o briefing cria só ele, com as regras do passos.
-- `/mentor:passos`: sem gravar arquivos (plano gratuito ou arquivos num Projeto), explica como criar o evento do lembrete à mão na agenda do celular, em vez de gerar o `.ics`.
+- O plugin se chama `devkit`, e os atalhos passam a ser `/devkit:...`. Quem usava o `mentor` desinstala o antigo e instala o novo; a pasta `Documentos\Carreira` é aproveitada.
+- Cada ferramenta se ajusta ao nível da pessoa (estágio, mudança de área, júnior, pleno, sênior, staff e principal, gestão) e funciona sem perfil: pergunta só o que falta.
+- `/devkit:briefing`: só monta o perfil (sem fases nem diagnóstico), a partir do currículo, com o bloco "O que busca", o que não pode ser citado e palestras e publicações. Passa um perfil do mentor para o formato novo.
+- `/devkit:curriculo`: cria, avalia e otimiza ou adapta para uma vaga, com o original preservado, a `base.md` otimizada e o PDF legível para ATS. Modelos por nível, modo enxuto para quem tem experiência, duas versões para quem busca gestão e carreira técnica, regras para carreira longa, NDA, PJ com vários contratos e currículo em inglês.
+- `/devkit:candidatar`: sites por nível, filtro pelo perfil e pela pretensão, alertas (golpe, PJ disfarçado de CLT, estágio irregular), currículo adaptado só quando vale, `dados-candidatura.md` com pretensão e respostas-base, e a verificação diária do e-mail.
+- `/devkit:mensagem`: dez tipos, incluindo resposta a recrutador (com aviso de golpe), desistência e aviso de disponibilidade para a rede. Envia só pelo LinkedIn e pelo e-mail, com um "sim"; WhatsApp só como texto para colar. Guarda os contatos em `contatos.md`.
+- `/devkit:ajuda`: lista as ferramentas e sugere uma pelos arquivos da pessoa.
+
+### Adicionado
+- `/devkit:linkedin`: revisa e escreve título, "Sobre", experiências, projetos e competências, cuida do Open to Work e dos avisos à rede, e aplica campo a campo pelo Claude in Chrome. Guarda os textos em `linkedin.md`.
+- `/devkit:github`: revisa o perfil e os repositórios, avisa primeiro de segredo commitado e aplica README por pull request (o merge é da pessoa), bio, descrição e topics. Guarda a revisão em `github.md`.
+- `/devkit:post`: sugere ideias de post tiradas do trabalho real da pessoa (projeto, problema resolvido, decisão técnica, marco, palestra, transição) e revisa o rascunho que ela escreveu, apontando o que está vago, o que soa como IA e os riscos (NDA, discrição). Não escreve o post nem publica: o texto é dela, para não somar mais conteúdo genérico de IA ao LinkedIn. Guarda as ideias em `posts.md`.
+- Palavras-chave por área em `skills/referencias/palavras-chave/`: backend, frontend, dados, mobile e gestão, com um bloco para pleno e sênior.
+- Regras de escrita em `skills/referencias/escrita.md`, comuns a todos os textos: sem cara de IA e nunca inventar fato.
+
+### Removido
+- `/mentor:passos`, `/mentor:estudar`, `/mentor:entrevista` e `/mentor:proposta` (mentoria fica fora do escopo por enquanto) e `/mentor:vitrine` (virou o `/devkit:linkedin` e o `/devkit:github`).
+- Os guias de estudo por área e as fases (Base, Vitrine, Candidatura).
+- O caminho de enviar e trocar arquivos num Projeto sem pasta: sem pasta, a ferramenta entrega o resultado na conversa.
 
 ## [4.0.0] - 2026-12-07
 

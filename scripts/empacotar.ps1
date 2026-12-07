@@ -1,4 +1,4 @@
-# Gera dist/mentor.zip: o plugin inteiro, para enviar ao app do Claude
+# Gera dist/devkit.zip: o plugin inteiro, para enviar ao app do Claude
 # em Customize > Plugins > Add > Upload plugin (útil para testar antes de publicar).
 # Depois de publicado no GitHub, o jeito normal de instalar é pelo marketplace.
 #
@@ -8,7 +8,7 @@
 $ErrorActionPreference = "Stop"
 $raiz = Split-Path -Parent $PSScriptRoot
 $dist = Join-Path $raiz "dist"
-$zip = Join-Path $dist "mentor.zip"
+$zip = Join-Path $dist "devkit.zip"
 
 if (Test-Path $dist) { Remove-Item -Recurse -Force $dist }
 New-Item -ItemType Directory -Path $dist | Out-Null
@@ -19,4 +19,4 @@ New-Item -ItemType Directory -Path $dist | Out-Null
 & "$env:SystemRoot\System32\tar.exe" -a -c -f $zip -C $raiz .claude-plugin skills README.md LICENSE CHANGELOG.md
 if ($LASTEXITCODE -ne 0) { throw "Falha ao gerar $zip" }
 
-Write-Host "Pronto: dist\mentor.zip"
+Write-Host "Pronto: dist\devkit.zip"
