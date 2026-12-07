@@ -79,7 +79,7 @@ O devkit nunca grava esses arquivos dentro de um projeto de código. Seu curríc
 - **Um "sim" por ação.** Cada envio, publicação ou mudança na sua conta espera a sua confirmação para aquele item.
 - **Discrição.** Se você está empregado e busca com discrição, o devkit não liga o Open to Work público, não usa o e-mail da empresa e não se candidata a vagas da empresa atual.
 - **Limites.** Ele não digita senha, documentos (CPF, RG, CNPJ) nem dados bancários, não responde testes e não resolve captcha. WhatsApp: só o texto para você colar.
-- **A única coisa automática** é a verificação diária do e-mail, se você aceitar no `/devkit:candidatar`: ela só lê e anota as novidades das candidaturas.
+- **A única coisa automática** é a verificação diária do e-mail, oferecida no fim do seu primeiro `/devkit:candidatar`: uma tarefa agendada que lê o e-mail das candidaturas e atualiza sozinha o `candidaturas.md`, o `contatos.md`, o `avisos.md` e o `historico.md`, sem responder nem clicar em nada.
 
 Fora do escopo por enquanto: vagas e currículos para fora do Brasil e mentoria (plano de estudos, simulação de entrevista).
 
