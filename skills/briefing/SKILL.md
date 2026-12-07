@@ -104,7 +104,9 @@ Coloque a pessoa em **uma** fase e diga **em uma linha** o maior obstáculo dela
 
    Sem acesso aos arquivos, em vez de gravar, entregue os dois arquivos completos e, se ela ainda não tem o Projeto, o passo a passo da seção 1.
 
-4. Termine com uma frase curta dizendo onde salvou (ou que os arquivos estão acima) e **uma linha** oferecendo o próximo passo: "Quer que eu monte seus passos da semana? É só digitar `/mentor:passos`." E pare aí, sem adiantar nenhum passo.
+4. Termine com uma frase curta dizendo onde salvou (ou que os arquivos estão acima) e **uma linha** com o próximo passo e o lembrete, sem pergunta: "Quando quiser os passos da semana, é só digitar `/mentor:passos`. Se quiser, eu também te lembro toda semana: é só dizer." E pare aí, sem adiantar nenhum passo e sem começar outro comando: a escolha é dela.
+
+5. **Se ela disser que quer o lembrete:** siga a seção "8. O lembrete semanal" da skill `passos` do plugin `mentor` (arquivo `${CLAUDE_PLUGIN_ROOT}/skills/passos/SKILL.md`; se esse caminho não funcionar, `../passos/SKILL.md`), só essa seção: ofereça as opções, pergunte o dia e a hora, crie depois do "sim" e grave o campo "Lembrete" no perfil e a linha `AAAA-MM-DD — briefing — lembrete: <o que foi criado>` no histórico (sem gravar arquivos, entregue de novo os dois completos). O evento ou a tarefa abre o `/mentor:passos`. Depois, pare.
 
 ### Modelo do `perfil.md`
 
