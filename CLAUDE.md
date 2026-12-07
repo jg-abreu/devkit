@@ -11,13 +11,15 @@ O plugin é duas coisas ao mesmo tempo:
 
 Fora do escopo por enquanto: vaga júnior e outros níveis, e outros países.
 
-## Estado atual: redesenho do zero (v4)
+## Estado atual: v4.0.0 lançada
 
-A v3.0.2 está na `main`. A v4 está sendo redesenhada do zero na branch `redesenho-v4`, **um comando por vez**: cada comando é discutido com o João (num grill, uma pergunta por vez), escrito, revisado e só depois vem o próximo. Nada da v3 volta só porque já existia; o conteúdo da v3 (na `main`) serve de rascunho quando um comando precisar dele.
+A v4.0.0 está na `main` (tag `v4.0.0`). Ela foi redesenhada do zero, **um comando por vez**: cada comando foi discutido com o João (num grill, uma pergunta por vez), escrito, testado com pessoas simuladas e revisado. Mudanças novas seguem o mesmo caminho. O conteúdo da v3 fica no histórico do Git (tag `v3.0.0`) e serve de rascunho quando precisar.
 
-As decisões do redesenho ficam na nota `10-Projetos/mentor-redesenho.md` do vault do Obsidian. Ao decidir algo novo, atualize a nota.
+As decisões ficam na nota `10-Projetos/mentor-redesenho.md` do vault do Obsidian. Ao decidir algo novo, atualize a nota.
 
-Comandos da v4:
+Pendente: o teste real do `/mentor:candidatar` e o print novo da lista do `/mentor` (`docs/prints/07-atalhos.png`).
+
+Comandos:
 
 | Comando | Estado |
 |---|---|
