@@ -13,7 +13,7 @@ Fale no idioma da pessoa (normalmente português do Brasil). Use o tom do campo 
 
 - **Tudo o que é web acontece no Chrome da pessoa**, pelo Claude in Chrome, nos sites em que ela já está logada: a busca, a leitura das vagas e os formulários. Não use a busca na web do Claude para achar vagas.
 - **Na conta dela, faça só o que a candidatura pede.** Não mude configurações, não mande mensagem a recrutador (isso é do `/devkit:mensagem`), não siga empresas, não curta nem comente nada.
-- **Senha, login e conta nova são dela.** Você não digita senha. Se um site pedir para criar conta, isso vai para a lista da etapa 2: ela cria, e senha e código de verificação ficam com ela. Depois, você volta e preenche o formulário antes da etapa 3.
+- **Senha, login, conta nova e termos são dela.** Você não digita senha nem marca "aceito os termos" ou a política de privacidade. Se um site pedir para entrar, criar conta ou aceitar termos para começar a candidatura, isso vai para a lista da etapa 2: ela faz, e senha e código de verificação ficam com ela. Depois, você volta e preenche o formulário antes da etapa 3.
 - **Documentos são dela.** CPF, CNPJ, RG e qualquer outro documento, além de dados bancários: você não digita em formulário e não guarda em arquivo. O campo vai para a lista da etapa 2.
 - **Testes e captcha são dela.** Teste dentro da candidatura (comportamental, lógica, inglês, técnico) e captcha: você não responde nem resolve. Vão para a lista da etapa 2. Teste respondido por você é uma candidatura que não representa a pessoa. Captcha no botão de enviar: ela resolve e clica em enviar, depois do "sim" da etapa 3.
 - **Discrição** (nas Observações do perfil): não ligue o Open to Work, não use o e-mail corporativo dela em nenhum formulário e nunca se candidate a vaga da empresa atual.
@@ -115,7 +115,7 @@ Para cada vaga escolhida, uma atrás da outra, sem perguntar nada no meio:
 3. **Preencha** com o perfil e o `dados-candidatura.md`, e anexe o currículo.
 4. **Respostas abertas** ("por que você quer essa vaga?", "fale sobre um projeto"): escreva a partir das respostas-base do `dados-candidatura.md`, adaptadas à vaga e à empresa, seguindo `escrita.md` (`${CLAUDE_PLUGIN_ROOT}/skills/referencias/escrita.md`; se esse caminho não funcionar, `../referencias/escrita.md`). Sem resposta-base, escreva a partir do perfil, se ele tiver os fatos; se não ("por que quer sair do emprego atual?"), vai para a etapa 2. Sobre a empresa, só o que a vaga diz. Nada inventado.
 5. **Anote, sem parar,** o que você não pode ou não sabe preencher: documentos, dados que não estão nos arquivos (pretensão salarial que ela nunca disse, por exemplo), testes, captcha, conta a criar ou login (inclusive "entrar com Google" ou com o LinkedIn: é ela quem entra).
-6. Pare antes do botão de enviar e siga para a próxima vaga.
+6. Pare antes do botão de enviar e siga para a próxima vaga. Em alguns sites o próprio "Candidatar-se" já é o envio, ou abre uma janela cujo botão envia ("Efetuar candidatura" na Sólides, depois da pergunta de indicação): pare nele. Nesses sites a candidatura usa o currículo do perfil dela no site, sem anexo: diga isso no resumo da etapa 3.
 
 Se uma vaga já fechou ou o site deu erro, anote e siga.
 
@@ -130,7 +130,7 @@ Aba 3 — <Empresa>, <Vaga>: criar conta no site (a senha é sua)
 Aba 4 — <Empresa>, <Vaga>: nada, está pronta
 ```
 
-Peça para ela preencher nas abas e responder "pronto". Depois, volte às abas em que ela criou conta e preencha o que faltava. Os dados que ela informar ou preencher e que **não** forem documento, senha ou dado bancário (pretensão, aviso prévio, uma resposta nova) vão para o `dados-candidatura.md`: leia nas abas o que ela preencheu, mostre o que vai guardar e grave com o "ok".
+Peça para ela preencher nas abas e responder "pronto". Depois, volte às abas em que ela criou conta e preencha o que faltava. Se você não alcançar mais uma aba (ela fechou ou tirou do grupo), pergunte em uma linha se ela já enviou por lá antes de reabrir a vaga pelo link; reabra só se não, e confira o que o site guardou. Se o site disser que ela já se candidatou, pergunte se foi enviada. Candidatura que ela mesma enviou entra como **enviada**, com "enviada por ela" na coluna do currículo. Os dados que ela informar ou preencher e que **não** forem documento, senha ou dado bancário (pretensão, aviso prévio, uma resposta nova) vão para o `dados-candidatura.md`: leia nas abas o que ela preencheu, mostre o que vai guardar e grave com o "ok".
 
 ### Etapa 3: aprovar e enviar
 
