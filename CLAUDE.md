@@ -12,7 +12,7 @@ Fora do escopo por enquanto: vagas e currículos para fora do Brasil, mentoria (
 
 Até a 4.0.0, este repositório era o **Mentor de Carreira** (plugin `mentor`), para quem busca o primeiro estágio. Em 2026-12-07 o João decidiu transformá-lo no devkit. A 4.0.0 fica no histórico do Git (tag `v4.0.0`) e serve de rascunho.
 
-O devkit é escrito na branch `devkit`, **um comando por vez**: cada comando é discutido com o João (num grill, uma pergunta por vez), escrito, testado com pessoas simuladas e revisado, e só depois vem o próximo. Os comandos que vieram do mentor (`ajuda`) estão como rascunho até serem refeitos.
+O devkit é escrito na branch `devkit`, **um comando por vez**: cada comando é discutido com o João (num grill, uma pergunta por vez), escrito, testado com pessoas simuladas e revisado, e só depois vem o próximo.
 
 As decisões ficam na nota `10-Projetos/mentor-redesenho.md` do vault do Obsidian (seção "Virada para o devkit"). Ao decidir algo novo, atualize a nota.
 
@@ -25,13 +25,13 @@ As decisões ficam na nota `10-Projetos/mentor-redesenho.md` do vault do Obsidia
 | `/devkit:post` | escrito e testado |
 | `/devkit:mensagem` | escrito e testado |
 | `/devkit:candidatar` | escrito e testado com sites simulados (falta o teste com o Claude in Chrome em sites reais) |
-| `/devkit:ajuda` | rascunho do mentor |
+| `/devkit:ajuda` | escrito e testado |
 
 ## Decisões que valem para todos os comandos
 
 - **Público:** devs no Brasil, de qualquer nível. A ferramenta se ajusta ao nível que a pessoa disser (ou ao do perfil). Mercado e língua brasileiros.
 - **Só plugin do Claude:** as ações precisam de plano pago (Claude in Chrome ou controle do computador). As skills seguem o formato padrão `SKILL.md`; versões para outras IAs podem vir depois, se fizerem falta.
-- **Dados da pessoa:** numa pasta só dela (`Documentos\Carreira`), nunca dentro de um projeto de código. **Um arquivo por assunto:** `perfil.md`, `historico.md`, `candidaturas.md`, `curriculos/`... Cada comando lê só o que precisa. Sem pasta ligada, a ferramenta funciona sem memória e entrega na conversa o que gravaria (o caminho de enviar e trocar arquivos num Projeto saiu; os rascunhos do mentor ainda o têm e perdem ao serem refeitos).
+- **Dados da pessoa:** numa pasta só dela (`Documentos\Carreira`), nunca dentro de um projeto de código. **Um arquivo por assunto:** `perfil.md`, `historico.md`, `candidaturas.md`, `curriculos/`... Cada comando lê só o que precisa. Sem pasta ligada, a ferramenta funciona sem memória e entrega na conversa o que gravaria (o caminho de enviar e trocar arquivos num Projeto saiu).
 - **Perfil:** o `/devkit:briefing` é o caminho recomendado e só monta o perfil. Quem vai direto a uma ferramenta não fica bloqueado: ela pergunta o que falta (ou tira do currículo) e grava no perfil.
 - **Histórico:** toda conversa acrescenta uma linha em `historico.md`: `AAAA-MM-DD — <comando> — <o que aconteceu>`.
 - **Escrita:** todo texto escrito para a pessoa (posts, bios, "Sobre", README, mensagens) segue `skills/referencias/escrita.md`: as regras do humanizer (a skill, se instalada) e nunca inventar fato.
