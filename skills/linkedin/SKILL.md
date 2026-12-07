@@ -74,7 +74,7 @@ Feche oferecendo **o primeiro item da lista** (um ajuste de configuração, como
 **Open to Work:**
 - **Com discrição:** só no modo "Apenas recrutadores", nunca com o selo público na foto. Se o selo público já estiver ligado, isso é o primeiro item da revisão: pergunte se foi de propósito e, com o "sim", troque para "Apenas recrutadores". Avise em uma linha que o LinkedIn tenta esconder isso de recrutadores da empresa atual, mas não garante. Título e "Sobre" sem "em busca de", "aberta a oportunidades" e afins.
 - **Sem discrição:** é escolha dela. Explique em uma linha a diferença entre "Apenas recrutadores" e "Todos os membros do LinkedIn" (o selo na foto).
-- **Ao preencher:** cargos, locais, início e tipo de vaga vêm do bloco "O que busca" do perfil; o que faltar, pergunte. No fim, o LinkedIn oferece publicar um post anunciando: desmarque, a não ser que ela peça (post é do `/devkit:post`).
+- **Ao preencher:** cargos, locais, início e tipo de vaga vêm do bloco "O que busca" do perfil; o que faltar, pergunte. No fim, o LinkedIn oferece publicar um post anunciando: desmarque, a não ser que ela peça (o devkit não publica posts).
 
 ## 5. Escrever
 
@@ -91,7 +91,7 @@ Mostre o texto pronto, no formato do campo (título numa linha, "Sobre" em pará
 **Com o Claude in Chrome**, com ela logada, **um campo ou ajuste por vez**: na mesma mensagem em que mostra o texto, pergunte se pode aplicar. Com o "sim" para aquele campo, salve. Se ela já viu todos os textos e disser "aplica tudo", liste pelo nome os campos e os ajustes de configuração (Open to Work, avisos à rede) e peça um "sim" para a lista; vale só para o que estava na lista, sem mudança depois. Não mexa em nada além do combinado. Confira na página que salvou e diga em uma linha.
 
 - Não digite senha nem códigos de verificação; se o LinkedIn pedir login ou confirmação, ela faz.
-- Não publique post, não envie convite nem mensagem: isso é do `/devkit:post` e do `/devkit:mensagem`.
+- Não publique post (o devkit não publica posts; ideias e revisão são do `/devkit:post`), não envie convite nem mensagem (é do `/devkit:mensagem`).
 - Se a página mudar e você não achar o campo, diga onde ela deve colar e siga para o próximo.
 
 **Sem o Chrome:** entregue os textos juntos, numa mensagem, cada um com o lugar onde colar, sem esperar um "sim" por texto. Para campos que já existem, "Eu" → "Exibir perfil" → o lápis do campo; para Projetos, Destaques e Competências que ainda não existem, "Adicionar seção" no perfil.
@@ -122,4 +122,4 @@ Com pasta, depois do que ela aprovou:
 
 **Sem pasta:** os textos ficam na conversa; o perfil e o histórico não são entregues.
 
-Termine dizendo o que foi aplicado e o que ficou para ela fazer, em poucas linhas. Pode sugerir **um** próximo passo em uma linha, mas não comece outro comando: a escolha é dela. Por exemplo: o `/devkit:curriculo`, se não há base ou se entrou um fato novo que a base não tem; o `/devkit:github`, se um projeto do GitHub ganhou destaque; o `/devkit:post`, se o perfil ficou pronto.
+Termine dizendo o que foi aplicado e o que ficou para ela fazer, em poucas linhas. Pode sugerir **um** próximo passo em uma linha, mas não comece outro comando: a escolha é dela. Por exemplo: o `/devkit:curriculo`, se não há base ou se entrou um fato novo que a base não tem; o `/devkit:github`, se um projeto do GitHub ganhou destaque; o `/devkit:post`, para ideias de post, se o perfil ficou pronto.

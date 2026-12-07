@@ -78,7 +78,8 @@ Entregue a mensagem pronta, com os dados dela preenchidos (sem `<campos>` sobran
 **Pelo LinkedIn e pelo e-mail**, só esses canais:
 - **Com o Claude in Chrome**, no LinkedIn ou no webmail em que ela está logada, ou **com um conector de e-mail** dela, se houver: na mesma mensagem em que mostra o texto final e o destinatário, pergunte se pode enviar. Com o "sim" para aquela mensagem, cole exatamente o texto aprovado e envie. Um "sim" pode valer para várias mensagens se ela disser quais ("pode mandar as duas"). Se ela pedir mudança, mostre de novo e peça outro "sim". No conector, ela pode preferir que você deixe como rascunho na caixa dela. Um follow-up vai como resposta ao e-mail anterior, se ele estiver na caixa.
 - **Pedido de conexão** no LinkedIn também precisa do "sim", com ou sem nota. Quando a mensagem é a nota do pedido, um "sim" vale para os dois, se você disse antes que vai enviar um pedido de conexão com aquela nota.
-- Confira que foi enviada e diga em uma linha.
+- **Gmail pelo Chrome:** abra a escrita já preenchida pelo endereço (`https://mail.google.com/mail/?view=cm&fs=1&to=<e-mail>&su=<assunto>&body=<texto>`, com o texto codificado para URL) em vez de clicar e digitar campo a campo: o Gmail pode já ter preenchido o destinatário, e o assunto acaba indo para o campo errado. Antes de enviar, confira na tela o destinatário, o assunto e o texto. Se um rascunho seu sair errado, não envie: abra outro certo e diga em uma linha que o errado ficou nos Rascunhos, para ela apagar.
+- Confira que foi enviada (na pasta Enviados) e diga em uma linha.
 
 **WhatsApp e outros canais:** o devkit não envia. Entregue o texto para ela colar.
 

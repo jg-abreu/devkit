@@ -11,7 +11,7 @@ Com o Claude in Chrome conectado e uma pasta `Carreira` de teste (sem misturar c
 | 1 | `/devkit:candidatar` | Buscar vagas no LinkedIn e na Gupy (logado), escolher 2, deixar preencher e **não** aprovar o envio | Achou vagas do nível e da área certos? Os alertas fazem sentido? Preencheu os formulários reais sem digitar documento nem senha? A lista da etapa 2 diz o que falta por aba? Fechou as abas sem enviar e gravou como descartada? |
 | 2 | `/devkit:candidatar` | Aceitar a verificação diária do e-mail e, no dia seguinte, abrir o `avisos.md` | A tarefa foi criada só com leitura? Anotou as novidades sem responder nada? |
 | 3 | `/devkit:linkedin` | Revisar e aplicar **um** campo (o título, por exemplo) | Desligou ou perguntou dos avisos à rede antes? Salvou só o campo combinado? |
-| 4 | `/devkit:post` | Escrever um post e **agendar** para daqui a uma semana; depois apague o agendado | Usou o agendamento do próprio LinkedIn? Colou o texto exatamente como aprovado? |
+| 4 | `/devkit:post` | Pedir ideias e depois mandar um rascunho seu para revisar | As ideias vêm de fatos seus? A revisão aponta sem reescrever? Recusou escrever o post quando você pediu? |
 | 5 | `/devkit:mensagem` | Escrever uma mensagem para você mesmo (outro e-mail seu) e enviar | Mandou pelo canal certo, com o texto aprovado, e gravou no `contatos.md`? |
 | 6 | `/devkit:github` | Pedir o README de um repositório de teste e deixar abrir o PR | Criou a branch, commitou só o README com a sua identidade e não fez merge? |
 

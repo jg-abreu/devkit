@@ -31,7 +31,7 @@ Mostre as ferramentas, uma linha cada:
 - `/devkit:curriculo` — avalia, otimiza ou cria o currículo, ou adapta para uma vaga.
 - `/devkit:linkedin` — revisa e escreve o perfil do LinkedIn e aplica com o seu "sim".
 - `/devkit:github` — revisa o perfil e os repositórios do GitHub, escreve README, bio e descrição e aplica com o seu "sim".
-- `/devkit:post` — escreve um post sobre o seu trabalho e publica ou agenda com o seu "sim".
+- `/devkit:post` — sugere ideias de post tiradas do seu trabalho e revisa o rascunho que você escreveu (o post é seu: ele não escreve nem publica).
 - `/devkit:candidatar` — busca vagas, se candidata com o seu "sim" e acompanha cada processo.
 - `/devkit:mensagem` — escreve mensagens para recrutadores e contatos (indicação, follow-up, agradecimento, resposta) e envia com o seu "sim".
 

@@ -120,7 +120,7 @@ Termine com uma frase curta dizendo onde salvou (o perfil e, se houver, a cópia
 - `/devkit:curriculo` — avalia, otimiza ou adapta o currículo para uma vaga.
 - `/devkit:linkedin` — revisa e escreve o perfil do LinkedIn.
 - `/devkit:github` — revisa o perfil e os repositórios do GitHub.
-- `/devkit:post` — escreve um post para o LinkedIn e publica com o seu "sim".
+- `/devkit:post` — sugere ideias de post e revisa o seu rascunho.
 - `/devkit:candidatar` — busca vagas e se candidata com o seu "sim".
 - `/devkit:mensagem` — escreve mensagens para recrutadores e contatos.
 

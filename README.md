@@ -2,7 +2,7 @@
 
 Uma caixa de ferramentas de carreira para **devs no Brasil, de qualquer nível**: estágio, júnior, pleno, sênior, staff, gestão e quem está mudando de área. É um plugin do Claude e funciona no app (conversas e Projetos) e no Claude Code.
 
-Cada ferramenta resolve uma coisa na hora: o currículo, o LinkedIn, o GitHub, um post, uma candidatura, uma mensagem. Com a extensão Claude in Chrome, o devkit também faz a parte chata no seu navegador (aplica o texto no LinkedIn, publica o post, preenche a candidatura, envia a mensagem), sempre com o seu "sim" para cada envio.
+Cada ferramenta resolve uma coisa na hora: o currículo, o LinkedIn, o GitHub, um post, uma candidatura, uma mensagem. Com a extensão Claude in Chrome, o devkit também faz a parte chata no seu navegador (aplica o texto no LinkedIn, preenche a candidatura, envia a mensagem), sempre com o seu "sim" para cada envio.
 
 ## Comandos
 
@@ -14,7 +14,7 @@ Digite `/devkit` para ver todos na lista de comandos. Dá para escrever junto co
 | `/devkit:curriculo` | Avalia, otimiza ou cria o currículo, ou adapta para uma vaga. Bullets com resultado, palavras-chave de ATS e PDF legível para os sistemas de seleção. |
 | `/devkit:linkedin` | Revisa e escreve o perfil do LinkedIn e aplica campo a campo com o seu "sim". Cuida do Open to Work e da discrição se você está empregado. |
 | `/devkit:github` | Revisa o perfil e os repositórios, escreve README, bio e descrição e aplica por pull request (o merge é seu). |
-| `/devkit:post` | Escreve um post sobre o seu trabalho e publica ou agenda com o seu "sim". |
+| `/devkit:post` | Sugere ideias de post tiradas do seu trabalho e revisa o rascunho que você escreveu. Não escreve nem publica: o post é seu. |
 | `/devkit:candidatar` | Busca vagas, se candidata com o seu "sim" e acompanha cada processo. Precisa do Claude in Chrome. |
 | `/devkit:mensagem` | Escreve e envia mensagens: indicação, recrutador, follow-up, agradecimento, resposta a proposta. |
 | `/devkit:ajuda` | Mostra as ferramentas e sugere o que faz sentido agora. |
@@ -64,7 +64,7 @@ Documentos\Carreira\
 ├── curriculos/             ← o original, a base otimizada, o PDF e as versões por vaga
 ├── linkedin.md             ← os textos aprovados do LinkedIn
 ├── github.md               ← o que foi revisado e os PRs abertos
-├── posts.md                ← os posts publicados
+├── posts.md                ← as ideias sugeridas e os posts revisados
 ├── candidaturas.md         ← as vagas e a próxima ação de cada uma
 ├── dados-candidatura.md    ← pretensão, disponibilidade e respostas-base
 ├── contatos.md             ← com quem você falou e quando

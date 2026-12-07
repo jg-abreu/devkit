@@ -20,7 +20,7 @@ O Mentor de Carreira (plugin `mentor`, só para o primeiro estágio) virou o **d
 ### Adicionado
 - `/devkit:linkedin`: revisa e escreve título, "Sobre", experiências, projetos e competências, cuida do Open to Work e dos avisos à rede, e aplica campo a campo pelo Claude in Chrome. Guarda os textos em `linkedin.md`.
 - `/devkit:github`: revisa o perfil e os repositórios, avisa primeiro de segredo commitado e aplica README por pull request (o merge é da pessoa), bio, descrição e topics. Guarda a revisão em `github.md`.
-- `/devkit:post`: escreve posts sobre o trabalho da pessoa (projeto, aprendizado, marco, opinião técnica, palestra, transição) e publica ou agenda pelo LinkedIn. Guarda em `posts.md`.
+- `/devkit:post`: sugere ideias de post tiradas do trabalho real da pessoa (projeto, problema resolvido, decisão técnica, marco, palestra, transição) e revisa o rascunho que ela escreveu, apontando o que está vago, o que soa como IA e os riscos (NDA, discrição). Não escreve o post nem publica: o texto é dela, para não somar mais conteúdo genérico de IA ao LinkedIn. Guarda as ideias em `posts.md`.
 - Palavras-chave por área em `skills/referencias/palavras-chave/`: backend, frontend, dados, mobile e gestão, com um bloco para pleno e sênior.
 - Regras de escrita em `skills/referencias/escrita.md`, comuns a todos os textos: sem cara de IA e nunca inventar fato.
 
