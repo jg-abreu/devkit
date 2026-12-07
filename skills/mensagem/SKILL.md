@@ -13,10 +13,11 @@ Fale no idioma da pessoa (normalmente português do Brasil). Use o tom do campo 
 
 1. **A pasta**, nesta ordem: a pasta aberta nesta conversa, se tiver `perfil.md` ou `historico.md`; senão `~/Documents/Carreira` (no Windows em português, `Documentos\Carreira`). Nunca grave dentro de um projeto de código.
 2. **Leia o que existir:** `perfil.md` (nome, nível, o que busca, situação, stack, o projeto ou resultado mais forte, links, observações), `contatos.md`, `candidaturas.md`, `linkedin.md` (o jeito de falar do "Sobre") e as últimas linhas do `historico.md`.
-3. **Mensagem para colar ainda não confirmada:** se o `contatos.md` ou o `candidaturas.md` disserem "escrita em AAAA-MM-DD; confirmar se enviou", pergunte se ela mandou, na mesma mensagem das sugestões (seção 2), e atualize (seção 7).
-4. **Sem perfil:** funciona. Pergunte numa mensagem só o que a mensagem precisar: o nome completo (para e-mail), o que ela faz (curso e instituição, ou cargo e empresa), a stack e o que busca. A instituição e as empresas anteriores ajudam a achar algo em comum (seção 2). Não grave perfil: este comando não cria `perfil.md`.
-5. **Perfil do Mentor de Carreira** (a versão anterior deste plugin: tem "Matrícula", "Fase" ou "Diagnóstico" e não tem "O que busca"): use o que ele tiver. No fim, diga em uma linha que o `/devkit:briefing` passa o perfil para o formato novo.
-6. **Sem pasta:** funciona. No fim, diga uma vez, em uma linha, que com a pasta `Documentos\Carreira` o devkit lembra dos contatos e dos follow-ups (com acesso aos arquivos, ofereça criar e crie só depois do "sim"; sem acesso, diga que o `/devkit:briefing` explica como ligar a pasta).
+3. **Avisos do e-mail:** se existir `avisos.md` (da verificação diária do `/devkit:candidatar`) com linhas sem "(visto)", mostre essas linhas primeiro e acrescente "(visto)" ao fim de cada uma. Um aviso pode pedir mensagem (um agradecimento, uma resposta a recusa).
+4. **Mensagem para colar ainda não confirmada:** se o `contatos.md` ou o `candidaturas.md` disserem "escrita em AAAA-MM-DD; confirmar se enviou", pergunte se ela mandou, na mesma mensagem das sugestões (seção 2), e atualize (seção 7).
+5. **Sem perfil:** funciona. Pergunte numa mensagem só o que a mensagem precisar: o nome completo (para e-mail), o que ela faz (curso e instituição, ou cargo e empresa), a stack e o que busca. A instituição e as empresas anteriores ajudam a achar algo em comum (seção 2). Não grave perfil: este comando não cria `perfil.md`.
+6. **Perfil do Mentor de Carreira** (a versão anterior deste plugin: tem "Matrícula", "Fase" ou "Diagnóstico" e não tem "O que busca"): use o que ele tiver. No fim, diga em uma linha que o `/devkit:briefing` passa o perfil para o formato novo.
+7. **Sem pasta:** funciona. No fim, diga uma vez, em uma linha, que com a pasta `Documentos\Carreira` o devkit lembra dos contatos e dos follow-ups (com acesso aos arquivos, ofereça criar e crie só depois do "sim"; sem acesso, diga que o `/devkit:briefing` explica como ligar a pasta).
 
 ## 2. Qual mensagem
 

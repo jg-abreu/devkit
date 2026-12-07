@@ -12,7 +12,7 @@ Fora do escopo por enquanto: vagas e currículos para fora do Brasil, mentoria (
 
 Até a 4.0.0, este repositório era o **Mentor de Carreira** (plugin `mentor`), para quem busca o primeiro estágio. Em 2026-12-07 o João decidiu transformá-lo no devkit. A 4.0.0 fica no histórico do Git (tag `v4.0.0`) e serve de rascunho.
 
-O devkit é escrito na branch `devkit`, **um comando por vez**: cada comando é discutido com o João (num grill, uma pergunta por vez), escrito, testado com pessoas simuladas e revisado, e só depois vem o próximo. Os comandos que vieram do mentor (`candidatar`, `ajuda`) estão como rascunho até serem refeitos.
+O devkit é escrito na branch `devkit`, **um comando por vez**: cada comando é discutido com o João (num grill, uma pergunta por vez), escrito, testado com pessoas simuladas e revisado, e só depois vem o próximo. Os comandos que vieram do mentor (`ajuda`) estão como rascunho até serem refeitos.
 
 As decisões ficam na nota `10-Projetos/mentor-redesenho.md` do vault do Obsidian (seção "Virada para o devkit"). Ao decidir algo novo, atualize a nota.
 
@@ -24,7 +24,7 @@ As decisões ficam na nota `10-Projetos/mentor-redesenho.md` do vault do Obsidia
 | `/devkit:github` | escrito e testado |
 | `/devkit:post` | escrito e testado |
 | `/devkit:mensagem` | escrito e testado |
-| `/devkit:candidatar` | rascunho do mentor, sem teste (precisa do Claude in Chrome e de sites reais) |
+| `/devkit:candidatar` | escrito e testado com sites simulados (falta o teste com o Claude in Chrome em sites reais) |
 | `/devkit:ajuda` | rascunho do mentor |
 
 ## Decisões que valem para todos os comandos
