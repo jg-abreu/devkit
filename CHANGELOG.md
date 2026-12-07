@@ -4,6 +4,10 @@ Todas as mudanças relevantes do projeto ficam aqui. O formato segue o [Keep a C
 
 ## [Não lançado]
 
+### Alterado
+- `/mentor:briefing`: a última linha sugere o `/mentor:passos` e oferece o lembrete semanal, sem pergunta e sem começar outro comando. Se a pessoa quiser o lembrete, o briefing cria só ele, com as regras do passos.
+- `/mentor:passos`: sem gravar arquivos (plano gratuito ou arquivos num Projeto), explica como criar o evento do lembrete à mão na agenda do celular, em vez de gerar o `.ics`.
+
 ## [4.0.0] - 2026-12-07
 
 ### Alterado

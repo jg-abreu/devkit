@@ -123,7 +123,7 @@ Acrescente as linhas ao fim do `historico.md`, sem apagar nada:
 Ofereça numa mensagem só, perguntando o dia e a hora em que ela quer o check-in:
 
 1. **Tarefa agendada no Claude**, que abre o check-in sozinha toda semana. Antes de oferecer, procure entre as suas ferramentas, inclusive as que são carregadas sob demanda, uma que crie tarefas agendadas que rodem no computador da pessoa. Decida pelo que a ferramenta faz, não pelo nome. Se não houver, não ofereça esta opção.
-2. **Evento na agenda dela:** se houver um conector de agenda (Google Calendar, Outlook...), crie um evento semanal recorrente. Se não houver, gere o arquivo `lembrete-mentor.ics` na pasta da mentoria (modelo abaixo) e explique em uma linha como importar na agenda.
+2. **Evento na agenda dela:** se houver um conector de agenda (Google Calendar, Outlook...), crie um evento semanal recorrente. Se não houver, gere o arquivo `lembrete-mentor.ics` na pasta da mentoria (modelo abaixo) e explique em uma linha como importar na agenda. Sem gravar arquivos (sem pasta, ou com os arquivos num Projeto), não gere o `.ics`: explique em poucas linhas como criar o evento à mão na agenda do celular (título, dia, hora e "repetir toda semana").
 3. **Nenhum:** ela volta sozinha com `/mentor:passos`.
 
 Crie só depois do "sim". O primeiro lembrete é a primeira vez que o dia escolhido cai **a 7 dias ou mais de hoje** (hoje sexta, escolheu segunda → a segunda da semana seguinte, não a desta). A tarefa agendada precisa rodar na pasta da mentoria, com a instrução: "Rode o /mentor:passos do plugin mentor para o check-in semanal." O evento tem o título "Check-in do mentor" e a descrição "Abra o Claude e digite /mentor:passos".
