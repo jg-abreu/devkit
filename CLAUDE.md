@@ -8,24 +8,29 @@ Cada ferramenta resolve uma coisa na hora: o currículo, o LinkedIn, o GitHub, u
 
 Fora do escopo por enquanto: vagas e currículos para fora do Brasil, mentoria (passos da semana, plano de estudos, simulação de entrevista).
 
-## Estado atual: virada do mentor para o devkit (5.0.0)
+## Estado atual: devkit 5.0.0 lançado
 
-Até a 4.0.0, este repositório era o **Mentor de Carreira** (plugin `mentor`), para quem busca o primeiro estágio. Em 2026-12-07 o João decidiu transformá-lo no devkit. A 4.0.0 fica no histórico do Git (tag `v4.0.0`) e serve de rascunho.
+Até a 4.0.0, este repositório era o **Mentor de Carreira** (plugin `mentor`), para quem busca o primeiro estágio. Em 2026-12-07 ele virou o devkit, lançado no mesmo dia como 5.0.0 (tag `v5.0.0` e release no GitHub). A 4.0.0 fica no histórico do Git (tag `v4.0.0`).
 
-O devkit é escrito na branch `devkit`, **um comando por vez**: cada comando é discutido com o João (num grill, uma pergunta por vez), escrito, testado com pessoas simuladas e revisado, e só depois vem o próximo.
+Cada comando foi discutido com o João (num grill, uma pergunta por vez), escrito, testado com pessoas simuladas e revisado, um por vez. Mudança nova num comando segue o mesmo caminho, em branch própria a partir da `main`.
 
-As decisões ficam na nota `10-Projetos/mentor-redesenho.md` do vault do Obsidian (seção "Virada para o devkit"). Ao decidir algo novo, atualize a nota.
+As decisões ficam na nota `10-Projetos/mentor-redesenho.md` do vault do Obsidian (seção "Virada para o devkit" e as seguintes). Ao decidir algo novo, atualize a nota.
 
 | Comando | Estado |
 |---|---|
-| `/devkit:briefing` | escrito e testado |
-| `/devkit:curriculo` | escrito e testado |
-| `/devkit:linkedin` | escrito e testado |
-| `/devkit:github` | escrito e testado |
-| `/devkit:post` | reescrito para ideias e revisão e testado |
-| `/devkit:mensagem` | escrito e testado |
-| `/devkit:candidatar` | escrito e testado (busca e abertura de vaga em sites reais; preencher e enviar ainda só com sites simulados) |
-| `/devkit:ajuda` | escrito e testado |
+| `/devkit:briefing` | testado com pessoas simuladas |
+| `/devkit:curriculo` | testado com pessoas simuladas |
+| `/devkit:linkedin` | testado; aplicar um campo testado no LinkedIn real |
+| `/devkit:github` | testado; PR de README testado num repositório real |
+| `/devkit:post` | ideias e revisão do rascunho; testado |
+| `/devkit:mensagem` | testado; envio pelo Gmail real testado |
+| `/devkit:candidatar` | testado; busca, filtro e abertura de vaga em sites reais e verificação diária do e-mail testadas. Preencher um formulário real (anexo e respostas abertas) ainda não |
+| `/devkit:ajuda` | testado com pessoas simuladas |
+
+**Próximos passos:**
+- Ver o `/devkit:candidatar` preencher um formulário real com anexo e respostas abertas (Gupy, InHire, Greenhouse).
+- Parte 2 do `docs/roteiro-teste-real.md`: 3 a 5 pessoas reais de níveis diferentes.
+- Prints no README, tirados do uso real.
 
 ## Decisões que valem para todos os comandos
 
@@ -59,7 +64,7 @@ scripts/empacotar.ps1  ← gera dist/devkit.zip para testar no app
 
 ## Como publicar uma mudança
 
-- O app só recebe a mudança quando o `version` em `.claude-plugin/plugin.json` sobe. A cada mudança publicada: subir a versão (versionamento semântico) e anotar no `CHANGELOG.md`. O devkit sai como 5.0.0.
+- O app só recebe a mudança quando o `version` em `.claude-plugin/plugin.json` sobe. A cada mudança publicada: subir a versão (versionamento semântico) e anotar no `CHANGELOG.md` (em "Não lançado" até a versão sair). Depois do merge, criar a tag `vX.Y.Z` e a release com a seção do CHANGELOG.
 - Mudanças em branch com PR; o João revisa e faz o merge.
 - Commits em inglês; README, skills e changelog em português do Brasil.
 - Repositório e marketplace se chamam `devkit` (`jg-abreu/devkit`, instalação `devkit@devkit`). O README ainda não tem prints: entram numa versão seguinte, tirados do uso real.
