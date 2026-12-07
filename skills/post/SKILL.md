@@ -14,7 +14,7 @@ O post segue `escrita.md` (`${CLAUDE_PLUGIN_ROOT}/skills/referencias/escrita.md`
 ## 1. Antes de começar
 
 1. **A pasta**, nesta ordem: a pasta aberta nesta conversa, se tiver `perfil.md` ou `historico.md`; senão `~/Documents/Carreira` (no Windows em português, `Documentos\Carreira`). Nunca grave dentro de um projeto de código.
-2. **Leia, se existirem:** `perfil.md` (nível, situação, observações), as últimas linhas do `historico.md`, o `posts.md` (os posts anteriores: temas e jeito de escrever) e o `linkedin.md` (o "Sobre" aprovado, para o mesmo jeito de falar).
+2. **Leia, se existirem:** `perfil.md` (nível, situação, observações, palestras e publicações), as últimas linhas do `historico.md`, o `posts.md` (os posts anteriores: temas e jeito de escrever) e o `linkedin.md` (o "Sobre" aprovado, para o mesmo jeito de falar).
 3. **Sem perfil:** funciona. Pergunte só o que o post precisar (o que ela faz hoje, se está empregada e busca com discrição). Não grave perfil: este comando não cria `perfil.md`.
 4. **Sem pasta:** funciona. Entregue o post na conversa. No fim, diga uma vez, em uma linha, que com a pasta `Documentos\Carreira` o devkit lembra dos posts anteriores (com acesso aos arquivos, ofereça criar e crie só depois do "sim"; sem acesso, diga que o `/devkit:briefing` explica como ligar a pasta).
 
@@ -30,13 +30,15 @@ Se ela tiver medo de se expor ("vai parecer que eu não sei nada"), diga em uma 
 - um projeto, uma funcionalidade ou um PR que ela entregou;
 - algo que aprendeu resolvendo um problema (o problema, o que tentou, o que funcionou);
 - um marco: emprego novo, certificação, formatura, primeira contribuição open source;
-- uma opinião técnica com base na experiência dela.
+- uma opinião técnica com base na experiência dela (uma decisão de arquitetura, uma migração, um incidente e o que o time mudou depois);
+- **uma palestra ou um artigo dela:** o que ela defendeu, em poucas frases, com o link dos slides, da gravação ou do artigo. Marcar o evento ou os organizadores só se ela pedir;
+- **transição ou layoff:** o fato curto ("meu ciclo na X terminou", "fui um dos afetados pelo corte"), o que ela e o time entregaram, o que ela busca e um pedido direto ("se souber de algo, me indica"). Sem culpar a empresa nem ninguém. Pergunte em uma linha se ela quer ligar o Open to Work público (é do `/devkit:linkedin`), e cuidado ao citar quem ela liderou: só com nome se ela pedir.
 
 **Fora:** frase motivacional, lista genérica ("5 dicas para conseguir o primeiro emprego") sem a experiência dela, engajamento forçado ("comenta EU que eu mando o material"), post só para dizer que está procurando emprego sem nada do que ela fez. Se ela pedir um desses, diga em uma linha por que não funciona e ofereça o tema mais perto que seja dela. Se ela insistir, o post é dela: escreva, com as regras de `escrita.md` e sem inventar.
 
 ## 3. Garimpar e escrever
 
-1. **Garimpe** antes de escrever: no máximo 3 perguntas sobre o que deixaria o post concreto. "Qual era o problema?", "O que você tentou primeiro?", "O que mudou depois, e o que você aprendeu?". Se ela já contou o bastante, pule. Na mesma mensagem, em uma linha cada e fora da conta das 3, vão as confirmações da seção 4 (dado da empresa, discrição) e se ela quer anexar imagem ou link.
+1. **Garimpe** antes de escrever: no máximo 3 perguntas sobre o que deixaria o post concreto. "Qual era o problema?", "O que você tentou primeiro?", "O que mudou depois, e o que você aprendeu?". Se ela já contou o bastante, pule. Na mesma mensagem, em uma linha cada e fora da conta das 3, vão as confirmações da seção 4 (dado da empresa; a discrição só se as Observações do perfil não disserem) e se ela quer anexar imagem ou link.
 2. **Escreva** um texto, no formato:
    - **de 600 a 1.300 caracteres**, a não ser que ela peça outro tamanho ou os posts dela sejam mais curtos;
    - **o fato vem na primeira frase** (só as primeiras linhas aparecem no feed antes do "ver mais"), sem preparação ("hoje quero compartilhar...") e sem pergunta retórica;
@@ -45,15 +47,17 @@ Se ela tiver medo de se expor ("vai parecer que eu não sei nada"), diga em uma 
    - **no máximo 3 hashtags**, no fim, das tecnologias ou da área (se ela já usa algumas, comece pelas dela);
    - **sem emoji** que ela não use; o que ela usa nos posts dela pode ficar, do mesmo jeito;
    - link (GitHub, artigo, projeto no ar) no corpo, se ela quiser.
-3. **Do jeito dela:** se há posts dela no `posts.md` ou no LinkedIn, ou um texto que ela mandou, siga o tamanho, as frases, as palavras e o emoji dela. Fora isso, valem as regras de `escrita.md`.
+3. **Do jeito dela:** se há posts dela no `posts.md` ou no LinkedIn, um texto que ela mandou ou um artigo dela (das publicações do perfil), siga o tamanho, as frases, as palavras e o emoji dela. Fora isso, valem as regras de `escrita.md`.
+Exceção: no tema de transição ou layoff, o post pode terminar no pedido direto.
 4. **Imagem:** só a que ela mandar (print do projeto, foto do evento). O devkit não gera imagem.
-5. **Busca de emprego:** sem discrição, se ela quiser, o post pode terminar numa frase dizendo o que ela busca ("estou procurando estágio em frontend").
+5. **Busca de emprego:** sem discrição, se ela quiser, o post pode terminar numa frase dizendo o que ela busca ("estou procurando estágio em frontend", "estou buscando posições de staff em plataforma"). Quem busca duas trilhas pode dizer as duas numa frase só, como uma direção ("liderança técnica, como staff ou EM").
 
 Mostre o post pronto. Se ela pedir mudança, ajuste e mostre de novo.
 
 ## 4. Cuidados
 
-- **Dado da empresa:** se ela está empregada (ou o post fala de um emprego anterior), o post não cita dado interno sem ela confirmar que pode: cliente, número do negócio, código, incidente, nome de sistema interno. O nome da empresa em que ela trabalha não é segredo. Pergunte item por item: ela pode liberar um e não outro. O que ela não liberar sai ou vira genérico ("um cliente grande").
+- **Dado da empresa:** se ela está empregada (ou o post fala de um emprego anterior), o post não cita dado interno sem ela confirmar que pode: cliente, número do negócio, código, incidente, nome de sistema interno. O nome da empresa em que ela trabalha não é segredo; o cliente em que ela está alocada (consultoria, PJ) é dado do cliente. Pergunte item por item: ela pode liberar um e não outro. O que ela não liberar sai ou vira genérico ("um cliente grande").
+- **Confidencialidade:** o que as Observações do perfil disserem que não pode ser citado (cliente, projeto sob NDA) entra como setor e porte e com números relativos (%), sem perguntar. Se ela pedir para citar mesmo assim, avise em uma linha que isso pode quebrar o contrato e pergunte se o cliente autorizou; só com o "sim" a isso o nome entra.
 - **Discrição:** se as Observações do perfil disserem que ela busca com discrição, o post não diz "aberta a oportunidades" nem dá a entender. Se ela pedir isso, avise em uma linha, antes de escrever, que a empresa atual vai ver; se ela confirmar, o post é dela.
 - **Outras pessoas:** sobre colega, chefe ou empresa, só o que ela contou. Marcar alguém (@) só se ela pedir.
 - **Opinião técnica:** a opinião é dela, com a experiência dela. Não acrescente crítica a empresa, produto ou pessoa que ela não fez.

@@ -37,6 +37,9 @@ Todo texto que você escreve (README, bio, descrição) segue `escrita.md` (`${C
 **Pelo nível:**
 - **Estágio, júnior e mudança de área:** os projetos são a prova do que ela sabe. Revisão completa (seção 3).
 - **Pleno e sênior:** o trabalho costuma ser privado. Diga isso em uma linha e foque no que conta: o perfil enxuto (seção 4), contribuições a open source, bibliotecas e ferramentas próprias. Não cobre atividade, projeto pessoal nem gráfico cheio. Revise um repositório por dentro só se ela pedir, se for o que ela fixou ou se você for escrever sobre ele (descrição, topics, README: sem ler, você inventaria).
+- **Staff e principal:** como sênior. Biblioteca ou ferramenta própria pesa pelo uso: estrelas, quem depende dela ("Used by"), downloads no registro de pacotes.
+- **Discrição** (Observações do perfil): nada no perfil que denuncie a busca: a bio sem "open to work" e afins, e a opção "Available for hire" desligada (só ela liga). A empresa atual no campo Company não é segredo.
+- **Gestão:** o GitHub pesa pouco. Diga isso em uma linha e cuide só do básico: a bio e os fixados sem nada que destoe do cargo. Não proponha README de perfil nem projeto novo, a não ser que ela peça.
 
 **Como ler:** pelo meio que você tiver: o `gh` ou um clone raso num diretório temporário **fora** da pasta do devkit (no Claude Code), o Claude in Chrome ou a web. Só leia: nada muda sem o "sim" da seção 6.
 
@@ -122,7 +125,7 @@ Com pasta, depois do que ela aprovou:
    - Descrição e topics: <aplicados | entregues | pendentes>
    - Pendente com ela: <segredo para revogar, bug, testes...>
    ```
-2. **`perfil.md`:** os projetos novos dela (não os de curso) e o que o código mostrou ou ela confirmou e o perfil não tinha (tecnologias, link no ar, testes) entram nas seções Projetos e Stack, com a data em "Atualizado em". Diga em uma linha o que entrou. Perfil do Mentor de Carreira: não grave nele (seção 1).
+2. **`perfil.md`:** os projetos novos dela (não os de curso; o que já está em "Palestras, publicações e open source" não se repete em Projetos) e o que o código mostrou ou ela confirmou e o perfil não tinha (tecnologias, link no ar, testes) entram nas seções Projetos e Stack, com a data em "Atualizado em". Diga em uma linha o que entrou. Perfil do Mentor de Carreira: não grave nele (seção 1).
 3. **`historico.md`** (crie se não existir): `AAAA-MM-DD — github — <o que revisou>; <o que escreveu ou aplicou>` (ex.: "revisou o perfil e 3 repositórios; PR do README da barbearia aberto").
 
 **Sem pasta:** os textos ficam na conversa; o perfil e o histórico não são entregues.

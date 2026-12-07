@@ -14,13 +14,15 @@ Todo texto que você escreve (título, "Sobre", descrições) segue `escrita.md`
 ## 1. Antes de começar
 
 1. **A pasta**, nesta ordem: a pasta aberta nesta conversa, se tiver `perfil.md` ou `historico.md`; senão `~/Documents/Carreira` (no Windows em português, `Documentos\Carreira`). Nunca grave dentro de um projeto de código.
-2. **Leia, se existirem:** `perfil.md` (nível, área, o que busca, observações), `curriculos/base.md` (a versão otimizada do currículo), `linkedin.md` (os textos aprovados na última vez) e as últimas linhas do `historico.md`.
+2. **Leia, se existirem:** `perfil.md` (nível, área, o que busca, observações), `curriculos/base.md` (a versão otimizada do currículo; se não houver, a `base-en.md`), `linkedin.md` (os textos aprovados na última vez) e as últimas linhas do `historico.md`.
 3. **Leia o LinkedIn** (seção 2) antes de perguntar qualquer coisa.
 4. **Sem perfil:** funciona na hora. Depois de ler o LinkedIn, pergunte numa mensagem só o que faltar: o nível e o cargo que busca, a área, se está empregada e quer discrição, e se há projeto ou experiência que não está no LinkedIn. Com o primeiro "ok", grave no `perfil.md`, no modelo do `/devkit:briefing` (`${CLAUDE_PLUGIN_ROOT}/skills/briefing/SKILL.md`, seção 5; se esse caminho não funcionar, `../briefing/SKILL.md`), com "—" no que não souber (só com pasta).
 5. **Perfil do Mentor de Carreira** (a versão anterior deste plugin: tem "Matrícula", "Fase" ou "Diagnóstico" e não tem "O que busca"): use o que ele tiver e pergunte o que faltar como acima. Não migre nem grave nele: no fim, diga em uma linha que o `/devkit:briefing` passa o perfil para o formato novo.
 6. **Sem pasta:** funciona. Entregue os textos na conversa. No fim, diga uma vez, em uma linha, que com a pasta `Documentos\Carreira` o devkit lembra do que foi revisado (com acesso aos arquivos, ofereça criar e crie só depois do "sim"; sem acesso, diga que o `/devkit:briefing` explica como ligar a pasta).
 
 **O nível** vem do campo "Nível e cargo" do perfil. Quem busca júnior mas ainda não trabalhou em tecnologia, vindo de outra área, segue a regra de **mudança de área**.
+
+**Divergências e escolhas já resolvidas:** se o perfil ou a base já têm a versão certa de uma data, cargo ou tecnologia, ou as Observações guardam uma escolha dela (tirar o ano de formatura, esconder cargos antigos, o nome de um cliente que não pode aparecer), siga sem perguntar de novo; só pergunte o que é novo.
 
 **Discrição:** se as Observações do perfil disserem que ela busca com discrição, aplique as regras da seção 4 sem perguntar de novo. Se ela estiver empregada e o perfil não disser, pergunte junto com as outras perguntas.
 
@@ -46,15 +48,18 @@ O que olhar:
 - **Título** (até 220 caracteres), pelo nível:
   - **Estágio e mudança de área:** o que estuda ou faz, a stack e o que busca, com a área. "Estudante de ADS | Backend com Python e FastAPI | Em busca de estágio em backend".
   - **Júnior:** cargo e stack. "Desenvolvedora Frontend Júnior | React, TypeScript".
-  - **Pleno e sênior:** cargo, especialidade e domínio, sem "em busca de". "Engenheira de Software Sênior | Java, Kafka | Pagamentos". O cargo é o que ela tem ou o que a experiência sustenta; não suba de nível sozinho.
+  - **Pleno e sênior:** cargo, especialidade e domínio, sem "em busca de". "Engenheira de Software Sênior | Java, Kafka | Pagamentos". O cargo é o que ela tem ou o que a experiência sustenta; não suba de nível sozinho. Subindo de nível, sugira o cargo sem o nível ("Engenheiro de Software | Node, React") e pergunte, como no currículo.
+  - **Staff e principal:** cargo e o alcance. "Staff Engineer | Plataforma e confiabilidade | Pagamentos".
+  - **Gestão:** cargo, tamanho ou tipo de time e domínio. "Engineering Manager | Times de plataforma | Fintech". Quem busca as duas trilhas escolhe uma para o título; a outra aparece no "Sobre".
 - **"Sobre"** (até 2.600 caracteres; as primeiras 2 ou 3 linhas aparecem antes do "ver mais", então o principal vai ali). Estágio, júnior e mudança de área: o que estuda ou faz, o que já construiu, o que busca. Pleno e sênior: escopo e resultados (sistemas, times, decisões) em poucos fatos fortes, sem repetir as experiências tópico por tópico. Mudança de área: a ponte entre a experiência anterior e a nova área.
-- **Experiências:** cargo, empresa e datas iguais aos do currículo; 2 a 4 tópicos em XYZ ou STAR, com as ferramentas no texto. Fora da área: 1 ou 2 tópicos com o que conversa com tecnologia.
+- **Experiências:** cargo, empresa e datas iguais aos do currículo; 2 a 4 tópicos em XYZ ou STAR, com as ferramentas no texto. Fora da área: 1 ou 2 tópicos com o que conversa com tecnologia. Carreira longa: ela pode tirar os cargos mais antigos e a data de formatura, como no currículo; pergunte. Cliente sob NDA ou de consultoria: setor e porte no lugar do nome, como no currículo. PJ com vários contratos: uma experiência "independente (PJ)" com os clientes nos tópicos, cada um com o papel dela ali. **Com discrição**, avise antes em uma linha: o LinkedIn só tenta esconder o Open to Work de recrutadores das empresas listadas como atuais, e um cliente que não aparece como empresa não fica protegido. Ofereça manter como experiências atuais separadas os clientes que podem ser nomeados; ela escolhe.
 - **Projetos:** estágio, júnior e mudança de área têm nos projetos a prova; pleno e sênior só se relevantes. Cada um com o link do GitHub ou do projeto no ar.
-- **Destaques (Featured):** para todos, o melhor projeto, post ou artigo dela.
+- **Destaques (Featured):** para todos, o melhor projeto, post ou artigo dela. Palestra gravada ou artigo também entram aqui.
+- **Publicações:** artigos e palestras com link (pleno para cima, se houver), da seção "Palestras, publicações e open source" do perfil.
 - **Formação:** estágio com a previsão de conclusão (o recrutador filtra por isso).
 - **Competências:** as da stack dela, que ela usa de verdade, com as palavras-chave da área (`${CLAUDE_PLUGIN_ROOT}/skills/referencias/palavras-chave/<área>.md`; se esse caminho não funcionar, `../referencias/palavras-chave/<área>.md`; pleno e sênior usam também o bloco do fim). As 3 fixadas no topo são as mais importantes para a vaga que ela busca.
 - **Localização** certa (cidade, para aparecer nas buscas da região) e **Open to Work** (seção 4).
-- **Foto e banner:** pelo texto colado não dá para ver; pergunte, ou ponha "se não tiver".
+- **Foto e banner:** estágio, júnior e mudança de área: pelo texto colado não dá para ver; pergunte, ou ponha "se não tiver". De pleno para cima, só fale se você vir que falta.
 - **Idioma:** escreva em português. Se o perfil estiver em inglês, pergunte em uma linha se ela quer manter; a versão em outro idioma (o LinkedIn permite um segundo) só se ela pedir.
 
 Feche oferecendo **o primeiro item da lista** (um ajuste de configuração, como o Open to Work, ou um texto). O que só ela pode fazer (trocar a foto, pedir recomendação, ocultar uma recomendação) fica na lista como tarefa dela.
@@ -83,13 +88,13 @@ Mostre o texto pronto, no formato do campo (título numa linha, "Sobre" em pará
 
 ## 6. Aplicar por ela
 
-**Com o Claude in Chrome**, com ela logada, **um campo ou ajuste por vez**: na mesma mensagem em que mostra o texto, pergunte se pode aplicar. Com o "sim" para aquele campo, salve. Não mexa em nada além do combinado. Confira na página que salvou e diga em uma linha.
+**Com o Claude in Chrome**, com ela logada, **um campo ou ajuste por vez**: na mesma mensagem em que mostra o texto, pergunte se pode aplicar. Com o "sim" para aquele campo, salve. Se ela já viu todos os textos e disser "aplica tudo", liste pelo nome os campos e os ajustes de configuração (Open to Work, avisos à rede) e peça um "sim" para a lista; vale só para o que estava na lista, sem mudança depois. Não mexa em nada além do combinado. Confira na página que salvou e diga em uma linha.
 
 - Não digite senha nem códigos de verificação; se o LinkedIn pedir login ou confirmação, ela faz.
 - Não publique post, não envie convite nem mensagem: isso é do `/devkit:post` e do `/devkit:mensagem`.
 - Se a página mudar e você não achar o campo, diga onde ela deve colar e siga para o próximo.
 
-**Sem o Chrome:** entregue cada texto com o lugar onde colar, sem esperar um "sim" por texto. Para campos que já existem, "Eu" → "Exibir perfil" → o lápis do campo; para Projetos, Destaques e Competências que ainda não existem, "Adicionar seção" no perfil.
+**Sem o Chrome:** entregue os textos juntos, numa mensagem, cada um com o lugar onde colar, sem esperar um "sim" por texto. Para campos que já existem, "Eu" → "Exibir perfil" → o lápis do campo; para Projetos, Destaques e Competências que ainda não existem, "Adicionar seção" no perfil.
 
 ## 7. Ao gravar
 

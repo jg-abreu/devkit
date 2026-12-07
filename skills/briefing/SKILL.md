@@ -41,12 +41,14 @@ Senão, peça o currículo em PDF, Word ou texto. Se ela não tiver, peça o PDF
   - **Bloco 2:** stack (linguagens, frameworks, ferramentas); links (LinkedIn, GitHub, portfólio); cidade, e-mail e telefone; idiomas; o bloco "O que busca".
 - **Links que ela mandar:** abra se puder, só para preencher o que faltar. Não revise: isso é do `/devkit:linkedin` e do `/devkit:github`. Se não conseguir abrir, siga com o que ela contou.
 
-**O bloco "O que busca":** nível e cargo (estágio, júnior, pleno, sênior, ou mais de um; "desenvolvedor backend"), área técnica (backend, frontend, dados, mobile...), modalidade (presencial, híbrido, remoto) e cidades, regime (estágio, CLT, PJ, tanto faz), prazo (quando quer começar, ou "sem prazo") e se está empregada hoje (muda o tom das candidaturas e das mensagens).
+**O bloco "O que busca":** nível e cargo (estágio, júnior, pleno, sênior, staff ou principal, ou gestão: tech lead, engineering manager, head; pode ser mais de um, como "EM ou staff"; "desenvolvedor backend"), área técnica (backend, frontend, dados, mobile...), modalidade (presencial, híbrido, remoto) e cidades, regime (estágio, CLT, PJ, tanto faz), prazo (quando quer começar, ou "sem prazo") e se está empregada hoje (muda o tom das candidaturas e das mensagens). Se estiver empregada (ou PJ com contratos), pergunte na mesma linha se a busca é com discrição; a resposta vai para as Observações.
 
 Regras:
 - **Não pergunte o que o currículo já diz.** Confirme no resumo.
+- **O que não pode ser citado:** junto com o "O que busca", pergunte em uma linha se há algo que ela não pode citar (clientes de consultoria, projetos sob contrato de confidencialidade). A resposta vai para as Observações e vale para todas as ferramentas.
+- **Pretensão salarial:** não pergunte. Se ela disser um valor, não grave no perfil: vai para o `dados-candidatura.md`, na seção "Pretensão salarial", com o regime (CLT por mês; PJ por mês ou por hora), no modelo do `/devkit:candidatar` (`${CLAUDE_PLUGIN_ROOT}/skills/candidatar/SKILL.md`, seção 7; se esse caminho não funcionar, `../candidatar/SKILL.md`). Grave com o "ok" do perfil.
 - **"Não sei" é resposta.** Registre como "não sabe" e siga.
-- **Nunca invente nem melhore** o que veio do currículo: copie o que está lá. Melhorar é com o `/devkit:curriculo`.
+- **Nunca invente nem melhore** o que veio do currículo: os fatos são os de lá. Melhorar é com o `/devkit:curriculo`. O perfil é em português, mesmo com o currículo em inglês (traduza os fatos, sem mudá-los), e guarda os fatos, não o texto inteiro: em carreira longa, uma ou duas linhas por experiência bastam.
 - **Estágio sem matrícula:** se ela busca estágio e não está matriculada, avise em uma linha que estágio exige matrícula (Lei 11.788/2008) e que vale buscar vaga júnior ou de trainee, ou entrar num curso. Não barre.
 
 ## 4. Confirmar e gravar
@@ -81,14 +83,14 @@ Tom: direto e acolhedor
 - Modalidade e cidades:
 - Regime:
 - Prazo: <quando quer começar | sem prazo>
-- Situação hoje: <empregada em X | estudando | buscando a primeira vaga | ...>
+- Situação hoje: <empregada em X | PJ com contratos em X e Y | estudando | buscando a primeira vaga | ...>
 
 ## Formação
 - <curso — instituição — período ou previsão>
 
 ## Experiências
 - <cargo — empresa — período>
-  - <cada tópico, como está no currículo>
+  - <os fatos: o que fez, com que tecnologia, o resultado; uma linha cada>
 
 ## Projetos
 - <nome — link>: <o que é, como está no currículo>
@@ -101,6 +103,9 @@ Tom: direto e acolhedor
 
 ## Cursos e certificados
 <se houver>
+
+## Palestras, publicações e open source
+<palestra — evento — ano; artigo — link; projeto open source — link e o papel dela; patente, prêmio; se houver>
 
 ## Observações
 <o que ela contou e importa para as ferramentas, sem campo acima: "busca com discrição, está empregada">

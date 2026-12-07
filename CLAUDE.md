@@ -29,7 +29,8 @@ As decisões ficam na nota `10-Projetos/mentor-redesenho.md` do vault do Obsidia
 
 ## Decisões que valem para todos os comandos
 
-- **Público:** devs no Brasil, de qualquer nível. A ferramenta se ajusta ao nível que a pessoa disser (ou ao do perfil). Mercado e língua brasileiros.
+- **Público:** devs no Brasil, de qualquer nível, do estágio a staff e gestão. A ferramenta se ajusta ao nível que a pessoa disser (ou ao do perfil). Mercado e língua brasileiros.
+- **Pretensão salarial:** fica fora do perfil. Qualquer comando que ouvir um valor grava no `dados-candidatura.md`, com o regime.
 - **Só plugin do Claude:** as ações precisam de plano pago (Claude in Chrome ou controle do computador). As skills seguem o formato padrão `SKILL.md`; versões para outras IAs podem vir depois, se fizerem falta.
 - **Dados da pessoa:** numa pasta só dela (`Documentos\Carreira`), nunca dentro de um projeto de código. **Um arquivo por assunto:** `perfil.md`, `historico.md`, `candidaturas.md`, `curriculos/`... Cada comando lê só o que precisa. Sem pasta ligada, a ferramenta funciona sem memória e entrega na conversa o que gravaria (o caminho de enviar e trocar arquivos num Projeto saiu).
 - **Perfil:** o `/devkit:briefing` é o caminho recomendado e só monta o perfil. Quem vai direto a uma ferramenta não fica bloqueado: ela pergunta o que falta (ou tira do currículo) e grava no perfil.
