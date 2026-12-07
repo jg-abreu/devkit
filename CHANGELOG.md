@@ -4,6 +4,11 @@ Todas as mudanças relevantes do projeto ficam aqui. O formato segue o [Keep a C
 
 ## [Não lançado]
 
+## [5.1.0] - 2026-12-07
+
+### Alterado
+- `/devkit:candidatar`: a verificação diária do e-mail é oferecida no fim da primeira conversa, mesmo sem candidatura enviada (antes, só depois do primeiro envio). A tarefa agendada passa a manter os arquivos do devkit em dia sozinha: status e próxima ação no `candidaturas.md`, a pessoa do processo na coluna Contato e no `contatos.md`, candidatura feita por fora achada pelo e-mail de confirmação, "sem resposta" depois de 30 dias, avisos com URGENTE para datas dos próximos 2 dias e uma linha no `historico.md`. A primeira execução olha os últimos 30 dias, roda logo depois de criada e, se não conseguir ler o e-mail, a tarefa é apagada.
+
 ## [5.0.0] - 2026-12-07
 
 O Mentor de Carreira (plugin `mentor`, só para o primeiro estágio) virou o **devkit** (plugin `devkit`): uma caixa de ferramentas de carreira para devs no Brasil de qualquer nível, do estágio a staff e gestão. O repositório passa a se chamar `devkit`, e o marketplace também.
