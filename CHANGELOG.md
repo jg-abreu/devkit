@@ -4,6 +4,8 @@ Todas as mudanças relevantes do projeto ficam aqui. O formato segue o [Keep a C
 
 ## [Não lançado]
 
+## [4.0.0] - 2026-12-07
+
 ### Alterado
 - Redesenho do zero (v4), comando por comando. Foco só em estágio no Brasil. Os dados da pessoa passam a ficar em arquivos separados por assunto (`perfil.md`, `historico.md`...) em vez do `plano-de-carreira.md` único.
 
@@ -16,6 +18,7 @@ Todas as mudanças relevantes do projeto ficam aqui. O formato segue o [Keep a C
 - Guia de frontend em `skills/guias/frontend.md`, no mesmo formato: HTML e CSS, JavaScript, APIs e React na Base (com o site no ar); TypeScript, rotas, acessibilidade, layout do Figma e testes de componente na Vitrine. React como padrão sem outra pista, com Angular e Vue na tabela de stacks. Baseado no roadmap.sh e no techguide.sh (Alura).
 - Guia de dados em `skills/guias/dados.md`, no mesmo formato, com análise de dados e BI no centro e engenharia e ciência de dados como desvio: planilhas, SQL, estatística descritiva, Power BI, Git e Python com pandas na Base; pergunta de negócio, limpeza, SQL intermediário, modelagem e DAX, dados abertos brasileiros e publicação na Vitrine. A entrevista inclui um grupo de negócio e comunicação (KPI, o caso "as vendas caíram 20%"). Baseado no roadmap.sh e no techguide.sh (Alura).
 - Pasta da mentoria no app do Claude: com plano pago, um projeto do Cowork no Claude Desktop ligado a `Documentos\Carreira` ("Use an existing folder"); no plano gratuito ou só na web, os arquivos vão para um Projeto comum, e o mentor lê de lá e entrega no fim, completo, cada arquivo que mudou. O passo a passo fica no `/mentor:briefing`. O `perfil.md` passa a guardar o nome completo, que o briefing pergunta e o `/mentor:mensagem` e o `/mentor:curriculo` usam.
+- Quem vem da v3: o `/mentor:briefing` aproveita o `plano-de-carreira.md` (na pasta da conversa ou em `~/.mentor-carreira/`) para montar o perfil novo, pergunta só o que falta e oferece passar as candidaturas em andamento. O plano antigo não é apagado.
 - `/mentor:entrevista`: simula entrevistas de estágio (RH, técnica e teste de lógica) com avaliação no fim e exemplos de resposta melhor com as palavras da pessoa, e prepara para uma entrevista marcada a partir da vaga (com pesquisa na web sobre a empresa, quando der). Guarda os pontos a melhorar em `entrevistas.md` e atualiza a vaga no `candidaturas.md`. O `/mentor:passos` passa a recomendar o comando na fase Candidatura.
 - `/mentor:estudar`: modo estudo a partir do [mentor-prompt](https://github.com/guithepc/mentor-prompt), de guithepc. O mentor guia com perguntas e nunca entrega a solução, no passo de estudo da semana, num assunto que a pessoa trouxer ou, sem passos, no próximo item do guia da área. A regra pessoal (o ponto fraco e a fuga) sai do que o mentor já sabe da pessoa. Pode gravar as regras no fim do `CLAUDE.md` de um repositório de estudo. Cada sessão vira uma linha no `historico.md`.
 - `/mentor:vitrine`: revisa o GitHub (perfil e até 3 repositórios por dentro) e o LinkedIn, com uma lista do que falta por prioridade, sem nota. Avisa primeiro se houver segredo commitado. Escreve o que falta (README de projeto e de perfil, título, "Sobre" e projetos do LinkedIn) em XYZ e STAR, sem inventar número, e, com um "sim", aplica por pull request no GitHub ou campo a campo no LinkedIn pelo Claude in Chrome. O `/mentor:passos` passa a recomendar o comando, e o `/mentor:curriculo`, na fase Vitrine.
@@ -24,7 +27,8 @@ Todas as mudanças relevantes do projeto ficam aqui. O formato segue o [Keep a C
 - `/mentor:ajuda`: mostra os comandos em dois grupos (o guia e a caixa de ferramentas), uma linha cada, e fecha com o comando que faz sentido agora pelos arquivos da pessoa (briefing, proposta em aberto, entrevista marcada, mensagem na hora ou passos). Com uma necessidade escrita junto, aponta o comando certo e oferece começar na hora; com uma dúvida sobre o plugin, responde curto.
 
 ### Removido
-- Todos os atalhos e referências da v3. Os que voltarem serão redesenhados um a um.
+- Os atalhos da v3 que não voltaram: `/mentor:diagnostico` (virou o `/mentor:briefing`), `/mentor:checkin`, `/mentor:revisao` e `/mentor:rotina` (viraram o `/mentor:passos`), `/mentor:vagas` (virou o `/mentor:candidatar`), `/mentor:curriculo-avaliar`, `/mentor:curriculo-corrigir` e `/mentor:curriculo-adaptar` (viraram o `/mentor:curriculo`), `/mentor:agenda` e `/mentor:salvar`.
+- A skill `mentor-carreira-dev` e as referências da v3, as tarefas agendadas (check-in semanal e fechamento do mês) e o relatório mensal.
 
 ## [3.0.2] - 2026-12-02
 
@@ -120,7 +124,8 @@ Primeira versão lançada. **Formato do plano: 1.**
 - Campo "Formato do plano" e regra para migrar planos antigos sem perder conteúdo.
 - Este changelog e as regras de versionamento.
 
-[Não lançado]: https://github.com/jg-abreu/mentor-carreira-dev/compare/v2.2.0...HEAD
+[Não lançado]: https://github.com/jg-abreu/mentor-carreira-dev/compare/v4.0.0...HEAD
+[4.0.0]: https://github.com/jg-abreu/mentor-carreira-dev/releases/tag/v4.0.0
 [2.2.0]: https://github.com/jg-abreu/mentor-carreira-dev/releases/tag/v2.2.0
 [2.1.0]: https://github.com/jg-abreu/mentor-carreira-dev/releases/tag/v2.1.0
 [2.0.3]: https://github.com/jg-abreu/mentor-carreira-dev/releases/tag/v2.0.3

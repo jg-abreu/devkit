@@ -32,6 +32,14 @@ O perfil e o histórico ficam numa pasta só da pessoa. Ache a pasta nesta ordem
 
 **Nunca grave os arquivos da mentoria dentro de um projeto de código** (uma pasta com `.git`, `package.json`, `pom.xml`, `requirements.txt` e afins). Se a pasta aberta for um projeto de código, use `Documentos\Carreira`.
 
+**Plano da versão antiga do mentor.** Sem `perfil.md`, procure também um `plano-de-carreira.md` na pasta aberta nesta conversa ou em `~/.mentor-carreira/` (o arquivo da versão 3). Se achar:
+
+- Diga em uma linha que vai aproveitar o plano antigo, e use o que ele tiver para preencher os pontos da seção 3. Mostre o que tirou dele e pergunte numa mensagem só o que faltar ou o que pode ter ficado velho (semestre, horas, vitrine, urgência, as candidaturas e o nome completo, se o plano não tiver).
+- Grave os arquivos novos na pasta da mentoria. Se o plano estava em `~/.mentor-carreira/`, a pasta nova é `Documentos\Carreira` (crie depois do "sim", como acima).
+- Se o plano tiver candidaturas, ofereça passá-las (as encerradas também) para um `candidaturas.md`, gravado junto com o perfil, com o cabeçalho `| Data | Empresa | Vaga | Site | Link | Currículo usado | Status | Próxima ação |`. Use os status do `/mentor:candidatar`: **enviada** (o antigo "aguardando"), **teste**, **entrevista**, **proposta**, **recusada**, **sem resposta**. Teste ou entrevista marcados levam a data na próxima ação ("entrevista em AAAA-MM-DD"). O que o plano não tiver fica "—".
+- Na linha do `historico.md`, acrescente "migrou do plano antigo".
+- Não apague nem mude o plano antigo.
+
 ## 2. Perfil que já existe
 
 Se o `perfil.md` já existe, não refaça as perguntas. Mostre um resumo curto do perfil e pergunte o que mudou (semestre, área, currículo, tempo...). Atualize só o que mudou, refaça o diagnóstico (seção 5) e siga para a seção 6. Se a vitrine mudou (projeto novo, currículo novo), peça o link ou o arquivo para a olhada rápida da seção 3 antes de mudar a fase. Se algo do perfil antigo pode ter ficado velho por causa da mudança, pergunte em vez de manter. Refaça o briefing do zero só se a pessoa pedir ("quero refazer tudo").

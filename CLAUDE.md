@@ -62,7 +62,7 @@ scripts/empacotar.ps1  ← gera dist/mentor.zip para testar no app
 - O app só recebe a mudança quando o `version` em `.claude-plugin/plugin.json` sobe. A cada mudança publicada: subir a versão (versionamento semântico) e anotar no `CHANGELOG.md`.
 - Mudanças em branch com PR; o João revisa e faz o merge.
 - Commits em inglês; README, skills e changelog em português do Brasil.
-- O README e os prints em `docs/prints/` ainda descrevem a v3 e serão refeitos antes de lançar a v4.
+- Os prints da instalação ficam em `docs/prints/`. Falta um print novo da lista do `/mentor` com os comandos da v4.
 
 ## Padrão das descrições
 
