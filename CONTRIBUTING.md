@@ -7,7 +7,7 @@ Obrigado pelo interesse em melhorar o Mentor de Carreira! Este é um projeto pes
 Abra uma issue para:
 - **Reportar um erro**: o mentor deu um conselho errado, desatualizado ou estranho (cole o trecho da conversa, sem dados pessoais).
 - **Avisar sobre informação desatualizada**: uma plataforma de vagas que mudou, um programa que acabou, uma regra que mudou.
-- **Sugerir uma ideia**: um atalho novo, um assunto que falta, uma melhoria no plano.
+- **Sugerir uma ideia**: um comando novo, um assunto que falta, uma melhoria num comando.
 
 Antes de abrir, veja se já existe uma issue parecida.
 
@@ -16,9 +16,9 @@ Antes de abrir, veja se já existe uma issue parecida.
 | Tipo de contribuição | Aceito? |
 |---|---|
 | Correções de informação (leis, plataformas, programas, links, erros de português) | ✅ Sim |
-| Guias de novas áreas em `references/` (ex.: `frontend.md`, `mobile.md`, `dados.md`), seguindo o formato de `backend.md` | ✅ Sim |
-| Novos modelos (mensagens, README, currículo) e novos projetos em `backend-projetos.md` | ✅ Sim |
-| Mudanças na personalidade, nos fluxos, nas fases ou nos atalhos do mentor (`skills/mentor-carreira-dev/SKILL.md` e as pastas dos atalhos em `skills/`) | 💬 Abra uma issue primeiro para conversarmos |
+| Guias de novas áreas em `skills/guias/` (ex.: `mobile.md`), com as mesmas cinco seções dos guias de backend, frontend e dados | ✅ Sim |
+| Correções e melhorias nos guias que já existem (stacks, projetos, palavras-chave, temas de entrevista) | ✅ Sim |
+| Mudanças nos fluxos, nas fases ou nos comandos do mentor (`skills/<comando>/SKILL.md`) | 💬 Abra uma issue primeiro para conversarmos |
 
 Pull requests fora dessas áreas, ou sem uma issue prévia quando ela é pedida, podem ser fechados sem revisão. Não é nada pessoal: é a forma de manter o projeto organizado.
 
@@ -36,11 +36,11 @@ O projeto usa [versionamento semântico](https://semver.org/lang/pt-BR/) e regis
 
 | Tipo de versão | Quando |
 |---|---|
-| **Major** (2.0.0) | Mudança que quebra o uso: atalho removido ou renomeado, ou plano que precisa de migração (o "Formato do plano" sobe) |
-| **Minor** (1.1.0) | Funcionalidade nova: atalho, guia de área, seção opcional do plano |
+| **Major** (2.0.0) | Mudança que quebra o uso: comando removido ou renomeado, ou arquivo da pessoa (`perfil.md`, `candidaturas.md`...) que precisa de migração |
+| **Minor** (1.1.0) | Funcionalidade nova: comando, guia de área, campo opcional num arquivo |
 | **Patch** (1.0.1) | Correções: informação desatualizada, links, português, instruções mais claras |
 
-Se a mudança altera a estrutura do `plano-de-carreira.md`, suba o "Formato do plano" no modelo (`references/modelo-plano.md`) e acrescente uma linha na tabela de formatos dizendo o que mudou e como migrar.
+Se a mudança altera o formato de um arquivo da pessoa, os comandos precisam continuar lendo os arquivos no formato antigo.
 
 ### Lançando uma versão (quem mantém)
 
