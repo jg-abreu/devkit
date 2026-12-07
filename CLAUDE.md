@@ -12,14 +12,14 @@ Fora do escopo por enquanto: vagas e currículos para fora do Brasil, mentoria (
 
 Até a 4.0.0, este repositório era o **Mentor de Carreira** (plugin `mentor`), para quem busca o primeiro estágio. Em 2026-12-07 o João decidiu transformá-lo no devkit. A 4.0.0 fica no histórico do Git (tag `v4.0.0`) e serve de rascunho.
 
-O devkit é escrito na branch `devkit`, **um comando por vez**: cada comando é discutido com o João (num grill, uma pergunta por vez), escrito, testado com pessoas simuladas e revisado, e só depois vem o próximo. Os comandos que vieram do mentor (`briefing`, `curriculo`, `vitrine`, `candidatar`, `mensagem`, `ajuda`) estão como rascunho até serem refeitos.
+O devkit é escrito na branch `devkit`, **um comando por vez**: cada comando é discutido com o João (num grill, uma pergunta por vez), escrito, testado com pessoas simuladas e revisado, e só depois vem o próximo. Os comandos que vieram do mentor (`vitrine`, `candidatar`, `mensagem`, `ajuda`) estão como rascunho até serem refeitos.
 
 As decisões ficam na nota `10-Projetos/mentor-redesenho.md` do vault do Obsidian (seção "Virada para o devkit"). Ao decidir algo novo, atualize a nota.
 
 | Comando | Estado |
 |---|---|
 | `/devkit:briefing` | escrito e testado |
-| `/devkit:curriculo` | rascunho do mentor; refazer para todos os níveis |
+| `/devkit:curriculo` | escrito e testado |
 | `/devkit:linkedin` | a escrever (rascunho: `vitrine`) |
 | `/devkit:github` | a escrever (rascunho: `vitrine`) |
 | `/devkit:post` | a escrever (novo) |

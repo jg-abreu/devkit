@@ -1,8 +1,8 @@
 # Palavras-chave: Backend
 
-Fontes: [roadmap.sh](https://roadmap.sh/backend) (roadmap de backend e a versão para iniciantes), [techguide.sh](https://techguide.sh/) (Alura, nível júnior dos guias de Java, Node.js e Python) e a trilha de back-end do [Bora na Tech](https://boranatech.com.br/roadmaps/backend), adaptados a estágio no Brasil.
+Fontes: [roadmap.sh](https://roadmap.sh/backend) (roadmap de backend e a versão para iniciantes), [techguide.sh](https://techguide.sh/) (Alura, nível júnior dos guias de Java, Node.js e Python) e a trilha de back-end do [Bora na Tech](https://boranatech.com.br/roadmaps/backend), adaptados às vagas no Brasil.
 
-Escrito para estágio. Os termos de júnior a sênior serão revisados no grill do `/devkit:curriculo`.
+Os blocos de alto e médio valor servem do estágio ao júnior. Pleno e sênior usam também o bloco do fim.
 
 As vagas brasileiras misturam português e inglês: no currículo, use o termo que aparece nas vagas (ex.: "APIs REST", "testes unitários"). Só entra o que a pessoa realmente usou, e termo de outra stack não entra só para pontuar.
 
@@ -17,3 +17,12 @@ As vagas brasileiras misturam português e inglês: no currículo, use o termo q
 - **Diferenciais:** Docker, GitHub Actions, CI/CD, Swagger/OpenAPI.
 - **Avançados, se ela já usou:** AWS, Redis, MongoDB.
 - **Trabalho em equipe:** Scrum, metodologias ágeis.
+
+**Pleno e sênior** (além das listas acima; só o que ela já fez)
+- **Arquitetura:** microsserviços, arquitetura orientada a eventos, Domain-Driven Design (DDD), Clean Architecture, design de APIs, system design.
+- **Mensageria e cache:** Kafka, RabbitMQ, SQS, Redis.
+- **Nuvem e infraestrutura:** AWS, GCP, Azure, Kubernetes, Terraform, infraestrutura como código.
+- **Observabilidade e confiabilidade:** logs, métricas e tracing (OpenTelemetry, Prometheus, Grafana, Datadog), SLOs, resposta a incidentes.
+- **Escala e desempenho:** escalabilidade, alta disponibilidade, tuning de banco, filas, concorrência.
+- **Segurança:** OAuth 2.0, OWASP, LGPD.
+- **Liderança técnica:** code review, mentoria de devs, definição de arquitetura, documentação técnica (ADRs), refinamento técnico.
