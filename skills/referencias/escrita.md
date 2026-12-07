@@ -2,7 +2,7 @@
 
 Vale para todo texto que o devkit escreve para a pessoa usar: posts, bio e "Sobre" do LinkedIn, README, mensagens, resumo do currículo.
 
-**Sem cara de texto de IA.** Se a skill `humanizer` estiver disponível, escreva o texto e passe por ela no modo embutido (devolve só o texto final). Se não estiver, revise o texto você mesmo com estas regras, adaptadas do [humanizer](https://github.com/blader/humanizer), de blader (licença MIT):
+**Sem cara de texto de IA.** Se a skill `humanizer` estiver disponível, escreva o texto e passe-o por ela, mas mostre à pessoa só o texto final: o relatório de mudanças da skill fica com você. Se não estiver, revise o texto você mesmo com estas regras, adaptadas do [humanizer](https://github.com/blader/humanizer), de blader (licença MIT):
 
 - **Diga o fato, sem encenar:** nada de "não é só X, é Y", pergunta retórica, frase de efeito no fim ou preparação antes do ponto ("queria compartilhar que...").
 - **Sem inflar:** fora "apaixonado por tecnologia", "sempre em busca de novos desafios", "proativo", "agregar valor", "oportunidade única". Troque por um fato: o que a pessoa construiu, o que estuda, o que resolveu.

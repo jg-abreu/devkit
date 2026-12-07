@@ -24,7 +24,7 @@ As decisões ficam na nota `10-Projetos/mentor-redesenho.md` do vault do Obsidia
 | `/devkit:github` | escrito e testado |
 | `/devkit:post` | escrito e testado |
 | `/devkit:mensagem` | escrito e testado |
-| `/devkit:candidatar` | escrito e testado com sites simulados (falta o teste com o Claude in Chrome em sites reais) |
+| `/devkit:candidatar` | escrito e testado (busca e abertura de vaga em sites reais; preencher e enviar ainda só com sites simulados) |
 | `/devkit:ajuda` | escrito e testado |
 
 ## Decisões que valem para todos os comandos
@@ -61,7 +61,7 @@ scripts/empacotar.ps1  ← gera dist/devkit.zip para testar no app
 - O app só recebe a mudança quando o `version` em `.claude-plugin/plugin.json` sobe. A cada mudança publicada: subir a versão (versionamento semântico) e anotar no `CHANGELOG.md`. O devkit sai como 5.0.0.
 - Mudanças em branch com PR; o João revisa e faz o merge.
 - Commits em inglês; README, skills e changelog em português do Brasil.
-- No lançamento do devkit: refazer o README e os prints, e decidir com o João o novo nome do repositório e do marketplace (hoje `mentor-carreira-dev` e `mentor-carreira`).
+- Repositório e marketplace se chamam `devkit` (`jg-abreu/devkit`, instalação `devkit@devkit`). O README ainda não tem prints: entram numa versão seguinte, tirados do uso real.
 
 ## Padrão das descrições
 
