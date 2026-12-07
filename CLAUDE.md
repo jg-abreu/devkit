@@ -8,9 +8,9 @@ Cada ferramenta resolve uma coisa na hora: o currículo, o LinkedIn, o GitHub, u
 
 Fora do escopo por enquanto: vagas e currículos para fora do Brasil, mentoria (passos da semana, plano de estudos, simulação de entrevista).
 
-## Estado atual: devkit 5.0.0 lançado
+## Estado atual: devkit 5.1.0 lançado
 
-Até a 4.0.0, este repositório era o **Mentor de Carreira** (plugin `mentor`), para quem busca o primeiro estágio. Em 2026-12-07 ele virou o devkit, lançado no mesmo dia como 5.0.0 (tag `v5.0.0` e release no GitHub). A 4.0.0 fica no histórico do Git (tag `v4.0.0`).
+Até a 4.0.0, este repositório era o **Mentor de Carreira** (plugin `mentor`), para quem busca o primeiro estágio. Em 2026-12-07 ele virou o devkit, lançado no mesmo dia como 5.0.0. A 5.1.0 (mesmo dia) integrou a verificação diária do e-mail: oferecida no fim da primeira conversa do `/devkit:candidatar`, ela atualiza sozinha `candidaturas.md`, `contatos.md`, `avisos.md` e `historico.md`. Cada versão tem tag e release no GitHub. A 4.0.0 fica no histórico do Git (tag `v4.0.0`).
 
 Cada comando foi discutido com o João (num grill, uma pergunta por vez), escrito, testado com pessoas simuladas e revisado, um por vez. Mudança nova num comando segue o mesmo caminho, em branch própria a partir da `main`.
 
@@ -24,13 +24,14 @@ As decisões ficam na nota `10-Projetos/mentor-redesenho.md` do vault do Obsidia
 | `/devkit:github` | testado; PR de README testado num repositório real |
 | `/devkit:post` | ideias e revisão do rascunho; testado |
 | `/devkit:mensagem` | testado; envio pelo Gmail real testado |
-| `/devkit:candidatar` | testado; busca, filtro e abertura de vaga em sites reais e verificação diária do e-mail testadas. Preencher um formulário real (anexo e respostas abertas) ainda não |
+| `/devkit:candidatar` | testado; busca, filtro e abertura de vaga em sites reais e verificação diária do e-mail testadas (a versão integrada da 5.1.0, só com pessoas simuladas). Preencher um formulário real (anexo e respostas abertas) ainda não |
 | `/devkit:ajuda` | testado com pessoas simuladas |
 
 **Próximos passos:**
 - Ver o `/devkit:candidatar` preencher um formulário real com anexo e respostas abertas (Gupy, InHire, Greenhouse).
 - Parte 2 do `docs/roteiro-teste-real.md`: 3 a 5 pessoas reais de níveis diferentes.
 - Prints no README, tirados do uso real.
+- Vagas que a pessoa não escolhe "por hoje" viram descartadas e não voltam na próxima busca: decidir se ganham outro tratamento.
 
 ## Decisões que valem para todos os comandos
 
