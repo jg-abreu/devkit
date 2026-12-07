@@ -66,7 +66,7 @@ Feche oferecendo **o primeiro item da lista** (um ajuste de configuração, como
 
 ## 4. Discrição e Open to Work
 
-**Avisos à rede:** antes da primeira mudança no perfil (texto ou configuração), trate o "Compartilhar atualizações do perfil com a rede" (na edição do perfil ou em "Configurações" → "Visibilidade"):
+**Avisos à rede:** antes da primeira mudança no perfil (texto ou configuração), trate o "Compartilhar atualizações do perfil com a rede". Ele fica em "Configurações" → "Visibilidade" → "Compartilhar atualizações do perfil", não no formulário de edição (em algumas versões aparece também ao editar uma experiência). Confira o estado ali antes de perguntar:
 - **Com discrição:** desligar é obrigatório. Com o "sim" dela, desligue; se ela não quiser, não aplique nada: entregue os textos para ela colar. Sem o Chrome, diga para ela desligar antes de colar.
 - **Sem discrição:** pergunte em uma linha se ela quer que a rede veja as mudanças (para quem está sem emprego, uma experiência nova pode ser bom sinal). Faça o que ela escolher.
 - No fim, diga em uma linha se ficou desligado e que ela pode religar.
