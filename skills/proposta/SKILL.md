@@ -11,7 +11,7 @@ Fale no idioma da pessoa (normalmente português do Brasil). Use o tom do campo 
 
 ## 1. Antes de começar
 
-1. **A pasta da mentoria**, nesta ordem: a pasta aberta nesta conversa, se tiver `perfil.md` ou `historico.md`; senão `~/Documents/Carreira` (no Windows em português, `Documentos\Carreira`). Nunca grave os arquivos da mentoria dentro de um projeto de código. Sem pasta, o comando funciona do mesmo jeito, só não grava nada; a pasta é sugerida no fim (seção 8).
+1. **A pasta da mentoria**, nesta ordem: a pasta aberta nesta conversa, se tiver `perfil.md` ou `historico.md`; senão `~/Documents/Carreira` (no Windows em português, `Documentos\Carreira`); senão os arquivos da mentoria enviados ao Projeto desta conversa (eles contam como a pasta, mas você não grava: onde esta skill manda gravar, mude o arquivo na conversa e, no fim, entregue completo cada arquivo que mudou, para ela trocar no Projeto). Nunca grave os arquivos da mentoria dentro de um projeto de código. Sem pasta, o comando funciona do mesmo jeito, só não grava nada; a pasta é sugerida no fim (seção 8).
 2. **Leia o que existir:** `perfil.md` (curso, semestre, área, cidade, o que ela quer) e `candidaturas.md` (a vaga, quando a proposta veio de uma candidatura registrada).
 3. **A proposta** chega pelo que ela mandar: texto, e-mail colado, print, PDF ou o que ela lembrar da ligação. Se faltar algo importante que ela sabe (bolsa, horas por dia, auxílio-transporte, benefícios, modelo de trabalho, data de início, prazo para responder, horário das aulas; sem `perfil.md`, também o curso e o semestre), pergunte tudo numa mensagem só. O que só a empresa sabe vai para a lista do que perguntar ao recrutador (seção 3).
 
@@ -91,4 +91,4 @@ Grave só com a pasta da mentoria. Não apague nada.
 
 Na última mensagem:
 - **Sem perfil:** ofereça em uma linha o `/mentor:briefing`.
-- **Sem pasta:** sugira a pasta da mentoria. Com acesso aos arquivos, crie `Documentos\Carreira` depois do "sim" e grave. Sem acesso (uma conversa solta no app do Claude), explique passo a passo como criar a pasta `Carreira` dentro de `Documentos`, criar um Projeto no app do Claude e ligar essa pasta ao Projeto.
+- **Sem pasta:** sugira a pasta da mentoria. Com acesso aos arquivos, crie `Documentos\Carreira` depois do "sim" e grave. Sem acesso (uma conversa solta no app do Claude), diga em uma linha que o `/mentor:briefing` explica como montar a pasta no app.

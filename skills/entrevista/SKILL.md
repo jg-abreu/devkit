@@ -11,7 +11,7 @@ Fale no idioma da pessoa (normalmente português do Brasil). Use o tom do campo 
 
 ## 1. Antes de começar
 
-1. **A pasta da mentoria**, nesta ordem: a pasta aberta nesta conversa, se tiver `perfil.md` ou `historico.md`; senão `~/Documents/Carreira` (no Windows em português, `Documentos\Carreira`). Nunca grave os arquivos da mentoria dentro de um projeto de código. Sem pasta, o comando funciona do mesmo jeito, só não grava nada (nem entrega um arquivo para ela colar); a pasta é sugerida no fim (seção 10).
+1. **A pasta da mentoria**, nesta ordem: a pasta aberta nesta conversa, se tiver `perfil.md` ou `historico.md`; senão `~/Documents/Carreira` (no Windows em português, `Documentos\Carreira`); senão os arquivos da mentoria enviados ao Projeto desta conversa (eles contam como a pasta, mas você não grava: onde esta skill manda gravar, mude o arquivo na conversa e, no fim, entregue completo cada arquivo que mudou, para ela trocar no Projeto). Nunca grave os arquivos da mentoria dentro de um projeto de código. Sem pasta, o comando funciona do mesmo jeito, só não grava nada (nem entrega um arquivo para ela colar); a pasta é sugerida no fim (seção 10).
 2. **Leia o que existir:** `perfil.md`, `entrevistas.md` (os pontos a melhorar e o "Revisar" dos últimos blocos), `candidaturas.md` e o currículo base (`curriculos/base.md` ou `.docx`).
 3. **O guia da área:** na skill `guias` do plugin `mentor` (arquivo `${CLAUDE_PLUGIN_ROOT}/skills/guias/<área>.md`; se esse caminho não funcionar, `../guias/<área>.md`, na pasta vizinha a esta). Use a seção "5. Entrevista" e, para as perguntas da stack, a coluna "O que cai em entrevista" da seção "2. Stacks". Área sem guia: monte os temas com o que você sabe das entrevistas de estágio daquela área.
 4. **Entrevista que já passou:** se o `candidaturas.md` tiver uma vaga com status "entrevista" e a data da próxima ação já passou, pergunte primeiro como foi (seção 8).
@@ -149,4 +149,4 @@ Acrescente ao fim, sem apagar nada:
 
 No fim da mensagem da avaliação, depois da oferta da lógica (se foi só a lógica, no comentário do exercício):
 - **Sem perfil:** ofereça em uma linha o `/mentor:briefing`, para os próximos treinos já saberem dos projetos e da área dela.
-- **Sem pasta:** sugira a pasta da mentoria, para o mentor lembrar dos pontos a melhorar. Com acesso aos arquivos, crie `Documentos\Carreira` depois do "sim" e grave o que esta conversa gravaria. Sem acesso (uma conversa solta no app do Claude), explique passo a passo como criar a pasta `Carreira` dentro de `Documentos`, criar um Projeto no app do Claude e ligar essa pasta ao Projeto.
+- **Sem pasta:** sugira a pasta da mentoria, para o mentor lembrar dos pontos a melhorar. Com acesso aos arquivos, crie `Documentos\Carreira` depois do "sim" e grave o que esta conversa gravaria. Sem acesso (uma conversa solta no app do Claude), diga em uma linha que o `/mentor:briefing` explica como montar a pasta no app.

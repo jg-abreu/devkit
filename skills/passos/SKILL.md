@@ -15,6 +15,7 @@ Ache a pasta nesta ordem:
 
 1. A pasta aberta nesta conversa, se ela tiver `perfil.md` ou `historico.md`.
 2. `~/Documents/Carreira` (no Windows em português aparece como `Documentos\Carreira`).
+3. Os arquivos da mentoria enviados ao Projeto desta conversa, quando ela usa um Projeto do app sem pasta ligada. Eles contam como a pasta, mas você não grava: onde esta skill manda gravar, mude o arquivo na conversa e, no fim, entregue completo cada arquivo que mudou, para ela trocar no Projeto.
 
 Leia `perfil.md`, `passos.md` (se existir) e as últimas linhas de `historico.md`. Nunca grave os arquivos da mentoria dentro de um projeto de código (uma pasta com `.git`, `package.json`, `pom.xml` e afins).
 

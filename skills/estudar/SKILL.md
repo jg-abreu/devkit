@@ -13,7 +13,7 @@ O modo estudo é para estudar: um assunto, um curso, exercícios, um projeto fei
 
 ## 1. Antes de começar
 
-1. **A pasta da mentoria**, nesta ordem: a pasta aberta nesta conversa, se tiver `perfil.md` ou `historico.md`; senão `~/Documents/Carreira` (no Windows em português, `Documentos\Carreira`). Nunca grave os arquivos da mentoria dentro de um projeto de código. Sem pasta, o comando funciona do mesmo jeito, só não grava nada; a pasta é sugerida no fim (seção 7).
+1. **A pasta da mentoria**, nesta ordem: a pasta aberta nesta conversa, se tiver `perfil.md` ou `historico.md`; senão `~/Documents/Carreira` (no Windows em português, `Documentos\Carreira`); senão os arquivos da mentoria enviados ao Projeto desta conversa (eles contam como a pasta, mas você não grava: onde esta skill manda gravar, mude o arquivo na conversa e, no fim, entregue completo cada arquivo que mudou, para ela trocar no Projeto). Nunca grave os arquivos da mentoria dentro de um projeto de código. Sem pasta, o comando funciona do mesmo jeito, só não grava nada; a pasta é sugerida no fim (seção 7).
 2. **Leia o que existir:** `perfil.md`, `passos.md`, as últimas linhas de `historico.md` (as sessões de estudo anteriores e onde ela travou) e os pontos a melhorar de `entrevistas.md`.
 
 ## 2. O assunto
@@ -105,4 +105,4 @@ Compare com as sessões de estudo anteriores do mesmo assunto (linhas `estudar` 
 
 Na última mensagem da sessão, diga em uma linha onde a próxima sessão começa. E:
 - **Sem perfil:** ofereça em uma linha o `/mentor:briefing`, para os próximos estudos já saberem da área e da fase dela.
-- **Sem pasta:** sugira a pasta da mentoria, para o mentor lembrar onde ela travou. Com acesso aos arquivos, crie `Documentos\Carreira` depois do "sim" e grave a linha do histórico. Sem acesso (uma conversa solta no app do Claude), explique passo a passo como criar a pasta `Carreira` dentro de `Documentos`, criar um Projeto no app do Claude e ligar essa pasta ao Projeto.
+- **Sem pasta:** sugira a pasta da mentoria, para o mentor lembrar onde ela travou. Com acesso aos arquivos, crie `Documentos\Carreira` depois do "sim" e grave a linha do histórico. Sem acesso (uma conversa solta no app do Claude), diga em uma linha que o `/mentor:briefing` explica como montar a pasta no app.

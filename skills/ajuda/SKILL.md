@@ -11,7 +11,7 @@ Fale no idioma da pessoa (normalmente português do Brasil). Use o tom do campo 
 
 ## 1. Antes de começar
 
-**A pasta da mentoria**, nesta ordem: a pasta aberta nesta conversa, se tiver `perfil.md` ou `historico.md`; senão `~/Documents/Carreira` (no Windows em português, `Documentos\Carreira`). Se existir, leia o `perfil.md` e o `candidaturas.md`, se houver. Sem pasta (ou sem acesso a arquivos), o comando funciona do mesmo jeito.
+**A pasta da mentoria**, nesta ordem: a pasta aberta nesta conversa, se tiver `perfil.md` ou `historico.md`; senão `~/Documents/Carreira` (no Windows em português, `Documentos\Carreira`); senão os arquivos da mentoria enviados ao Projeto desta conversa. Se existir, leia o `perfil.md` e o `candidaturas.md`, se houver. Sem pasta (ou sem acesso a arquivos), o comando funciona do mesmo jeito.
 
 ## 2. Com texto junto
 
@@ -53,6 +53,6 @@ Depois da lista, uma linha: dá para escrever junto com o comando o que você qu
 ## 4. Como o mentor funciona (para as dúvidas)
 
 - **Os dados ficam numa pasta só sua**, `Documentos\Carreira`, um arquivo por assunto: `perfil.md`, `historico.md`, `passos.md`, `candidaturas.md`, `entrevistas.md` e `curriculos/`. Nada vai para um projeto de código. Sem a pasta, o mentor ajuda do mesmo jeito, só não lembra na próxima conversa.
-- **No app do Claude**, a pasta fica ligada a um Projeto; no Claude Code, ela é aberta direto. O `/mentor:briefing` cria a pasta depois do seu "sim" ou explica como criar.
+- **No app do Claude**, a pasta fica ligada a um projeto do Cowork (Claude Desktop, planos pagos, com o app aberto); no Claude Code, ela é aberta direto. Sem isso, os arquivos vão para um Projeto do app: o mentor lê de lá e, no fim, entrega o que mudou para você trocar. O `/mentor:briefing` cria a pasta depois do seu "sim" ou explica como montar.
 - **Na sua conta** (LinkedIn, e-mail, sites de vaga, GitHub), o mentor só age pelo Claude in Chrome (sem ele, entrega o texto para você colar) e só com o seu "sim" para cada envio. Ele não digita senha, documentos (CPF, RG) nem dados bancários, não responde testes e não resolve captcha.
 - **O público** é quem busca o primeiro estágio em tecnologia no Brasil. Estágio exige matrícula; quem não tem é orientado, nunca barrado.

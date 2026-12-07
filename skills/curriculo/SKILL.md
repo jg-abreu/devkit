@@ -19,8 +19,8 @@ Nada entra no currículo sem ter vindo da pessoa, do perfil, do LinkedIn ou dos 
 
 ## 1. Antes de começar
 
-1. **A pasta da mentoria**, nesta ordem: a pasta aberta nesta conversa, se tiver `perfil.md` ou `historico.md`; senão `~/Documents/Carreira` (no Windows em português, `Documentos\Carreira`). Nunca grave os arquivos da mentoria dentro de um projeto de código.
-2. **Sem pasta:** este comando funciona mesmo assim. Faça o pedido e, no fim, sugira criar a pasta `Documentos\Carreira` para o mentor lembrar da pessoa (com acesso aos arquivos, crie depois do "sim"; sem acesso, explique como criar a pasta e ligar a um Projeto do app do Claude). Sem pasta, entregue o currículo na conversa.
+1. **A pasta da mentoria**, nesta ordem: a pasta aberta nesta conversa, se tiver `perfil.md` ou `historico.md`; senão `~/Documents/Carreira` (no Windows em português, `Documentos\Carreira`); senão os arquivos da mentoria enviados ao Projeto desta conversa (eles contam como a pasta, mas você não grava: onde esta skill manda gravar, mude o arquivo na conversa e, no fim, entregue completo cada arquivo que mudou, para ela trocar no Projeto). Nunca grave os arquivos da mentoria dentro de um projeto de código.
+2. **Sem pasta:** este comando funciona mesmo assim. Faça o pedido e, no fim, sugira criar a pasta `Documentos\Carreira` para o mentor lembrar da pessoa (com acesso aos arquivos, crie depois do "sim"; sem acesso, diga que o `/mentor:briefing` explica como montar a pasta no app). Sem pasta, entregue o currículo na conversa.
 3. **Sem perfil:** funciona na hora. Pergunte numa mensagem só o mínimo que faltar para montar: curso, instituição e semestre; área; projetos; contato e links. No fim, ofereça em uma linha o `/mentor:briefing`.
 
 ## 2. Qual ação
@@ -77,7 +77,7 @@ Se as fontes disserem coisas diferentes (LinkedIn, currículo, repositórios e p
    - "Quanto tempo levou? Algo ficou mais rápido ou mais fácil por causa dele?"
 
    Quem está começando costuma achar que não tem nada para pôr no currículo. Trabalho da faculdade, freela para um parente, monitoria, trabalho voluntário e experiência fora de tecnologia (atendimento, vendas, organização) contam.
-3. **Contato do cabeçalho:** use o `dados-candidatura.md` e o perfil. O que faltar (e-mail, telefone, link do LinkedIn), pergunte junto com a garimpagem; se ela preferir preencher depois, deixe o campo entre colchetes (`[e-mail]`) e avise.
+3. **Contato do cabeçalho:** use o `dados-candidatura.md` e o perfil (o nome vem do campo "Nome"). O que faltar (e-mail, telefone, link do LinkedIn), pergunte junto com a garimpagem; se ela preferir preencher depois, deixe o campo entre colchetes (`[e-mail]`) e avise.
 4. Monte o currículo com o padrão da seção 4, mostre e grave em `curriculos/base.md` só depois do "ok".
 
 ## 6. Avaliar e otimizar

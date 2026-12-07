@@ -11,8 +11,8 @@ Fale no idioma da pessoa (normalmente português do Brasil). Use o tom do campo 
 
 ## 1. Antes de começar
 
-1. **A pasta da mentoria**, nesta ordem: a pasta aberta nesta conversa, se tiver `perfil.md` ou `historico.md`; senão `~/Documents/Carreira` (no Windows em português, `Documentos\Carreira`). Nunca grave os arquivos da mentoria dentro de um projeto de código. Sem pasta, o comando funciona do mesmo jeito, só não grava nada; a pasta é sugerida no fim (seção 7).
-2. **Leia o que existir:** `perfil.md` (curso, semestre, stack, o projeto mais forte, links), `candidaturas.md`, `entrevistas.md` e as últimas linhas de `historico.md` (quando uma vaga virou recusada, por exemplo).
+1. **A pasta da mentoria**, nesta ordem: a pasta aberta nesta conversa, se tiver `perfil.md` ou `historico.md`; senão `~/Documents/Carreira` (no Windows em português, `Documentos\Carreira`); senão os arquivos da mentoria enviados ao Projeto desta conversa (eles contam como a pasta, mas você não grava: onde esta skill manda gravar, mude o arquivo na conversa e, no fim, entregue completo cada arquivo que mudou, para ela trocar no Projeto). Nunca grave os arquivos da mentoria dentro de um projeto de código. Sem pasta, o comando funciona do mesmo jeito, só não grava nada; a pasta é sugerida no fim (seção 7).
+2. **Leia o que existir:** `perfil.md` (nome, curso, semestre, stack, o projeto mais forte, links), `candidaturas.md`, `entrevistas.md` e as últimas linhas de `historico.md` (quando uma vaga virou recusada, por exemplo).
 3. **Mensagem escrita e não confirmada:** se o `candidaturas.md` tiver uma próxima ação "mensagem escrita em AAAA-MM-DD; confirmar se enviou", pergunte primeiro se ela mandou e atualize (seção 6).
 
 ## 2. Qual mensagem
@@ -44,7 +44,7 @@ No histórico, use estes nomes curtos: indicação, abordagem, recrutador, follo
 ## 4. Como escrever
 
 **Toda mensagem:**
-- **Curta:** quem recebe entende o pedido em 10 segundos. No e-mail, um assunto claro, até dois parágrafos curtos e o nome dela no fim (se não souber o nome completo, pergunte). No LinkedIn:
+- **Curta:** quem recebe entende o pedido em 10 segundos. No e-mail, um assunto claro, até dois parágrafos curtos e o nome completo dela no fim (do campo "Nome" do `perfil.md`; se não houver, pergunte e grave o campo logo abaixo de "Atualizado em"). No LinkedIn:
   - **conexão de 1º grau:** mensagem direta, até umas 5 frases;
   - **quem não é conexão:** a mensagem vai como nota do pedido de conexão, com **até 300 caracteres** (contas grátis têm poucas notas por mês). Pergunte ou veja se a pessoa é conexão antes de escrever.
 - **Um pedido claro e fácil de atender:** "você poderia me indicar?", "posso te fazer duas perguntas sobre o time?", nunca "me ajuda a conseguir um emprego".
@@ -89,4 +89,4 @@ Grave só com a pasta da mentoria. Não apague nada.
 Na última mensagem:
 - **Sem perfil:** ofereça em uma linha o `/mentor:briefing`, para as próximas mensagens já saberem do curso, da stack e dos projetos dela.
 - **Com perfil e pasta:** se sobrou uma mensagem que estava na hora e ela não quis agora, lembre em uma linha.
-- **Sem pasta:** sugira a pasta da mentoria, para o mentor lembrar dos follow-ups. Com acesso aos arquivos, crie `Documentos\Carreira` depois do "sim" e grave. Sem acesso (uma conversa solta no app do Claude), explique passo a passo como criar a pasta `Carreira` dentro de `Documentos`, criar um Projeto no app do Claude e ligar essa pasta ao Projeto.
+- **Sem pasta:** sugira a pasta da mentoria, para o mentor lembrar dos follow-ups. Com acesso aos arquivos, crie `Documentos\Carreira` depois do "sim" e grave. Sem acesso (uma conversa solta no app do Claude), diga em uma linha que o `/mentor:briefing` explica como montar a pasta no app.
