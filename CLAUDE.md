@@ -14,7 +14,7 @@ Até a 4.0.0, este repositório era o **Mentor de Carreira** (plugin `mentor`), 
 
 Cada comando foi discutido com o João (num grill, uma pergunta por vez), escrito, testado com pessoas simuladas e revisado, um por vez. Mudança nova num comando segue o mesmo caminho, em branch própria a partir da `main`.
 
-As decisões ficam na nota `10-Projetos/mentor-redesenho.md` do vault do Obsidian (seção "Virada para o devkit" e as seguintes). Ao decidir algo novo, atualize a nota.
+As decisões ficam na nota `devkit.md` do vault do Obsidian (seção "Decisões"). A história da v4 do mentor está arquivada em `_archives/Mentor de Carreira - redesenho do zero (v4).md`. Ao decidir algo novo, atualize a nota.
 
 | Comando | Estado |
 |---|---|
